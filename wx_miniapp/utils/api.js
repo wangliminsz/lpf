@@ -98,7 +98,7 @@ function fetchBrief(date) {
 }
 
 function fetchPosts() {
-  return request('/api/posts?limit=50&depth=0&sort=-featured,-publishedAt&where[status][equals]=published').then(
+  return request('/api/posts?limit=50&depth=0&sort=-publishedAt&where[status][equals]=published').then(
     function (data) {
       const docs = (data && data.docs) || []
       return docs.map(function (doc) {

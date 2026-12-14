@@ -86,7 +86,7 @@ async function request(path: string): Promise<RawDoc[]> {
 export async function loadPosts(): Promise<Post[]> {
   try {
     const docs = await request(
-      '/api/posts?limit=50&depth=1&sort=-featured,-publishedAt&where[status][equals]=published',
+      '/api/posts?limit=50&depth=1&sort=-publishedAt&where[status][equals]=published',
     )
     return docs.map(normalize).filter((post) => post.slug && post.title)
   } catch {
