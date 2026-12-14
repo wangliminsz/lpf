@@ -33,7 +33,7 @@ onBeforeUnmount(() => {
         <img class="brand__logo" src="/brand/logo-square.jpg" alt="" width="40" height="40" />
         <span class="brand__text">
           <span class="brand__name">{{ brand }}</span>
-          <span class="brand__en">{{ brandEn }}</span>
+          <span class="brand__en">GLOBALLINK FROM<br />HONGKONG</span>
         </span>
       </a>
 

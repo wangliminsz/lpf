@@ -68,7 +68,7 @@ onMounted(async () => {
           <img src="/brand/logo-square.jpg" alt="" width="36" height="36" />
           <span>
             <strong>融通出海</strong>
-            <em>GLOBALLINK FROM HONGKONG</em>
+            <em>GLOBALLINK FROM<br />HONGKONG</em>
           </span>
         </a>
         <nav class="news-nav">
