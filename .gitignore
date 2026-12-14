@@ -52,3 +52,6 @@ desktop.ini
 *.tmp
 answers.txt
 tmp
+
+# 本地项目备忘（不提交）
+memory.md
