@@ -153,6 +153,31 @@ crontab -e
 - 跑一次 `send_brief --dry-run` 确认抓取正常
 - 备份：`backend/meridian.db` + `backend/media/` + `news-bot/out/`
 
+
+## 8. 每日备份
+
+```bash
+sudo chmod +x /home/hklpf/deploy/backup.sh
+bash /home/hklpf/deploy/backup.sh     # 手动跑一次验证
+crontab -e
+# 10 3 * * * bash /home/hklpf/deploy/backup.sh >> /var/log/lpf-backup.log 2>&1
+```
+
+默认备份到 `/home/hklpf/backups/<日期-时间>/`，保留 14 天，内容：
+
+- `meridian.db`（`sqlite3 .backup` 一致性快照）
+- `media.tar.gz`（后台上传的图片/文件）
+- `briefs.tar.gz`（简报 HTML 产物）
+
+如需异地容灾，装 coscmd 后脚本会自动上传到 COS：
+
+```bash
+pip3 install coscmd
+coscmd config -a <SecretId> -s <SecretKey> -b <Bucket> -r <Region>
+```
+
+恢复：`pm2 stop lpf-cms` → 用备份的 `meridian.db` 覆盖 `backend/meridian.db` → 解压 `media.tar.gz` 到 `backend/` → `pm2 start lpf-cms`。
+
 ## 常见问题
 
 | 现象 | 处理 |
