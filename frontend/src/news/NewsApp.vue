@@ -68,7 +68,7 @@ onMounted(async () => {
           <img src="/brand/logo-square.jpg" alt="" width="36" height="36" />
           <span>
             <strong>融通出海</strong>
-            <em>出海资讯</em>
+            <em>GLOBALLINK FROM HONGKONG</em>
           </span>
         </a>
         <nav class="news-nav">
@@ -189,14 +189,16 @@ onMounted(async () => {
 .news-brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 
 .news-brand img {
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
   border: 1px solid rgba(201, 162, 92, 0.4);
+  box-shadow: 0 8px 18px -12px rgba(0, 0, 0, 0.9);
+  object-fit: cover;
 }
 
 .news-brand span {
@@ -207,16 +209,18 @@ onMounted(async () => {
 
 .news-brand strong {
   font-family: var(--font-serif);
-  font-size: 1.05rem;
-  letter-spacing: 0.14em;
+  font-size: 1.16rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
   color: var(--color-ink);
 }
 
 .news-brand em {
   font-style: normal;
-  font-size: 12px;
+  font-size: 12.5px;
   letter-spacing: 0.16em;
-  color: var(--gold);
+  text-transform: uppercase;
+  color: var(--color-muted-foreground);
 }
 
 .news-nav {
