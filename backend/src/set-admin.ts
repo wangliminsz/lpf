@@ -84,7 +84,7 @@ if (existing.docs.length > 0) {
 
 // 自检：用刚设置的密码走一次 Payload 登录，确认哈希写入成功
 try {
-  await payload.login({ collection: 'users', email, password })
+  await payload.login({ collection: 'users', data: { email, password } })
   console.log('[set-admin] 自检登录成功')
 } catch (error) {
   console.error('[set-admin] 自检登录失败，请检查 Users 集合配置：', error)
