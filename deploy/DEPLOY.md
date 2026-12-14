@@ -1,6 +1,6 @@
 # 部署清单（hklpf.favor100.site）
 
-代码目录约定 `/srv/lpf`，服务器 Ubuntu 22.04/Debian 12，2C4G 起。
+代码目录约定 `/home/hklpf`，服务器 Ubuntu 22.04/Debian 12，2C4G 起。
 同一域名下：静态前端 + `/api` `/admin` 反代到 Next/Payload，**不需要子域名，也没有 CORS 问题**。
 
 ---
@@ -27,7 +27,7 @@ cd lpf
 ## 2. 后端（Payload CMS）
 
 ```bash
-cd /srv/lpf/backend
+cd /home/hklpf/backend
 cp .env.example .env
 nano .env
 ```
@@ -49,7 +49,7 @@ npm ci
 npm run seed        # 建管理员 + 初始化 landing 文案（只跑一次）
 npm run build
 npm install -g pm2
-pm2 start /srv/lpf/deploy/ecosystem.config.cjs
+pm2 start /home/hklpf/deploy/ecosystem.config.cjs
 pm2 save && pm2 startup   # 按提示执行输出的命令，开机自启
 curl -s http://127.0.0.1:3000/api/globals/landing | head -c 200
 ```
@@ -59,7 +59,7 @@ curl -s http://127.0.0.1:3000/api/globals/landing | head -c 200
 ## 3. 前端（Vite 静态）
 
 ```bash
-cd /srv/lpf/frontend
+cd /home/hklpf/frontend
 printf 'VITE_CMS_URL=https://hklpf.favor100.site\n' > .env.production
 npm ci
 npm run build
@@ -69,10 +69,14 @@ ls dist   # 应看到 index.html / news.html / insight.html
 ## 4. Nginx + HTTPS
 
 ```bash
-sudo cp /srv/lpf/deploy/nginx-hklpf.conf /etc/nginx/sites-available/hklpf.conf
+sudo cp /home/hklpf/deploy/nginx-hklpf.conf /etc/nginx/sites-available/hklpf.conf
 sudo ln -sf /etc/nginx/sites-available/hklpf.conf /etc/nginx/sites-enabled/hklpf.conf
 sudo rm -f /etc/nginx/sites-enabled/default
 sudo mkdir -p /var/www/certbot
+
+# 让 nginx(www-data) 能进入用户主目录读取 dist
+sudo chmod o+x /home/hklpf
+sudo chmod -R o+rX /home/hklpf/frontend/dist
 ```
 
 首次签发证书（避免 443 配置因缺证书报错）：先用 certbot 的 `--standalone`，或临时把 443 server 段注释后：
@@ -95,7 +99,7 @@ curl -s https://hklpf.favor100.site/api/globals/landing | head -c 120
 ## 5. 资讯机器人（Django）
 
 ```bash
-cd /srv/lpf/news-bot
+cd /home/hklpf/news-bot
 python3 -m venv .venv
 . .venv/bin/activate
 pip install -r requirements.txt
@@ -131,7 +135,7 @@ python manage.py send_brief
 
 ```bash
 crontab -e
-# 0 8 * * * cd /srv/lpf/news-bot && .venv/bin/python manage.py send_brief >> /var/log/lpf-brief.log 2>&1
+# 0 8 * * * cd /home/hklpf/news-bot && .venv/bin/python manage.py send_brief >> /var/log/lpf-brief.log 2>&1
 ```
 
 ## 6. 小程序

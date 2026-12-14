@@ -2,7 +2,7 @@ module.exports = {
   apps: [
     {
       name: 'lpf-cms',
-      cwd: '/srv/lpf/backend',
+      cwd: '/home/hklpf/backend',
       script: 'node_modules/next/dist/bin/next',
       args: 'start -p 3000',
       env: {
@@ -11,8 +11,6 @@ module.exports = {
       },
       max_memory_restart: '600M',
       autorestart: true,
-      out_file: '/var/log/lpf-cms.log',
-      error_file: '/var/log/lpf-cms.err.log',
       time: true,
     },
   ],
