@@ -56,9 +56,28 @@ for (const item of data.newsSources) {
   result === 'create' ? created++ : skipped++
 }
 
+const updatePosts = process.env.SEED_UPDATE_POSTS === '1'
+
 for (const item of data.posts) {
-  const result = await upsert('posts', { slug: { equals: item.slug } }, item, '洞察')
-  result === 'create' ? created++ : skipped++
+  const existing = await payload.find({
+    collection: 'posts',
+    where: { slug: { equals: item.slug } },
+    limit: 1,
+    depth: 0,
+  })
+  if (existing.docs.length === 0) {
+    await payload.create({ collection: 'posts', data: item as never })
+    created++
+  } else if (updatePosts) {
+    await payload.update({
+      collection: 'posts',
+      id: existing.docs[0].id,
+      data: item as never,
+    })
+    payload.logger.info(`已更新洞察：${item.slug}`)
+  } else {
+    skipped++
+  }
 }
 
 for (const item of data.dailyBriefs) {
