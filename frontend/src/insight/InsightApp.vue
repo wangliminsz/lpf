@@ -101,7 +101,6 @@ onMounted(async () => {
                 <span class="post-card__meta">
                   <span class="post-card__tag">{{ post.categoryLabel }}</span>
                   <span>{{ formatDate(post.publishedAt) }}</span>
-                  <span v-if="post.featured">· 置顶</span>
                 </span>
                 <span class="post-card__title">{{ post.title }}</span>
                 <span class="post-card__excerpt">{{ post.excerpt }}</span>

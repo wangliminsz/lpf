@@ -21,7 +21,6 @@
         <view class="post__meta">
           <text class="chip">{{ item.categoryLabel }}</text>
           <text>{{ item.publishedAt }}</text>
-          <text wx:if="{{item.featured}}"> · 置顶</text>
         </view>
         <view class="post__title">{{ item.title }}</view>
         <view class="post__excerpt">{{ item.excerpt }}</view>
