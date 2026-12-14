@@ -1,0 +1,2152 @@
+{
+  "resources": [
+    {
+      "title": "香港公司注册处 · LPF 专页",
+      "category": "香港 LPF 与跨境融资",
+      "url": "https://www.cr.gov.hk/en/legislation/lpf.htm",
+      "description": "LPF 条例、登记要求与官方指引，结构设计的原始依据。",
+      "featured": true,
+      "order": 10
+    },
+    {
+      "title": "36氪",
+      "category": "资讯、社群与服务",
+      "url": "https://36kr.com",
+      "description": "创投与产业新闻，出海与融资案例更新较快。",
+      "featured": true,
+      "order": 10
+    },
+    {
+      "title": "Google Trends",
+      "category": "调研与情报工具",
+      "url": "https://trends.google.com",
+      "description": "需求趋势与区域热度验证，判断品类是否处在上升期。",
+      "featured": true,
+      "order": 10
+    },
+    {
+      "title": "亚马逊全球开店",
+      "category": "跨境零售与品牌",
+      "url": "https://sell.amazon.com",
+      "description": "欧美等站点零售主渠道，规则与费用结构需先算清。",
+      "featured": true,
+      "order": 10
+    },
+    {
+      "title": "阿里巴巴国际站",
+      "category": "B2B 外贸获客",
+      "url": "https://supplier.alibaba.com",
+      "description": "综合 B2B 询盘，配套物流、支付与信保。",
+      "featured": true,
+      "order": 10
+    },
+    {
+      "title": "国家海外综合服务平台",
+      "category": "官方政策与办事平台",
+      "url": "https://hzf.mofcom.gov.cn",
+      "description": "国别指南、风险预警、政策与办事入口，出海前的第一站。",
+      "featured": true,
+      "order": 10
+    },
+    {
+      "title": "香港证监会 SFC",
+      "category": "香港 LPF 与跨境融资",
+      "url": "https://www.sfc.hk",
+      "description": "资产管理牌照、基金监管与合规通函，判断谁可以管钱。",
+      "featured": true,
+      "order": 20
+    },
+    {
+      "title": "白鲸出海",
+      "category": "资讯、社群与服务",
+      "url": "https://www.baijingapp.com",
+      "description": "聚焦应用与游戏出海，含区域市场分析。",
+      "featured": false,
+      "order": 20
+    },
+    {
+      "title": "LinkedIn",
+      "category": "调研与情报工具",
+      "url": "https://www.linkedin.com",
+      "description": "B2B 人脉、企业背调与决策者触达。",
+      "featured": true,
+      "order": 20
+    },
+    {
+      "title": "TikTok Shop",
+      "category": "跨境零售与品牌",
+      "url": "https://seller.tiktokglobalshop.com",
+      "description": "内容电商跨境开店，适合有短视频能力的品牌。",
+      "featured": false,
+      "order": 20
+    },
+    {
+      "title": "中国制造网 Made-in-China",
+      "category": "B2B 外贸获客",
+      "url": "https://www.made-in-china.com",
+      "description": "工业品与设备类优势明显，适合制造企业。",
+      "featured": false,
+      "order": 20
+    },
+    {
+      "title": "商务部",
+      "category": "官方政策与办事平台",
+      "url": "https://www.mofcom.gov.cn",
+      "description": "贸易救济、出口管制、自贸区与 12335 服务通道。",
+      "featured": false,
+      "order": 20
+    },
+    {
+      "title": "香港金融管理局 HKMA",
+      "category": "香港 LPF 与跨境融资",
+      "url": "https://www.hkma.gov.hk",
+      "description": "银行与跨境资金安排相关监管信息。",
+      "featured": false,
+      "order": 30
+    },
+    {
+      "title": "雨果跨境",
+      "category": "资讯、社群与服务",
+      "url": "https://www.cifnews.com",
+      "description": "跨境电商资讯与服务商名录，实操内容多。",
+      "featured": false,
+      "order": 30
+    },
+    {
+      "title": "ImportYeti",
+      "category": "调研与情报工具",
+      "url": "https://www.importyeti.com",
+      "description": "美国进口提单数据，反查同行供应商与采购规模。",
+      "featured": false,
+      "order": 30
+    },
+    {
+      "title": "Shopee",
+      "category": "跨境零售与品牌",
+      "url": "https://shopee.cn",
+      "description": "东南亚与拉美市场，跨境卖家入驻入口。",
+      "featured": false,
+      "order": 30
+    },
+    {
+      "title": "环球资源 Global Sources",
+      "category": "B2B 外贸获客",
+      "url": "https://www.globalsources.com",
+      "description": "电子与供应链展会加线上询盘，买家偏采购决策层。",
+      "featured": false,
+      "order": 30
+    },
+    {
+      "title": "全国境外投资管理和服务网络系统",
+      "category": "官方政策与办事平台",
+      "url": "https://jwtz.ndrc.gov.cn",
+      "description": "境外投资备案与核准的线上入口，涉及 ODI 时先看这里。",
+      "featured": true,
+      "order": 30
+    },
+    {
+      "title": "投资推广署 InvestHK",
+      "category": "香港 LPF 与跨境融资",
+      "url": "https://www.investhk.gov.hk",
+      "description": "香港落地政策与家族办公室、基金配套说明。",
+      "featured": true,
+      "order": 40
+    },
+    {
+      "title": "亿邦动力",
+      "category": "资讯、社群与服务",
+      "url": "https://www.ebrun.com",
+      "description": "电商与品牌出海行业报道，适合看渠道变化。",
+      "featured": false,
+      "order": 40
+    },
+    {
+      "title": "Panjiva（S&P Global）",
+      "category": "调研与情报工具",
+      "url": "https://panjiva.com",
+      "description": "全球贸易与供应链数据，用于验证真实出货量。",
+      "featured": false,
+      "order": 40
+    },
+    {
+      "title": "Lazada",
+      "category": "跨境零售与品牌",
+      "url": "https://www.lazada.com",
+      "description": "东南亚六国零售渠道，本地化运营要求较高。",
+      "featured": false,
+      "order": 40
+    },
+    {
+      "title": "易派客",
+      "category": "B2B 外贸获客",
+      "url": "https://www.epec.com",
+      "description": "能源与工业品垂直 B2B，适合大型设备与耗材。",
+      "featured": false,
+      "order": 40
+    },
+    {
+      "title": "贸企通（中国贸促会）",
+      "category": "官方政策与办事平台",
+      "url": "https://www.eccpit.com",
+      "description": "商机、展会、合规与信用查询，适合找海外对口资源。",
+      "featured": false,
+      "order": 40
+    },
+    {
+      "title": "香港特区政府新闻网",
+      "category": "香港 LPF 与跨境融资",
+      "url": "https://www.news.gov.hk",
+      "description": "政策发布与施政动态的官方信息源。",
+      "featured": false,
+      "order": 50
+    },
+    {
+      "title": "晚点 LatePost",
+      "category": "资讯、社群与服务",
+      "url": "https://www.latepost.com",
+      "description": "公司与行业深度报道，用于理解竞争格局。",
+      "featured": false,
+      "order": 50
+    },
+    {
+      "title": "Statista",
+      "category": "调研与情报工具",
+      "url": "https://www.statista.com",
+      "description": "行业与市场规模数据，适合做初步测算与对比。",
+      "featured": false,
+      "order": 50
+    },
+    {
+      "title": "全球速卖通 AliExpress",
+      "category": "跨境零售与品牌",
+      "url": "https://sell.aliexpress.com",
+      "description": "覆盖广、门槛低，适合测试新品的价格带。",
+      "featured": false,
+      "order": 50
+    },
+    {
+      "title": "贸法通",
+      "category": "官方政策与办事平台",
+      "url": "https://www.ctils.com",
+      "description": "涉外法律查明与合规咨询入口，合同与争议先做法律检索。",
+      "featured": false,
+      "order": 50
+    },
+    {
+      "title": "财经事务及库务局",
+      "category": "香港 LPF 与跨境融资",
+      "url": "https://www.fstb.gov.hk",
+      "description": "基金税务优惠、制度修订等政策背景。",
+      "featured": false,
+      "order": 60
+    },
+    {
+      "title": "海关总署统计数据",
+      "category": "调研与情报工具",
+      "url": "http://stats.customs.gov.cn",
+      "description": "按商品与国别的进出口数据，验证市场容量。",
+      "featured": false,
+      "order": 60
+    },
+    {
+      "title": "Temu 卖家中心",
+      "category": "跨境零售与品牌",
+      "url": "https://seller.temu.com",
+      "description": "全托管与半托管模式，理解结算与库存责任再入驻。",
+      "featured": false,
+      "order": 60
+    },
+    {
+      "title": "中国出口信用保险公司",
+      "category": "官方政策与办事平台",
+      "url": "https://www.sinosure.com.cn",
+      "description": "海外收汇风险、国别风险评估与出口信用保险。",
+      "featured": true,
+      "order": 60
+    },
+    {
+      "title": "香港交易所 HKEX",
+      "category": "香港 LPF 与跨境融资",
+      "url": "https://www.hkex.com.hk",
+      "description": "上市规则与市场数据，判断 IPO 路径的现实门槛。",
+      "featured": false,
+      "order": 70
+    },
+    {
+      "title": "中国进出口商品交易会（广交会）",
+      "category": "调研与情报工具",
+      "url": "https://www.cantonfair.org.cn",
+      "description": "获取采购商与同类供应商信息的传统渠道。",
+      "featured": false,
+      "order": 70
+    },
+    {
+      "title": "Google Ads",
+      "category": "跨境零售与品牌",
+      "url": "https://ads.google.com",
+      "description": "独立站引流与搜索需求验证，先跑小预算测试。",
+      "featured": false,
+      "order": 70
+    },
+    {
+      "title": "智南针（海外知识产权）",
+      "category": "官方政策与办事平台",
+      "url": "https://www.worldip.cn",
+      "description": "海外专利商标检索与风险排查，品牌出海前必做。",
+      "featured": false,
+      "order": 70
+    },
+    {
+      "title": "香港贸易发展局 HKTDC",
+      "category": "香港 LPF 与跨境融资",
+      "url": "https://www.hktdc.com",
+      "description": "商贸对接、展会与研究，连接香港产业资源。",
+      "featured": false,
+      "order": 80
+    },
+    {
+      "title": "汉诺威工业博览会",
+      "category": "调研与情报工具",
+      "url": "https://www.hannovermesse.de",
+      "description": "工业设备类展会，适合接触欧洲采购与技术伙伴。",
+      "featured": false,
+      "order": 80
+    },
+    {
+      "title": "Meta for Business",
+      "category": "跨境零售与品牌",
+      "url": "https://business.facebook.com",
+      "description": "社媒投放与再营销，注意各地广告与隐私合规。",
+      "featured": false,
+      "order": 80
+    },
+    {
+      "title": "中国技术性贸易措施网 TBT-SPS",
+      "category": "官方政策与办事平台",
+      "url": "https://www.tbtsps.cn",
+      "description": "各国技术标准与通报壁垒查询，避免到港被退运。",
+      "featured": false,
+      "order": 80
+    },
+    {
+      "title": "AVCJ（亚洲创投期刊）",
+      "category": "香港 LPF 与跨境融资",
+      "url": "https://www.avcj.com",
+      "description": "亚洲私募与创投交易动态，了解基金募资环境。",
+      "featured": false,
+      "order": 90
+    },
+    {
+      "title": "内地企业出海平台（香港贸发局）",
+      "category": "官方政策与办事平台",
+      "url": "https://goglobal.gov.hk",
+      "description": "香港作为出海枢纽的落地配套服务与政策说明。",
+      "featured": true,
+      "order": 90
+    },
+    {
+      "title": "香港经济日报",
+      "category": "香港 LPF 与跨境融资",
+      "url": "https://www.hket.com",
+      "description": "香港本地财经与政策解读，跟进市场情绪。",
+      "featured": false,
+      "order": 100
+    }
+  ],
+  "newsSources": [
+    {
+      "title": "香港政府新闻公报",
+      "kind": "rss",
+      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "query": null,
+      "categories": [
+        "policy",
+        "hk_fund",
+        "risk"
+      ],
+      "keywords": "基金,证监会,有限合伙,家族办公室,投资,税务,上市,金融",
+      "enabled": true,
+      "order": 10,
+      "notes": null
+    },
+    {
+      "title": "界面新闻",
+      "kind": "rss",
+      "url": "https://a.jiemian.com/index.php?m=article&a=rss",
+      "query": null,
+      "categories": [],
+      "keywords": "",
+      "enabled": true,
+      "order": 20,
+      "notes": null
+    },
+    {
+      "title": "钛媒体",
+      "kind": "rss",
+      "url": "https://www.tmtpost.com/rss.xml",
+      "query": null,
+      "categories": [],
+      "keywords": "",
+      "enabled": true,
+      "order": 30,
+      "notes": null
+    },
+    {
+      "title": "华尔街见闻",
+      "kind": "rss",
+      "url": "https://dedicated.wallstreetcn.com/rss.xml",
+      "query": null,
+      "categories": [
+        "markets",
+        "deals"
+      ],
+      "keywords": "",
+      "enabled": true,
+      "order": 40,
+      "notes": null
+    },
+    {
+      "title": "新浪财经",
+      "kind": "rss",
+      "url": "https://rss.sina.com.cn/roll/finance/hot_roll.xml",
+      "query": null,
+      "categories": [
+        "markets",
+        "deals"
+      ],
+      "keywords": "",
+      "enabled": true,
+      "order": 50,
+      "notes": null
+    },
+    {
+      "title": "中国新闻网",
+      "kind": "rss",
+      "url": "http://www.chinanews.com.cn/rss/scroll-news.xml",
+      "query": null,
+      "categories": [],
+      "keywords": "",
+      "enabled": true,
+      "order": 60,
+      "notes": null
+    },
+    {
+      "title": "经济观察报",
+      "kind": "rss",
+      "url": "https://www.eeo.com.cn/rss.xml",
+      "query": null,
+      "categories": [],
+      "keywords": "",
+      "enabled": true,
+      "order": 70,
+      "notes": null
+    },
+    {
+      "title": "雷锋网",
+      "kind": "rss",
+      "url": "https://www.leiphone.com/feed",
+      "query": null,
+      "categories": [],
+      "keywords": "",
+      "enabled": true,
+      "order": 80,
+      "notes": null
+    },
+    {
+      "title": "爱范儿",
+      "kind": "rss",
+      "url": "https://www.ifanr.com/feed",
+      "query": null,
+      "categories": [],
+      "keywords": "",
+      "enabled": true,
+      "order": 90,
+      "notes": null
+    },
+    {
+      "title": "极客公园",
+      "kind": "rss",
+      "url": "https://www.geekpark.net/rss",
+      "query": null,
+      "categories": [],
+      "keywords": "",
+      "enabled": true,
+      "order": 100,
+      "notes": null
+    },
+    {
+      "title": "199IT 数据资讯",
+      "kind": "rss",
+      "url": "https://www.199it.com/feed",
+      "query": null,
+      "categories": [],
+      "keywords": "",
+      "enabled": true,
+      "order": 110,
+      "notes": null
+    },
+    {
+      "title": "雪球热帖",
+      "kind": "rss",
+      "url": "https://xueqiu.com/hots/topic/rss",
+      "query": null,
+      "categories": [
+        "markets"
+      ],
+      "keywords": "",
+      "enabled": true,
+      "order": 120,
+      "notes": null
+    }
+  ],
+  "feishuGroups": [
+    {
+      "title": "融通出海 · 每日资讯群",
+      "topics": [
+        "daily"
+      ],
+      "enabled": true,
+      "order": 10,
+      "notes": null
+    }
+  ],
+  "posts": [
+    {
+      "title": "银行隔着一层、上市又太远，香港 LPF 能帮出海企业吗？",
+      "slug": "lpf-can-help-going-global",
+      "excerpt": "出海企业真正缺的往往不是「一笔钱」，而是接住时间错配的结构。本文按九个问题拆开：卡点、银行为什么隔一层、上市为何不现实、LPF 能装什么、一笔产业资金的账、什么项目值得、什么会出事、正确顺序与结论。",
+      "category": "structure",
+      "cover": null,
+      "body": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "children": [
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "很多出海企业的问题，不是没有订单，而是订单跑在现金流前面：先备货、先垫运费、先给账期，钱却在半年后才回来。银行说要抵押，股权投资人说要增长故事，上市更像另一个世界的事。中间这段资金，到底该怎么接？这篇长文按九个问题拆开讲。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "01 企业老板真正卡住的是什么",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "表面看是缺钱，实际是三件事叠在一起：时间错配——备货与账期把现金压住；风险无法被定价——境外主体、跨境担保、订单真实性都难以核实；结构缺位——没有一个出资方愿意接受的载体。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "所以只谈「缺多少」永远谈不出结果。要谈的是：钱进来之后靠什么现金流还、多久能还、还不上的时候谁承担、承担到什么程度。这四个问题清楚了，工具才有讨论的意义。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "02 银行为什么隔着一层",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "银行不是不愿意做，而是它的产品逻辑要求三件事：可确权的抵押物、可核验的现金流、可执行的追索路径。跨境场景里，这三件事都容易断。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "抵押物在境外，境内银行难以处置，处置成本也不可控；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "内保外贷有额度与用途限制，审批链条长，落地时间慢；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "境外子公司报表不规范，授信评级与额度测算都缺少基础；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "出口信用保险能覆盖部分收汇风险，但不覆盖订单与经营风险。",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "所以银行隔着一层，往往不是「关系不到位」，而是风险还没有被装进它能接受的结构里。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "03 上市为什么暂时不现实",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "上市不是一次融资动作，而是合规与治理的终局考试：收入规模、关联交易、税务合规、历史沿革、内控与信息披露，任何一项都可能让进程停摆。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "对多数出海企业，境外上市的现实门槛还包括：可比的估值、持续的审计成本、至少两到三年的规范运行。把上市当成「下一轮融资的替代方案」，往往既错过窗口，也错过更合适的工具。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "04 LPF 能装什么、不能装什么",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "LPF 是香港的有限合伙基金载体，由 GP（普通合伙人）管理、LP（有限合伙人）出资，通过有限合伙协议约定出资、分配、退出与违约。它能装：未上市企业的股权、可转债、夹层安排、项目公司股权，以及围绕真实交易的封闭项目资金。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "它不能装：存贷业务、公开募集、保本或固定收益承诺，也不能替代银行授信与支付结算。GP 通常需要持牌资产管理人，LP 多为专业投资者，基金本身要履行注册、审计与反洗钱义务。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "一句话：LPF 是「愿意承担风险的资本」的组织方式，不是「变出钱」的机器。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "05 一笔产业资金的账：成本、期限与退出",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "讨论结构前先把账算清楚。一笔基金资金通常包含六类成本，任何一项漏算，后面的条款都会变味：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "资金成本：出资方要求的风险回报，随项目与市场变化，不存在统一报价；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "管理费：覆盖团队与日常运营，行业常见区间为每年 1.5%–2%；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "设立与尽调：律师、审计、估值与合规核查，属于一次性支出；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "持续费用：托管、审计、年度申报与合规维护，按年发生；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "风险准备：坏账或项目失败的缓冲，必须预先计入定价；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "时间成本：从接触到资金落地通常三到六个月，期限一般三到五年。",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "把这些加总，会发现一个常被忽略的事实：如果主营毛利覆盖不了「资金成本 + 风险溢价 + 时间成本」，任何结构都只是把问题推后。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "06 什么项目值得",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "订单与回款可验证，能被第三方数据或单据交叉核对；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "毛利能覆盖资金成本，并留出足够的风险缓冲；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "资金用途与期限匹配，短钱不投长资产；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "有可执行的抓手：股权、担保、监管账户或货物监管；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "愿意透明：接受尽调、接受信息披露与投后管理。",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "满足这些条件，才有资格讨论「用哪种工具」；不满足，先补经营比先找钱更划算。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "07 什么项目会出事",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "短贷长投：用一年期的钱建三五年才回本的产能；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "自融与资金混用：关联方来回倒，出资方无法判断真实用途；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "订单造假或集中度过高：一个大客户消失，现金流立刻断裂；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "没有退出路径：只能指望「下一轮」接盘；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "把基金当资金池：混同管理、滚动兑付，风险必然累积。",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "这些不是运气问题，而是结构设计从一开始就错了。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "08 正确顺序",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "顺序错了，努力会变成成本。比较稳妥的路径是：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "先算账：把现金流、毛利、账期与资金缺口算到月度；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "再补经营：能自己改善的先改善，降低对外部资金的依赖；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "选工具：银行、供应链金融、股权、可转债、LPF 各有适用边界；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "搭结构：主体、协议、担保、托管与信息披露一起设计；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "找持牌方：管理人、律师、审计与托管各就各位；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "小步试：先做一笔可验证的交易，再谈规模化；",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "复盘：记录条款、成本与执行问题，形成自己的判断标准。",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "09 结论",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "LPF 不是答案，而是工具箱里的一件工具。它能帮一部分企业把「愿意承担风险的资本」组织起来，接住银行与上市之间的那段资金；但它对项目质量、透明度与期限匹配的要求更高，也更不适合投机。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "如果读完这篇，你更清楚自己卡在哪一环、下一步该补什么，这篇长文就达到了目的。需要具体讨论时，带着数据来完成一次架构初谈，比先问「能不能做」更有用。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "免责声明：本文为一般信息与结构说明，不构成法律、税务、投资、募资或放贷建议，也不构成对任何基金份额或融资项目的要约。LPF 为基金注册载体，本身并非银行牌照、放债人牌照或 SFC 资产管理牌照；具体安排须由持牌机构、香港律师与合规专业人士审核。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "html": "<p>很多出海企业的问题，不是没有订单，而是订单跑在现金流前面：先备货、先垫运费、先给账期，钱却在半年后才回来。银行说要抵押，股权投资人说要增长故事，上市更像另一个世界的事。中间这段资金，到底该怎么接？这篇长文按九个问题拆开讲。</p><h2>01 企业老板真正卡住的是什么</h2><p>表面看是缺钱，实际是三件事叠在一起：时间错配——备货与账期把现金压住；风险无法被定价——境外主体、跨境担保、订单真实性都难以核实；结构缺位——没有一个出资方愿意接受的载体。</p><p>所以只谈「缺多少」永远谈不出结果。要谈的是：钱进来之后靠什么现金流还、多久能还、还不上的时候谁承担、承担到什么程度。这四个问题清楚了，工具才有讨论的意义。</p><h2>02 银行为什么隔着一层</h2><p>银行不是不愿意做，而是它的产品逻辑要求三件事：可确权的抵押物、可核验的现金流、可执行的追索路径。跨境场景里，这三件事都容易断。</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><p>抵押物在境外，境内银行难以处置，处置成本也不可控；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><p>内保外贷有额度与用途限制，审批链条长，落地时间慢；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><p>境外子公司报表不规范，授信评级与额度测算都缺少基础；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><p>出口信用保险能覆盖部分收汇风险，但不覆盖订单与经营风险。</p></li></ul><p>所以银行隔着一层，往往不是「关系不到位」，而是风险还没有被装进它能接受的结构里。</p><h2>03 上市为什么暂时不现实</h2><p>上市不是一次融资动作，而是合规与治理的终局考试：收入规模、关联交易、税务合规、历史沿革、内控与信息披露，任何一项都可能让进程停摆。</p><p>对多数出海企业，境外上市的现实门槛还包括：可比的估值、持续的审计成本、至少两到三年的规范运行。把上市当成「下一轮融资的替代方案」，往往既错过窗口，也错过更合适的工具。</p><h2>04 LPF 能装什么、不能装什么</h2><p>LPF 是香港的有限合伙基金载体，由 GP（普通合伙人）管理、LP（有限合伙人）出资，通过有限合伙协议约定出资、分配、退出与违约。它能装：未上市企业的股权、可转债、夹层安排、项目公司股权，以及围绕真实交易的封闭项目资金。</p><p>它不能装：存贷业务、公开募集、保本或固定收益承诺，也不能替代银行授信与支付结算。GP 通常需要持牌资产管理人，LP 多为专业投资者，基金本身要履行注册、审计与反洗钱义务。</p><p>一句话：LPF 是「愿意承担风险的资本」的组织方式，不是「变出钱」的机器。</p><h2>05 一笔产业资金的账：成本、期限与退出</h2><p>讨论结构前先把账算清楚。一笔基金资金通常包含六类成本，任何一项漏算，后面的条款都会变味：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><p>资金成本：出资方要求的风险回报，随项目与市场变化，不存在统一报价；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><p>管理费：覆盖团队与日常运营，行业常见区间为每年 1.5%–2%；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><p>设立与尽调：律师、审计、估值与合规核查，属于一次性支出；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><p>持续费用：托管、审计、年度申报与合规维护，按年发生；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><p>风险准备：坏账或项目失败的缓冲，必须预先计入定价；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><p>时间成本：从接触到资金落地通常三到六个月，期限一般三到五年。</p></li></ul><p>把这些加总，会发现一个常被忽略的事实：如果主营毛利覆盖不了「资金成本 + 风险溢价 + 时间成本」，任何结构都只是把问题推后。</p><h2>06 什么项目值得</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><p>订单与回款可验证，能被第三方数据或单据交叉核对；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><p>毛利能覆盖资金成本，并留出足够的风险缓冲；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><p>资金用途与期限匹配，短钱不投长资产；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><p>有可执行的抓手：股权、担保、监管账户或货物监管；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><p>愿意透明：接受尽调、接受信息披露与投后管理。</p></li></ul><p>满足这些条件，才有资格讨论「用哪种工具」；不满足，先补经营比先找钱更划算。</p><h2>07 什么项目会出事</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><p>短贷长投：用一年期的钱建三五年才回本的产能；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><p>自融与资金混用：关联方来回倒，出资方无法判断真实用途；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><p>订单造假或集中度过高：一个大客户消失，现金流立刻断裂；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><p>没有退出路径：只能指望「下一轮」接盘；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><p>把基金当资金池：混同管理、滚动兑付，风险必然累积。</p></li></ul><p>这些不是运气问题，而是结构设计从一开始就错了。</p><h2>08 正确顺序</h2><p>顺序错了，努力会变成成本。比较稳妥的路径是：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><p>先算账：把现金流、毛利、账期与资金缺口算到月度；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><p>再补经营：能自己改善的先改善，降低对外部资金的依赖；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><p>选工具：银行、供应链金融、股权、可转债、LPF 各有适用边界；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><p>搭结构：主体、协议、担保、托管与信息披露一起设计；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><p>找持牌方：管理人、律师、审计与托管各就各位；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><p>小步试：先做一笔可验证的交易，再谈规模化；</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><p>复盘：记录条款、成本与执行问题，形成自己的判断标准。</p></li></ul><h2>09 结论</h2><p>LPF 不是答案，而是工具箱里的一件工具。它能帮一部分企业把「愿意承担风险的资本」组织起来，接住银行与上市之间的那段资金；但它对项目质量、透明度与期限匹配的要求更高，也更不适合投机。</p><p>如果读完这篇，你更清楚自己卡在哪一环、下一步该补什么，这篇长文就达到了目的。需要具体讨论时，带着数据来完成一次架构初谈，比先问「能不能做」更有用。</p><p>免责声明：本文为一般信息与结构说明，不构成法律、税务、投资、募资或放贷建议，也不构成对任何基金份额或融资项目的要约。LPF 为基金注册载体，本身并非银行牌照、放债人牌照或 SFC 资产管理牌照；具体安排须由持牌机构、香港律师与合规专业人士审核。</p>",
+      "tags": "LPF, 出海融资, 结构设计, 合规",
+      "author": "融通出海编辑组",
+      "reviewer": "合规顾问",
+      "readingTime": "约 12 分钟",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "featured": true,
+      "status": "published",
+      "metaTitle": null,
+      "metaDescription": null,
+      "ogImage": null
+    },
+    {
+      "title": "我们为什么要开这个「洞察」栏目",
+      "slug": "why-insight",
+      "excerpt": "出海资讯讲时效，洞察讲结构。这个栏目只写三类内容：结构设计、融资工具与合规边界，每篇回答「解决什么、代价是什么、什么情况下不该做」。",
+      "category": "structure",
+      "cover": null,
+      "body": {
+        "root": {
+          "version": 1,
+          "children": [
+            {
+              "version": 1,
+              "children": [
+                {
+                  "detail": 0,
+                  "version": 1,
+                  "text": "「出海资讯」负责时效，告诉你今天发生了什么；「洞察」负责把一件事讲透，告诉你为什么这样设计、边界在哪里。两个栏目分工不同，都不构成投资建议。",
+                  "style": "",
+                  "type": "text",
+                  "mode": "normal",
+                  "format": 0
+                }
+              ],
+              "type": "paragraph",
+              "direction": "ltr",
+              "indent": 0,
+              "format": ""
+            },
+            {
+              "tag": "h2",
+              "version": 1,
+              "children": [
+                {
+                  "detail": 0,
+                  "version": 1,
+                  "text": "一、这里会写什么",
+                  "style": "",
+                  "type": "text",
+                  "mode": "normal",
+                  "format": 0
+                }
+              ],
+              "type": "heading",
+              "direction": "ltr",
+              "indent": 0,
+              "format": ""
+            },
+            {
+              "version": 1,
+              "children": [
+                {
+                  "detail": 0,
+                  "version": 1,
+                  "text": "我们只写三类内容：结构设计（LPF 与公司、开曼基金、SPV 的关系）、融资工具（股权、可转债、夹层、供应链金融分别适合什么阶段）、合规边界（牌照、AML、资金跨境与信息披露）。",
+                  "style": "",
+                  "type": "text",
+                  "mode": "normal",
+                  "format": 0
+                }
+              ],
+              "type": "paragraph",
+              "direction": "ltr",
+              "indent": 0,
+              "format": ""
+            },
+            {
+              "version": 1,
+              "children": [
+                {
+                  "detail": 0,
+                  "version": 1,
+                  "text": "每篇尽量回答三个问题：这件事解决什么、代价是什么、什么情况下不应该做。没有这三个答案的题目，我们就不写。",
+                  "style": "",
+                  "type": "text",
+                  "mode": "normal",
+                  "format": 0
+                }
+              ],
+              "type": "paragraph",
+              "direction": "ltr",
+              "indent": 0,
+              "format": ""
+            },
+            {
+              "tag": "h2",
+              "version": 1,
+              "children": [
+                {
+                  "detail": 0,
+                  "version": 1,
+                  "text": "二、怎么写",
+                  "style": "",
+                  "type": "text",
+                  "mode": "normal",
+                  "format": 0
+                }
+              ],
+              "type": "heading",
+              "direction": "ltr",
+              "indent": 0,
+              "format": ""
+            },
+            {
+              "version": 1,
+              "children": [
+                {
+                  "detail": 0,
+                  "version": 1,
+                  "text": "先由产业侧梳理真实场景与算账逻辑，再由合规侧逐句复核表述，涉及牌照、募资、放贷与收益的部分一律保守处理。发布前统一检查：不承诺收益、不承诺放款、不出现「保本」表述。",
+                  "style": "",
+                  "type": "text",
+                  "mode": "normal",
+                  "format": 0
+                }
+              ],
+              "type": "paragraph",
+              "direction": "ltr",
+              "indent": 0,
+              "format": ""
+            },
+            {
+              "tag": "h2",
+              "version": 1,
+              "children": [
+                {
+                  "detail": 0,
+                  "version": 1,
+                  "text": "三、你可以怎么用",
+                  "style": "",
+                  "type": "text",
+                  "mode": "normal",
+                  "format": 0
+                }
+              ],
+              "type": "heading",
+              "direction": "ltr",
+              "indent": 0,
+              "format": ""
+            },
+            {
+              "version": 1,
+              "children": [
+                {
+                  "detail": 0,
+                  "version": 1,
+                  "text": "如果你正在评估是否要用香港 LPF 承接境外资金，建议先读结构设计类文章，再带着具体问题来一次架构初谈。初谈只讨论问题、条件与下一步，不收款、不签约、不承诺结果。",
+                  "style": "",
+                  "type": "text",
+                  "mode": "normal",
+                  "format": 0
+                }
+              ],
+              "type": "paragraph",
+              "direction": "ltr",
+              "indent": 0,
+              "format": ""
+            }
+          ],
+          "type": "root",
+          "direction": "ltr",
+          "indent": 0,
+          "format": ""
+        }
+      },
+      "html": "<p>「出海资讯」负责时效，告诉你今天发生了什么；「洞察」负责把一件事讲透，告诉你为什么这样设计、边界在哪里。两个栏目分工不同，都不构成投资建议。</p><h2>一、这里会写什么</h2><p>我们只写三类内容：结构设计（LPF 与公司、开曼基金、SPV 的关系）、融资工具（股权、可转债、夹层、供应链金融分别适合什么阶段）、合规边界（牌照、AML、资金跨境与信息披露）。</p><p>每篇尽量回答三个问题：这件事解决什么、代价是什么、什么情况下不应该做。没有这三个答案的题目，我们就不写。</p><h2>二、怎么写</h2><p>先由产业侧梳理真实场景与算账逻辑，再由合规侧逐句复核表述，涉及牌照、募资、放贷与收益的部分一律保守处理。发布前统一检查：不承诺收益、不承诺放款、不出现「保本」表述。</p><h2>三、你可以怎么用</h2><p>如果你正在评估是否要用香港 LPF 承接境外资金，建议先读结构设计类文章，再带着具体问题来一次架构初谈。初谈只讨论问题、条件与下一步，不收款、不签约、不承诺结果。</p>",
+      "tags": "栏目说明, LPF, 合规",
+      "author": "融通出海编辑组",
+      "reviewer": "合规顾问",
+      "readingTime": "约 4 分钟",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "featured": true,
+      "status": "published",
+      "metaTitle": null,
+      "metaDescription": null,
+      "ogImage": null
+    }
+  ],
+  "dailyBriefs": [
+    {
+      "date": "2026-12-14",
+      "headline": "外汇便利化加码，跨境资金与合规并重",
+      "lead": "今日重点在外汇局优化跨境投融资便利化政策，并表态有序扩大外汇领域开放，对出海企业的跨境资金调度是直接利好。香港方面，量子安全联络小组首次会议提示数字合规新议题。海外市场加息预期反复，融资窗口仍需谨慎评估。",
+      "items": [
+        {
+          "id": "6b20117f07f31c56d9c4f5cb",
+          "category": "policy",
+          "title": "国家外汇管理局：有序扩大外汇领域高水平自主开放",
+          "note": "外汇领域开放节奏明确，企业可提前梳理跨境收支与利润汇回路径，与银行沟通额度安排。",
+          "source": "经济观察报",
+          "url": "http://www.eeo.com.cn/2026/1214/1125509.shtml",
+          "published": "2026-12-14T14:52:16+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5cc",
+          "category": "policy",
+          "title": "国家外汇管理局发布关于进一步优化跨境投融资便利化政策有关事宜的通知",
+          "note": "投融资便利化细则落地，关注外债登记、资金池等条款变化，评估对境外子公司注资效率的影响。",
+          "source": "经济观察报",
+          "url": "http://www.eeo.com.cn/2026/1214/1125485.shtml",
+          "published": "2026-12-14T13:52:20+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5cd",
+          "category": "policy",
+          "title": "从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”",
+          "note": "海南安商惠企组合拳侧重政策直达，若在琼设有主体，可对接园区确认适用条件与申报流程。",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748673.shtml",
+          "published": "2026-12-14T14:53:46+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5ce",
+          "category": "hk_fund",
+          "title": "香港量子安全聯絡小組舉行首次會議（附圖）",
+          "note": "香港量子安全联络小组启动，涉及金融与通信基础设施，出海企业应关注后续加密标准与数据合规要求。",
+          "source": "香港政府新闻公报",
+          "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400586.htm",
+          "published": "2026-12-14T11:06:00+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5cf",
+          "category": "hk_fund",
+          "title": "国铁广州局将实施新列车运行图 实现山东高铁直达香港",
+          "note": "山东高铁直达香港，人员往来更便利，对在港设点或频繁赴港洽谈的团队可优化差旅安排。",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748650.shtml",
+          "published": "2026-12-14T13:52:14+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5d0",
+          "category": "hk_fund",
+          "title": "駐倫敦經貿辦在哥本哈根展示香港電影（附圖）",
+          "note": "香港经贸易办在哥本哈根推广电影，属文化输出动作，对出海企业品牌本地化传播有参考价值。",
+          "source": "香港政府新闻公报",
+          "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121200038.htm",
+          "published": "2026-12-14T13:13:00+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5d1",
+          "category": "deals",
+          "title": "延迟IPO与巨额资金缺口，Nscale能否等来“英伟达银行”再次出手",
+          "note": "AI基础设施公司IPO延迟且资金缺口大，提示境外科技类融资对现金流要求高，出海企业应预留缓冲。",
+          "source": "华尔街见闻",
+          "url": "https://wallstreetcn.com/articles/3788054",
+          "published": "2026-12-14T12:16:09+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5d2",
+          "category": "deals",
+          "title": "智立方“追光”再抛12亿定增，实控人高位减持、低位募资引争议",
+          "note": "定增与实控人减持并存引发争议，提醒企业在境外融资中注意估值节奏与信息披露的一致性。",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8239961.html",
+          "published": "2026-12-14T10:26:19+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5d3",
+          "category": "deals",
+          "title": "苏宁环球：不排除择机通过收并购方式收购优质医美资产",
+          "note": "医美资产收并购意向属境内交易，但反映并购融资需求，出海企业可关注跨境并购的资金安排。",
+          "source": "界面新闻",
+          "url": "https://www.jiemian.com/article/15446359.html",
+          "published": "2026-12-14T14:00:22+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5d4",
+          "category": "markets",
+          "title": "美国圣路易斯联储主席Musalem：要将通胀率降至2%，我们需要“几次”加息",
+          "note": "美联储官员称需“几次”加息，美元融资成本或维持高位，境外借款企业应重估利率敞口。",
+          "source": "华尔街见闻",
+          "url": "https://wallstreetcn.com/articles/3788061",
+          "published": "2026-12-14T13:27:31+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5d5",
+          "category": "markets",
+          "title": "精准预测沃什“言行”，Citadel证券预言：美联储不会对美股“视而不见”，明年3月后停止加息",
+          "note": "机构预测明年3月后停止加息，市场预期分歧大，企业做汇率与利率对冲不宜押注单一情景。",
+          "source": "华尔街见闻",
+          "url": "https://wallstreetcn.com/articles/3787995",
+          "published": "2026-12-14T03:02:44+00:00"
+        },
+        {
+          "id": "6b20117f07f31c56d9c4f5d6",
+          "category": "risk",
+          "title": "欧盟以网络攻击为由制裁伊朗3名个人和1个实体",
+          "note": "欧盟以网络攻击为由制裁伊朗实体，提示地缘合规风险外溢，出海企业需筛查交易对手与制裁名单。",
+          "source": "界面新闻",
+          "url": "https://www.jiemian.com/article/15446379.html",
+          "published": "2026-12-14T14:18:46+00:00"
+        }
+      ],
+      "takeaway": "优先对接外汇局新政，梳理跨境资金路径与外债安排；同时复核交易对手制裁筛查与境外融资的利率敞口，避免押注单一加息情景。",
+      "riskNote": "美联储加息路径预期分歧明显，美元融资成本可能高位延续；欧盟制裁范围扩大，交易对手合规筛查不可松懈。",
+      "status": "published",
+      "generatedAt": "2026-12-14T15:55+00:00"
+    }
+  ]
+}
