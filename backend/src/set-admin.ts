@@ -82,6 +82,14 @@ async function main() {
     payload.logger.info(`已创建管理员：${email}`)
   }
 
+  // 自检：用刚设置的密码走一次 Payload 登录，确认哈希写入成功
+  try {
+    await payload.login({ collection: 'users', email, password })
+    console.log('[set-admin] 自检登录成功')
+  } catch (error) {
+    console.error('[set-admin] 自检登录失败，请检查 Users 集合配置：', error)
+  }
+
   process.exit(0)
 }
 
