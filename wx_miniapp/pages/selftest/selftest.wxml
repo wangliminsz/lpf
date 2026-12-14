@@ -1,0 +1,64 @@
+<view class="page">
+  <view class="container">
+    <view class="eyebrow" style="margin-top: 40rpx">企业自测</view>
+    <view class="h1">10 道题，先做一次规则化初筛</view>
+    <view class="lead">
+      不收集证件与敏感资料。题目只覆盖行业阶段、订单、毛利、资金用途、期限、担保与合规基础，
+      用于判断下一步该谈银行、供应链、股权，还是暂缓。
+    </view>
+
+    <view class="progress">已答 {{ answered }} / 10</view>
+
+    <view wx:for="{{questions}}" wx:key="id" class="q">
+      <view class="q__label">{{ index + 1 }}. {{ item.label }}</view>
+      <view
+        wx:for="{{item.options}}"
+        wx:for-item="option"
+        wx:for-index="oi"
+        wx:key="label"
+        class="option {{answers[item.id] === oi ? 'option--on' : ''}}"
+        data-qid="{{item.id}}"
+        data-index="{{oi}}"
+        bindtap="choose"
+      >
+        <view class="option__dot {{answers[item.id] === oi ? 'option__dot--on' : ''}}"></view>
+        <view class="option__text">{{ option.label }}</view>
+      </view>
+    </view>
+
+    <view class="btn btn--primary" style="margin-top: 40rpx" bindtap="submit">
+      查看初筛结果
+    </view>
+    <view class="btn btn--ghost" style="margin-top: 18rpx" bindtap="reset">重新填写</view>
+
+    <view wx:if="{{submitted && result}}" class="result result--{{result.key}}">
+      <view class="result__score">{{ score }} <text class="result__total">/ 20</text></view>
+      <view class="result__kicker">初筛结论</view>
+      <view class="result__title">{{ result.title }}</view>
+      <view class="result__desc">{{ result.desc }}</view>
+      <view class="result__next">{{ result.next }}</view>
+
+      <view class="send">
+        <view class="send__label">想要一份书面解读？留下邮箱或手机号（可选）</view>
+        <input
+          class="send__input"
+          placeholder="邮箱或手机号"
+          placeholder-class="send__ph"
+          value="{{contact}}"
+          bindinput="onContactInput"
+        />
+        <view class="btn btn--ghost" bindtap="sendResult">
+          {{ sending ? '发送中…' : '发送结果' }}
+        </view>
+        <view wx:if="{{sendError}}" class="send__error">{{ sendError }}</view>
+        <view wx:if="{{sendStatus}}" class="send__status">{{ sendStatus }}</view>
+      </view>
+    </view>
+
+    <view class="btn btn--ghost" style="margin-top: 28rpx" bindtap="goContact">带着结果预约沟通</view>
+
+    <view class="footnote">
+      本结果仅为规则化初筛，不代表投资、授信或融资批准，也不构成任何承诺。
+    </view>
+  </view>
+</view>

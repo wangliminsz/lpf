@@ -1,0 +1,102 @@
+<view class="page">
+  <view class="hero container">
+    <view class="eyebrow">
+      <view class="eyebrow__dot"></view>
+      中国企业出海 × 香港 LPF
+    </view>
+    <view class="h1">银行隔着一层，</view>
+    <view class="h1 h1--line2">上市又太远</view>
+    <view class="hero__accent">中间这段资金，怎么接？</view>
+    <view class="hero__slogan">{{ slogan }}</view>
+    <view class="hero__desc">
+      香港有限合伙基金（LPF）自 2020 年实施，为私募资本提供本地有限合伙载体。它不是银行、不是放贷牌照，
+      也不是低成本资金池；它可能用于组织愿意承担风险的股权、可转债、夹层及封闭项目资金。
+    </view>
+
+  </view>
+
+  <view class="container">
+    <view class="entry-grid">
+      <view
+        wx:for="{{entries}}"
+        wx:key="title"
+        class="entry"
+        data-url="{{item.url}}"
+        bindtap="goEntry"
+      >
+        <view class="entry__title">{{ item.title }}</view>
+        <view class="entry__desc">{{ item.desc }}</view>
+      </view>
+    </view>
+
+    <view class="section">
+      <view class="eyebrow">LPF 入门</view>
+      <view class="h2">什么是 LPF</view>
+      <view class="lead">
+        LPF 是香港的有限合伙基金：由普通合伙人（GP）管理、有限合伙人（LP）出资，
+        通过有限合伙协议约定出资、分配、退出与违约。它解决的不是「自动变出钱」，
+        而是把有风险承受能力的资本，按清晰的协议与治理规则投向成长型项目。
+      </view>
+      <view class="card">
+        <view class="h3">三条边界，先说清楚</view>
+        <view class="item">
+          <view class="desc">它不是银行：不放贷、不吸收存款，没有放债人牌照。</view>
+        </view>
+        <view class="item">
+          <view class="desc">它不是保本产品：投资有风险，不得承诺收益或本金安全。</view>
+        </view>
+        <view class="item">
+          <view class="desc">它不是公开募资：只能向特定对象（多为专业投资者）募集。</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="section">
+      <view class="eyebrow">融资工具箱</view>
+      <view class="h2">四种工具，对应四种阶段</view>
+      <view class="card" wx:for="{{tools}}" wx:key="name">
+        <view class="h3">{{ item.name }}</view>
+        <view class="meta">适合：{{ item.fit }}</view>
+        <view class="desc" style="margin-top: 10rpx">{{ item.note }}</view>
+      </view>
+    </view>
+
+    <view class="section">
+      <view class="eyebrow">风险与红线</view>
+      <view class="h2">LPF 不做这些事</view>
+      <view class="card">
+        <view class="item" wx:for="{{risks}}" wx:key="*this">
+          <view class="desc">{{ item }}</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="section">
+      <view class="eyebrow">关于与合作</view>
+      <view class="h2">产业侧 + 合规侧一起维护</view>
+      <view class="lead">
+        这个号由产业侧与合规侧的人一起维护：前者看订单、算账和落地，后者看结构、牌照和边界。
+        融通出海不承诺结果，只把判断依据讲清楚。涉及牌照、募资、放债、税务与收益安排的表述，
+        上线前由持牌机构与香港律师复核。
+      </view>
+    </view>
+
+    <view class="section next">
+      <view class="eyebrow">下一步</view>
+      <view class="h2">先自测，再决定要不要谈</view>
+      <view class="lead">
+        读完上面的结构与边界，用 10 道题判断自己处在哪一档；需要具体讨论时，再约一次架构初谈。
+      </view>
+      <view class="hero__actions">
+        <view class="btn btn--primary" bindtap="goSelftest">先做 10 题自测</view>
+        <view class="btn btn--ghost" bindtap="goContact">预约架构初谈</view>
+      </view>
+    </view>
+
+    <view class="footnote">
+      本站内容仅用于制度科普、行业研究与一般信息说明，不构成法律、税务、投资、募资或放贷建议，
+      也不构成对任何证券、基金份额或融资项目的要约、招揽或承诺。香港 LPF 是有限合伙基金注册载体，
+      本身并非银行牌照、放债人牌照或 SFC 资产管理牌照。
+    </view>
+  </view>
+</view>

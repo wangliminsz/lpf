@@ -1,0 +1,32 @@
+<view class="page">
+  <view class="container">
+    <view wx:if="{{loading}}" class="state">正在加载…</view>
+    <view wx:elif="{{missing}}" class="state">文章不存在或尚未发布。</view>
+
+    <block wx:elif="{{post}}">
+      <view style="padding-top: 36rpx">
+        <text class="chip">{{ post.categoryLabel }}</text>
+        <view class="h1">{{ post.title }}</view>
+        <view wx:if="{{post.excerpt}}" class="lead">{{ post.excerpt }}</view>
+        <view class="meta">
+          {{ post.publishedAt }}
+          <text wx:if="{{post.readingTime}}"> · {{ post.readingTime }}</text>
+          <text wx:if="{{post.author}}"> · 作者：{{ post.author }}</text>
+          <text wx:if="{{post.reviewer}}"> · 审校：{{ post.reviewer }}</text>
+        </view>
+      </view>
+
+      <view class="divider"></view>
+
+      <rich-text class="rich" nodes="{{post.html}}"></rich-text>
+
+      <view class="footnote">
+        <view wx:if="{{post.tags}}">标签：{{ post.tags }}</view>
+        本文为一般信息与结构说明，不构成法律、税务、投资、募资或放贷建议，
+        也不构成对任何基金份额或融资项目的要约。具体安排须由持牌机构、香港律师与合规专业人士审核。
+      </view>
+
+      <view class="btn btn--primary" style="margin-top: 32rpx" bindtap="goContact">带着问题来谈</view>
+    </block>
+  </view>
+</view>

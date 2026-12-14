@@ -1,0 +1,39 @@
+<view class="page">
+  <view class="container">
+    <view class="eyebrow" style="margin-top: 40rpx">每日简报</view>
+    <view class="h1">出海资讯</view>
+    <view class="lead">
+      每天从公开来源聚合中国出海企业相关的政策、香港 LPF 与基金、跨境融资、市场资金与合规风险，
+      每条附来源与原文链接。仅作信息参考，不构成投资、法律或税务建议。
+    </view>
+
+    <view wx:if="{{loading}}" class="state">正在加载…</view>
+    <view wx:elif="{{error}}" class="state">{{ error }}</view>
+    <view wx:elif="{{briefs.length === 0}}" class="state">
+      暂无可展示的简报。内容在后台发布后会出现在这里。
+    </view>
+
+    <view wx:else class="list">
+      <view
+        wx:for="{{briefs}}"
+        wx:key="id"
+        class="brief-card"
+        data-date="{{item.date}}"
+        bindtap="openDetail"
+      >
+        <view class="brief-card__date">{{ item.date }}</view>
+        <view class="brief-card__title">{{ item.headline }}</view>
+        <view class="brief-card__lead">{{ item.lead }}</view>
+        <view class="brief-card__meta">
+          {{ item.count }} 条
+          <text wx:if="{{item.categories}}"> · {{ item.categories }}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="footnote">
+      简报由公开来源聚合整理，事实与口径以原文及官方发布为准。香港 LPF 为基金注册载体，
+      本身并非银行牌照或放债人牌照。
+    </view>
+  </view>
+</view>

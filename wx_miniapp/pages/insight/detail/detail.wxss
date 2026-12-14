@@ -1,0 +1,7 @@
+.rich {
+  display: block;
+  margin-top: 28rpx;
+  font-size: 33rpx;
+  line-height: 2;
+  color: #f2e7d5;
+}

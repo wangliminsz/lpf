@@ -1,0 +1,42 @@
+<view class="page">
+  <view class="container">
+    <view wx:if="{{loading}}" class="state">正在加载…</view>
+    <view wx:elif="{{missing}}" class="state">没有找到这一天已发布的简报，可能仍在复核中。</view>
+
+    <block wx:elif="{{brief}}">
+      <view style="padding-top: 36rpx">
+        <view class="brief-date">{{ brief.date }}</view>
+        <view class="h1">{{ brief.headline }}</view>
+        <view class="lead">{{ brief.lead }}</view>
+      </view>
+
+      <view class="divider"></view>
+
+      <view wx:for="{{brief.groups}}" wx:key="key" class="group">
+        <view class="group__title">{{ item.label }}</view>
+        <view wx:for="{{item.items}}" wx:for-item="news" wx:key="title" class="news">
+          <view class="news__title">{{ news.title }}</view>
+          <view wx:if="{{news.note}}" class="news__note">{{ news.note }}</view>
+          <view class="news__meta">
+            {{ news.source }}
+            <text data-url="{{news.url}}" bindtap="copyLink" class="news__link">复制原文链接</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="callout" wx:if="{{brief.takeaway}}">
+        <view class="callout__label">建议</view>
+        <view>{{ brief.takeaway }}</view>
+      </view>
+      <view class="callout" wx:if="{{brief.riskNote}}">
+        <view class="callout__label">今日风险</view>
+        <view>{{ brief.riskNote }}</view>
+      </view>
+
+      <view class="footnote">
+        本页内容由公开来源聚合整理，仅用于信息参考，不构成法律、税务、投资、募资或放贷建议；
+        事实与口径以原文及官方发布为准。
+      </view>
+    </block>
+  </view>
+</view>

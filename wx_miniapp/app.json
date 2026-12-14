@@ -1,0 +1,36 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/news/list/list",
+    "pages/news/detail/detail",
+    "pages/insight/list/list",
+    "pages/insight/detail/detail",
+    "pages/resources/resources",
+    "pages/glossary/glossary",
+    "pages/selftest/selftest",
+    "pages/contact/contact"
+  ],
+  "window": {
+    "navigationBarTitleText": "融通出海",
+    "navigationBarBackgroundColor": "#15110d",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#15110d",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#a8937a",
+    "selectedColor": "#e3c07a",
+    "backgroundColor": "#12100c",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页" },
+      { "pagePath": "pages/news/list/list", "text": "出海资讯" },
+      { "pagePath": "pages/insight/list/list", "text": "洞察" },
+      { "pagePath": "pages/contact/contact", "text": "预约沟通" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

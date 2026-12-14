@@ -1,0 +1,60 @@
+:root {
+  --color-primary: #c9a25c;
+  --color-primary-strong: #e3c07a;
+  --color-primary-soft: rgba(201, 162, 92, 0.14);
+  --color-on-primary: #1b140d;
+  --color-secondary: #a8844a;
+  --color-accent: #c9a25c;
+  --color-accent-soft: rgba(201, 162, 92, 0.12);
+  --color-background: #15110d;
+  --color-foreground: #f2e7d5;
+  --color-ink: #f5ecdd;
+  --color-card: #1d1712;
+  --color-muted: #241d17;
+  --color-muted-foreground: #eddec4;
+  --color-border: rgba(233, 216, 188, 0.13);
+  --color-border-strong: rgba(233, 216, 188, 0.26);
+  --color-success: #7fbf9a;
+  --color-destructive: #e07a6a;
+  --color-ring: #d8b375;
+
+  --gold: #c9a25c;
+  --gold-bright: #e6c483;
+  --gold-dim: #8d7043;
+  --wood: #241a12;
+
+  --glass-bg: rgba(31, 24, 18, 0.66);
+  --glass-bg-strong: rgba(38, 29, 22, 0.9);
+  --glass-border: rgba(233, 216, 188, 0.14);
+  --glass-ring: rgba(0, 0, 0, 0.3);
+  --glass-shadow: 0 1px 1px rgba(0, 0, 0, 0.28), 0 24px 60px -32px rgba(0, 0, 0, 0.9);
+
+  --font-sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', system-ui, sans-serif;
+  --font-serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+  --font-mono: 'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', ui-monospace, monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;
+  --radius-pill: 999px;
+
+  --container: 1180px;
+  --header-height: 78px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 220ms var(--ease-out);
+}

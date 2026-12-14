@@ -1,0 +1,61 @@
+.search {
+  margin-top: 32rpx;
+}
+
+.search__input {
+  height: 84rpx;
+  padding: 0 28rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.32);
+  background: rgba(255, 255, 255, 0.04);
+  color: #f2e7d5;
+  font-size: 30rpx;
+}
+
+.search__ph {
+  color: #a3907a;
+}
+
+.group {
+  margin-top: 44rpx;
+}
+
+.group__title {
+  font-family: 'Songti SC', 'Noto Serif SC', serif;
+  font-size: 36rpx;
+  color: #e3c07a;
+  letter-spacing: 1rpx;
+}
+
+.term {
+  margin-top: 20rpx;
+  padding: 24rpx 26rpx;
+  border-radius: 20rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.16);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.term__head {
+  display: flex;
+  align-items: baseline;
+  gap: 14rpx;
+}
+
+.term__name {
+  font-family: 'Songti SC', 'Noto Serif SC', serif;
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #f0d7a6;
+}
+
+.term__full {
+  font-size: 26rpx;
+  color: #dccbb0;
+}
+
+.term__desc {
+  margin-top: 10rpx;
+  font-size: 31rpx;
+  line-height: 1.9;
+  color: #e8dac4;
+}

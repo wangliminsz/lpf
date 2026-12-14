@@ -1,0 +1,52 @@
+# 依赖与构建产物
+node_modules/
+dist/
+.next/
+out/
+build/
+.cache/
+*.tsbuildinfo
+
+# 本地数据与上传物
+*.db
+*.db.bak
+*.db.bak2
+*.sqlite
+*.sqlite3
+backend/media/
+news-bot/out/
+news-bot/archive/
+news-bot/db.sqlite3
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+logs/
+*.log
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+refer-deepseek/
+refer-news/
+refer-01/
+refer-logo/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 备份与临时
+*.bak
+*.bak2
+*.tmp
+answers.txt

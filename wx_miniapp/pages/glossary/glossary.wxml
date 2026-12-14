@@ -1,0 +1,37 @@
+<view class="page">
+  <view class="container">
+    <view class="eyebrow" style="margin-top: 40rpx">术语速查</view>
+    <view class="h1">名词解释</view>
+    <view class="lead">
+      把 LPF、GP、AML 等术语讲成老板听得懂的话。以下为通俗解释，不构成法律、税务或投资意见，
+      具体以正式文件与监管口径为准。
+    </view>
+
+    <view class="search">
+      <input
+        class="search__input"
+        placeholder="搜索术语，如 LPF、AML、尽调"
+        placeholder-class="search__ph"
+        value="{{query}}"
+        bindinput="onInput"
+      />
+    </view>
+
+    <view wx:for="{{filtered}}" wx:key="name" class="group">
+      <view class="group__title">{{ item.name }}</view>
+      <view wx:for="{{item.terms}}" wx:for-item="term" wx:key="term" class="term">
+        <view class="term__head">
+          <view class="term__name">{{ term.term }}</view>
+          <view class="term__full">{{ term.full }}</view>
+        </view>
+        <view class="term__desc">{{ term.desc }}</view>
+      </view>
+    </view>
+
+    <view wx:if="{{filtered.length === 0}}" class="state">没有找到相关术语，换个关键词试试。</view>
+
+    <view class="footnote">
+      术语解释由内容团队整理、合规复核；如与官方口径不一致，以官方发布为准。
+    </view>
+  </view>
+</view>

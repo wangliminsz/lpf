@@ -1,0 +1,11 @@
+{
+  "name": "rongtongchuhai-lpf-site",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:web": "npm --prefix frontend run dev",
+    "dev:cms": "npm --prefix backend run dev",
+    "build:web": "npm --prefix frontend run build",
+    "build:cms": "npm --prefix backend run build"
+  }
+}

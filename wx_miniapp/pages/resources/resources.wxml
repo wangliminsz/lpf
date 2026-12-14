@@ -1,0 +1,40 @@
+<view class="page">
+  <view class="container">
+    <view class="eyebrow" style="margin-top: 40rpx">公开来源</view>
+    <view class="h1">出海资源导航</view>
+    <view class="lead">
+      按类别整理官方平台、获客渠道、调研工具、资讯与香港 LPF 来源。
+      只收录公开官方与行业网站，复制链接后在浏览器打开。
+    </view>
+
+    <view wx:if="{{loading}}" class="state">正在加载…</view>
+    <view wx:elif="{{error}}" class="state">{{ error }}</view>
+
+    <view wx:else class="list">
+      <view wx:for="{{groups}}" wx:key="name" class="group">
+        <view class="group__head" data-index="{{index}}" bindtap="toggle">
+          <view>
+            <view class="group__title">{{ item.name }}</view>
+            <view class="group__desc">{{ item.description }}</view>
+          </view>
+          <view class="group__count">{{ item.entries.length }} 条</view>
+        </view>
+
+        <view wx:if="{{openIndex === index}}" class="group__body">
+          <view wx:if="{{item.entries.length === 0}}" class="state" style="margin-top: 20rpx">
+            条目整理中，后续补充。
+          </view>
+          <view wx:for="{{item.entries}}" wx:for-item="entry" wx:key="title" class="entry">
+            <view class="entry__title">{{ entry.title }}</view>
+            <view wx:if="{{entry.description}}" class="entry__desc">{{ entry.description }}</view>
+            <view class="entry__action" data-url="{{entry.url}}" bindtap="copyUrl">复制链接</view>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <view class="footnote">
+      仅收录公开来源，不收录需付费导流的软文；条目用途以原站说明为准。
+    </view>
+  </view>
+</view>

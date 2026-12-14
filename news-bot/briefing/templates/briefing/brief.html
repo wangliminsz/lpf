@@ -1,0 +1,146 @@
+{% load static %}<!DOCTYPE html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ date }} 出海与 LPF 每日简报 · 融通出海</title>
+    <meta name="description" content="{{ headline }}｜{{ lead }}" />
+    <style>
+      :root {
+        --ink: #1a140e;
+        --paper: #f7f1e6;
+        --gold: #b58a45;
+        --gold-deep: #7d5c20;
+        --muted: #6b5a45;
+        --line: rgba(36, 27, 18, 0.12);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 0 20px 72px;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+        line-height: 1.85;
+      }
+      .wrap { max-width: 780px; margin: 0 auto; }
+      header { padding: 44px 0 28px; border-bottom: 1px solid var(--line); }
+      .brand {
+        display: inline-flex; align-items: center; gap: 8px;
+        font-size: 13px; letter-spacing: 0.16em; color: var(--gold-deep);
+        text-transform: uppercase;
+      }
+      .brand::before {
+        content: ""; width: 6px; height: 6px; border-radius: 50%;
+        background: var(--gold); display: inline-block;
+      }
+      h1 {
+        margin: 14px 0 10px;
+        font-family: "Noto Serif SC", "Songti SC", Georgia, serif;
+        font-size: clamp(26px, 4.4vw, 36px);
+        line-height: 1.35;
+        letter-spacing: 0.02em;
+      }
+      .meta { font-size: 13.5px; color: var(--muted); }
+      .lead { margin: 18px 0 0; font-size: 16.5px; }
+      .tabs { display: flex; gap: 10px; margin: 26px 0 8px; flex-wrap: wrap; }
+      .tabs a {
+        padding: 7px 16px; border-radius: 999px; font-size: 13.5px;
+        border: 1px solid rgba(125, 92, 32, 0.35);
+        color: var(--gold-deep); text-decoration: none; background: #fdfaf3;
+      }
+      section { padding-top: 34px; }
+      h2 {
+        font-family: "Noto Serif SC", "Songti SC", Georgia, serif;
+        font-size: 22px; margin: 0 0 6px;
+      }
+      .section-note { margin: 0 0 18px; font-size: 13.5px; color: var(--muted); }
+      h3 {
+        font-size: 15px; margin: 26px 0 10px; color: var(--gold-deep);
+        letter-spacing: 0.06em;
+      }
+      ol, ul { margin: 0; padding-left: 20px; }
+      li { margin-bottom: 12px; }
+      .short li { font-size: 15.5px; }
+      .full { border-top: 1px solid var(--line); margin-top: 34px; }
+      .item { padding: 14px 0; border-bottom: 1px solid var(--line); }
+      .item a { color: var(--ink); text-decoration: none; font-size: 16px; font-weight: 600; }
+      .item a:hover { color: var(--gold-deep); }
+      .item p { margin: 6px 0 0; font-size: 15px; color: #3b2f22; }
+      .item .src { display: block; margin-top: 6px; font-size: 12.5px; color: var(--muted); }
+      .callout {
+        margin-top: 26px; padding: 16px 18px; border-radius: 10px;
+        background: #fdfaf3; border: 1px solid var(--line);
+      }
+      .callout p { margin: 0; font-size: 15px; }
+      .callout p + p { margin-top: 8px; }
+      .callout strong { color: var(--gold-deep); }
+      footer {
+        margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line);
+        font-size: 12.5px; line-height: 1.8; color: var(--muted);
+      }
+      @media (max-width: 520px) {
+        body { padding: 0 16px 56px; }
+        header { padding-top: 32px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <span class="brand">融通出海 · 每日简报</span>
+        <h1>{{ headline }}</h1>
+        <p class="meta">{{ date }} · 共 {{ total }} 条 · 生成于 {{ generated_at }}{% if degraded %} · 自动摘要降级{% endif %}</p>
+        <p class="lead">{{ lead }}</p>
+      </header>
+
+      <nav class="tabs">
+        <a href="#short">文字版（读 2 分钟）</a>
+        <a href="#full">详细版（含原文链接）</a>
+      </nav>
+
+      <section id="short">
+        <h2>文字版</h2>
+        <p class="section-note">只保留结论，适合快速过一遍；每条细节见详细版。</p>
+        {% for group in groups %}
+        <h3>{{ group.name }}</h3>
+        <ul class="short">
+          {% for pick in group.picks %}
+          <li>{{ pick.title }}{% if pick.note %}——{{ pick.note }}{% endif %}</li>
+          {% endfor %}
+        </ul>
+        {% endfor %}
+
+        <div class="callout">
+          <p><strong>一句话建议：</strong>{{ takeaway }}</p>
+          <p><strong>今日风险：</strong>{{ risk_note }}</p>
+        </div>
+      </section>
+
+      <section id="full" class="full">
+        <h2>详细版</h2>
+        <p class="section-note">每条附来源、时间与原文链接，便于核对后再引用。</p>
+        {% for group in groups %}
+        <h3>{{ group.name }} · {{ group.summary }}</h3>
+        {% for pick in group.picks %}
+        <div class="item">
+          <a href="{{ pick.url }}" target="_blank" rel="noopener noreferrer">{{ pick.title }}</a>
+          {% if pick.note %}<p>{{ pick.note }}</p>{% endif %}
+          <span class="src">{{ pick.source }}{% if pick.published %} · {{ pick.published }}{% endif %} · <a href="{{ pick.url }}" target="_blank" rel="noopener noreferrer">原文</a></span>
+        </div>
+        {% endfor %}
+        {% endfor %}
+
+        <div class="callout">
+          <p><strong>一句话建议：</strong>{{ takeaway }}</p>
+          <p><strong>今日风险：</strong>{{ risk_note }}</p>
+        </div>
+      </section>
+
+      <footer>
+        <p>本简报由「融通出海」自动聚合公开来源并辅助整理，仅用于信息参考，不构成法律、税务、投资、募资或放贷建议，也不构成对任何证券、基金份额或融资项目的要约或承诺。</p>
+        <p>来源以原文为准；如发现事实偏差，以官方发布为准。香港 LPF 为基金注册载体，本身并非银行牌照、放债人牌照或 SFC 资产管理牌照。</p>
+      </footer>
+    </div>
+  </body>
+</html>

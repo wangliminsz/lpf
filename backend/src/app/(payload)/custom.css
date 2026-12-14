@@ -1,0 +1,7 @@
+:root {
+  --font-body: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+}
+
+.payload-admin {
+  --color-success-500: #0f9d70;
+}

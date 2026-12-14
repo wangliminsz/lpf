@@ -1,0 +1,39 @@
+<view class="page">
+  <view class="container">
+    <view class="eyebrow" style="margin-top: 40rpx">深度与复盘</view>
+    <view class="h1">洞察</view>
+    <view class="lead">
+      把香港 LPF、跨境融资与合规边界讲清楚：结构为什么这样设计、钱从哪来、风险落在哪。
+      每篇都经合规复核，写给实业老板和财务负责人，不堆术语，也不承诺结果。
+    </view>
+
+    <view wx:if="{{loading}}" class="state">正在加载…</view>
+    <view wx:elif="{{posts.length === 0}}" class="state">文章正在整理与复核中，发布后会出现在这里。</view>
+
+    <view wx:else class="list">
+      <view
+        wx:for="{{posts}}"
+        wx:key="id"
+        class="post"
+        data-slug="{{item.slug}}"
+        bindtap="openDetail"
+      >
+        <view class="post__meta">
+          <text class="chip">{{ item.categoryLabel }}</text>
+          <text>{{ item.publishedAt }}</text>
+          <text wx:if="{{item.featured}}"> · 置顶</text>
+        </view>
+        <view class="post__title">{{ item.title }}</view>
+        <view class="post__excerpt">{{ item.excerpt }}</view>
+        <view class="post__foot">
+          <text>{{ item.readingTime || '阅读全文' }}</text>
+          <text wx:if="{{item.author}}"> · {{ item.author }}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="footnote">
+      洞察文章为一般信息与结构说明，不构成法律、税务、投资、募资或放贷建议。
+    </view>
+  </view>
+</view>
