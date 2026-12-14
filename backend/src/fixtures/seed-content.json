@@ -512,6 +512,533 @@
   ],
   "posts": [
     {
+      "title": "聚资联通之后：香港 LPF 的募、投、管、退会怎么变",
+      "slug": "hk-lpf-fundraising-investment-2027",
+      "excerpt": "许正宇 12 月 14 日的演讲没有点名 LPF，但「功能提升」「金融＋」与大宗商品、人民币国际化、绿色金融三条线，正好对应 LPF 的募、投、管、退。本文拆解政策红利落在哪些条款上，也标出哪些只是环境改善、不是项目通行证。",
+      "category": "market",
+      "cover": null,
+      "body": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "children": [
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "2026 年 12 月 14 日，财经事务及库务局局长许正宇在《香港01》经济高峰论坛发表主题演讲，题为「聚资联通：香港金融市场多维国际化的宏观战略」。演讲没有点名有限合伙基金（LPF），但它提出的「功能提升」「金融＋」，以及大宗商品、人民币国际化、绿色金融三个维度，恰好对应 LPF 的募、投、管、退四个环节。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "本文基于政府新闻公报全文做产业侧解读，只讨论结构与环境变化，不构成投资、法律或税务建议；政策落地节奏与适用范围以官方发布为准。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "一、募资端：两类 LP 值得提前对接",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "第一类是欧洲家族办公室与机构资金。演讲提到刚结束对法兰克福、卢森堡与布鲁塞尔的访问，向当地家族办公室与监管机构介绍香港的五年规划与 2026 年施政报告。卢森堡是欧洲私募基金（如 RAIF、SCSp）的聚集地，香港主动对接，意味着欧洲长线资本多了一条以 LP 身份配置亚洲资产的路径。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "对 GP 的含义很具体：募资材料要能过欧洲 LP 的尽调——双语披露、税务透明度、反洗钱流程、以及可比的 ESG 报告，缺一项都会被拖长周期。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "第二类是离岸人民币资金。演讲给出的数字是：全球约四分之三的离岸人民币支付经香港处理，去年离岸人民币贷款达 9,350 亿元，债券发行连续两年达一万亿元；金管局人民币业务资金安排总额度已扩至 5,000 亿元，贷款年期延至三年。对考虑人民币计价 LPF 的管理人，这意味着资金端的流动性与期限结构都在改善；但计价币种、税务安排与投资者适配仍需逐项确认，不能把「资金充裕」直接等同于「产品可行」。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "二、投资端：三条赛道对应三类底层资产",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "1）大宗商品生态圈。演讲提出以黄金为切入点：2028 年前黄金仓储容量扩展至超过 2,000 公吨，黄金中央清算及结算系统计划 2027 年首季启用；LME 自 2025 年将香港纳入全球仓库网络后，本地仓储面积已超过 74,000 平方米、存量逾 67,000 公吨金属，并争取明年内联同指定银行推出代币化仓单融资试点。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "对 LPF 的启示是「仓储—对冲—融资」可在同一法律体系与时区内完成，适合设计围绕真实货物与应收的私募信贷或项目基金。但这类结构的门槛不在资金，而在仓储、质检、保险与处置能力；没有实物处置能力，所谓「有抵押」只是纸面安排。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "2）绿色与转型金融。香港已订下路径，推动大型公众责任实体不迟于 2028 年全面采用 ISSB 准则；《香港可持续金融分类目录》纳入转型元素并与内地、欧盟标准接轨；Core Climate 完成绿证跨境试点与深圳碳配额结算试点，港交所亦推出自愿性「绿色股权」认证。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "这意味着转型基金、绿色项目基金有了更清晰的披露语言与退出叙事。代价是合规成本上升：募资时要能解释分类目录的适用口径，投后要能出具可核验的排放与转型数据，否则容易被质疑「漂绿」。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "3）代币化与 RWA。演讲提到金管局 Project EnsembleTX 下已完成首笔「代币化黄金 × 代币化存款」跨行交易，最新一批数码绿色债券规模约 26 亿美元。这些是基础设施层面的进展，份额代币化仍处探索阶段；把「代币化 LPF」当作卖点并不合适，当作中长期的技术选项更稳妥。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "三、管与退：抵押品、期限与退出通道",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "演讲提到债券通北向通债券自 11 月起扩大至港交所旗下三家结算所作合资格非现金抵押品，南向通债券纳入回购安排，离岸人民币贷款年期延至三年。对基金与其投资组合公司而言，这直接影响两件事：认购额度融资（Subscription Line）与并购融资的抵押品认可度，以及资金期限与项目周期的错配程度。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "退出端，演讲提到正筹备将人民币柜台纳入港股通，加上绿色股权认证与持续优化的基金税务豁免制度，港股市场的估值与流动性有改善空间。但退出仍取决于企业质量与市场窗口，政策改善的是「通道」，不是「价格」。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "四、给 GP 的三条实务建议",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "双币种架构先算账：美元 + 离岸人民币的双币种设计能同时承接两类 LP，但涉及税务、审计、汇率对冲与份额登记，先把成本算清再定架构。",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "把 ISSB 与分类目录前置：写进尽调清单与投后报告模板，而不是等 LP 问起才补；欧洲机构 LP 会把这一点当作筛选条件。",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "version": 1,
+                      "format": "",
+                      "indent": 0,
+                      "direction": "ltr",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "大宗商品 + 私募信贷要配齐能力：仓储、保险、质检、法律处置四件事缺一不可，短周期、有实物是优势，也是容易低估的风险点。",
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "五、边界：政策红利不等于项目可行",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "把这场演讲读成「LPF 的春天到了」是误读。政策提供的是环境与工具：更低的跨境摩擦、更清晰的披露标准、更宽的抵押品范围。项目能不能做，仍取决于订单是否可验证、毛利能否覆盖资金成本与风险溢价、期限是否匹配、有没有可执行的抓手。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "同时要守住的边界没有变化：LPF 是基金注册载体，不是银行、不是放债人牌照，也不能公开募集或承诺保本；人民币计价、代币化份额等安排，须以监管正式发布为准，并由香港律师与税务顾问出具意见。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "结论",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "香港正在做的一件事，是把「资金、资产、规则」尽量放在同一时区与同一法域内。对 LPF 来说，这是结构性的环境改善；但红利最终会落到条款上——谁的披露更扎实、谁的底层资产更可验证、谁的期限与退出设计更清楚，谁才拿得到更便宜、更稳定的钱。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "quote",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "来源：香港特区政府新闻公报《财经事务及库务局局长在〈香港01〉经济高峰论坛2026主题演讲全文》，2026 年 12 月 14 日。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "html": "<p>2026 年 12 月 14 日，财经事务及库务局局长许正宇在《香港01》经济高峰论坛发表主题演讲，题为「聚资联通：香港金融市场多维国际化的宏观战略」。演讲没有点名有限合伙基金（LPF），但它提出的「功能提升」「金融＋」，以及大宗商品、人民币国际化、绿色金融三个维度，恰好对应 LPF 的募、投、管、退四个环节。</p><p>本文基于政府新闻公报全文做产业侧解读，只讨论结构与环境变化，不构成投资、法律或税务建议；政策落地节奏与适用范围以官方发布为准。</p><h2>一、募资端：两类 LP 值得提前对接</h2><p>第一类是欧洲家族办公室与机构资金。演讲提到刚结束对法兰克福、卢森堡与布鲁塞尔的访问，向当地家族办公室与监管机构介绍香港的五年规划与 2026 年施政报告。卢森堡是欧洲私募基金（如 RAIF、SCSp）的聚集地，香港主动对接，意味着欧洲长线资本多了一条以 LP 身份配置亚洲资产的路径。</p><p>对 GP 的含义很具体：募资材料要能过欧洲 LP 的尽调——双语披露、税务透明度、反洗钱流程、以及可比的 ESG 报告，缺一项都会被拖长周期。</p><p>第二类是离岸人民币资金。演讲给出的数字是：全球约四分之三的离岸人民币支付经香港处理，去年离岸人民币贷款达 9,350 亿元，债券发行连续两年达一万亿元；金管局人民币业务资金安排总额度已扩至 5,000 亿元，贷款年期延至三年。对考虑人民币计价 LPF 的管理人，这意味着资金端的流动性与期限结构都在改善；但计价币种、税务安排与投资者适配仍需逐项确认，不能把「资金充裕」直接等同于「产品可行」。</p><h2>二、投资端：三条赛道对应三类底层资产</h2><p>1）大宗商品生态圈。演讲提出以黄金为切入点：2028 年前黄金仓储容量扩展至超过 2,000 公吨，黄金中央清算及结算系统计划 2027 年首季启用；LME 自 2025 年将香港纳入全球仓库网络后，本地仓储面积已超过 74,000 平方米、存量逾 67,000 公吨金属，并争取明年内联同指定银行推出代币化仓单融资试点。</p><p>对 LPF 的启示是「仓储—对冲—融资」可在同一法律体系与时区内完成，适合设计围绕真实货物与应收的私募信贷或项目基金。但这类结构的门槛不在资金，而在仓储、质检、保险与处置能力；没有实物处置能力，所谓「有抵押」只是纸面安排。</p><p>2）绿色与转型金融。香港已订下路径，推动大型公众责任实体不迟于 2028 年全面采用 ISSB 准则；《香港可持续金融分类目录》纳入转型元素并与内地、欧盟标准接轨；Core Climate 完成绿证跨境试点与深圳碳配额结算试点，港交所亦推出自愿性「绿色股权」认证。</p><p>这意味着转型基金、绿色项目基金有了更清晰的披露语言与退出叙事。代价是合规成本上升：募资时要能解释分类目录的适用口径，投后要能出具可核验的排放与转型数据，否则容易被质疑「漂绿」。</p><p>3）代币化与 RWA。演讲提到金管局 Project EnsembleTX 下已完成首笔「代币化黄金 × 代币化存款」跨行交易，最新一批数码绿色债券规模约 26 亿美元。这些是基础设施层面的进展，份额代币化仍处探索阶段；把「代币化 LPF」当作卖点并不合适，当作中长期的技术选项更稳妥。</p><h2>三、管与退：抵押品、期限与退出通道</h2><p>演讲提到债券通北向通债券自 11 月起扩大至港交所旗下三家结算所作合资格非现金抵押品，南向通债券纳入回购安排，离岸人民币贷款年期延至三年。对基金与其投资组合公司而言，这直接影响两件事：认购额度融资（Subscription Line）与并购融资的抵押品认可度，以及资金期限与项目周期的错配程度。</p><p>退出端，演讲提到正筹备将人民币柜台纳入港股通，加上绿色股权认证与持续优化的基金税务豁免制度，港股市场的估值与流动性有改善空间。但退出仍取决于企业质量与市场窗口，政策改善的是「通道」，不是「价格」。</p><h2>四、给 GP 的三条实务建议</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><p>双币种架构先算账：美元 + 离岸人民币的双币种设计能同时承接两类 LP，但涉及税务、审计、汇率对冲与份额登记，先把成本算清再定架构。</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><p>把 ISSB 与分类目录前置：写进尽调清单与投后报告模板，而不是等 LP 问起才补；欧洲机构 LP 会把这一点当作筛选条件。</p></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><p>大宗商品 + 私募信贷要配齐能力：仓储、保险、质检、法律处置四件事缺一不可，短周期、有实物是优势，也是容易低估的风险点。</p></li></ul><h2>五、边界：政策红利不等于项目可行</h2><p>把这场演讲读成「LPF 的春天到了」是误读。政策提供的是环境与工具：更低的跨境摩擦、更清晰的披露标准、更宽的抵押品范围。项目能不能做，仍取决于订单是否可验证、毛利能否覆盖资金成本与风险溢价、期限是否匹配、有没有可执行的抓手。</p><p>同时要守住的边界没有变化：LPF 是基金注册载体，不是银行、不是放债人牌照，也不能公开募集或承诺保本；人民币计价、代币化份额等安排，须以监管正式发布为准，并由香港律师与税务顾问出具意见。</p><h2>结论</h2><p>香港正在做的一件事，是把「资金、资产、规则」尽量放在同一时区与同一法域内。对 LPF 来说，这是结构性的环境改善；但红利最终会落到条款上——谁的披露更扎实、谁的底层资产更可验证、谁的期限与退出设计更清楚，谁才拿得到更便宜、更稳定的钱。</p><blockquote>来源：香港特区政府新闻公报《财经事务及库务局局长在〈香港01〉经济高峰论坛2026主题演讲全文》，2026 年 12 月 14 日。</blockquote>",
+      "tags": "香港LPF, 政策解读, 离岸人民币, 大宗商品, 绿色金融",
+      "author": "融通出海编辑组",
+      "reviewer": "合规顾问",
+      "readingTime": "约 10 分钟",
+      "publishedAt": "2026-12-15T02:00:00.000Z",
+      "featured": false,
+      "status": "published",
+      "metaTitle": null,
+      "metaDescription": null,
+      "ogImage": null
+    },
+    {
       "title": "银行隔着一层、上市又太远，香港 LPF 能帮出海企业吗？",
       "slug": "lpf-can-help-going-global",
       "excerpt": "出海企业真正缺的往往不是「一笔钱」，而是接住时间错配的结构。本文按九个问题拆开：卡点、银行为什么隔一层、上市为何不现实、LPF 能装什么、一笔产业资金的账、什么项目值得、什么会出事、正确顺序与结论。",
