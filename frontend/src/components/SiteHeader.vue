@@ -222,6 +222,10 @@ onBeforeUnmount(() => {
     display: none;
   }
 
+  .menu-toggle {
+    margin-left: auto;
+  }
+
   .header {
     background: rgba(21, 17, 13, 0.94);
     backdrop-filter: blur(16px);
