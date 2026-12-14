@@ -64,9 +64,16 @@ async function main() {
     await payload.update({
       collection: 'users',
       id: user.id,
-      data: { email, password, name },
+      data: {
+        email,
+        password,
+        name,
+        // 清掉失败登录次数与锁定，避免「too many failed login attempts」
+        loginAttempts: 0,
+        lockUntil: null,
+      } as never,
     })
-    payload.logger.info(`已重置管理员密码：${email}`)
+    payload.logger.info(`已重置管理员密码并解除锁定：${email}`)
   } else {
     await payload.create({
       collection: 'users',
