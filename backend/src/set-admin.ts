@@ -38,7 +38,6 @@ function loadDotEnv() {
 loadDotEnv()
 
 const email = process.env.SEED_ADMIN_EMAIL ?? 'admin@rongtongchuhai.com'
-const password = process.env.SEED_ADMIN_PASSWORD
 const name = process.env.SEED_ADMIN_NAME ?? '融通出海 管理员'
 
 const password = process.env.SEED_ADMIN_PASSWORD ?? ''
