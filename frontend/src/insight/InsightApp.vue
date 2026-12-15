@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
 import AppIcon from '../components/AppIcon.vue'
+import BackToTop from '../components/BackToTop.vue'
 import {
   estimateMinutes,
   formatDate,
@@ -177,6 +178,8 @@ onMounted(async () => {
         </article>
       </template>
     </main>
+
+    <BackToTop />
   </div>
 </template>
 

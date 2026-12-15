@@ -13,6 +13,7 @@ const glyphs: Record<string, string> = {
   globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.4 4 5.6 4 9s-1.4 6.6-4 9c-2.6-2.4-4-5.6-4-9s1.4-6.6 4-9Z"/>',
   plug: '<path d="M9 3v6"/><path d="M15 3v6"/><path d="M6 9h12v3a6 6 0 0 1-12 0V9Z"/><path d="M12 18v3"/>',
   'arrow-right': '<path d="M4 12h15"/><path d="m13 6 6 6-6 6"/>',
+  'arrow-up': '<path d="M12 20V5"/><path d="m6 11 6-6 6 6"/>',
   check: '<path d="m4 12.5 5 5L20 6.5"/>',
   menu: '<path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/>',
   close: '<path d="M6 6l12 12"/><path d="M18 6 6 18"/>',

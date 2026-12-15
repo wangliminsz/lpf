@@ -15,6 +15,7 @@ import ResourcesSection from './components/ResourcesSection.vue'
 import AboutSection from './components/AboutSection.vue'
 import ContactSection from './components/ContactSection.vue'
 import SiteFooter from './components/SiteFooter.vue'
+import BackToTop from './components/BackToTop.vue'
 import { fallbackContent } from './data/fallback'
 import { loadLandingContent } from './lib/cms'
 import type { LandingContent, ResourceItem } from './types/content'
@@ -62,6 +63,8 @@ onMounted(async () => {
     />
   </div>
 
+  <BackToTop />
+
   <aside v-if="source === 'fallback'" class="cms-hint" aria-label="内容来源">
     <span class="cms-hint__dot" aria-hidden="true"></span>
     静态内容 · 启动 CMS 可在后台编辑
@@ -89,7 +92,7 @@ onMounted(async () => {
 
 .cms-hint {
   position: fixed;
-  right: var(--space-4);
+  left: var(--space-4);
   bottom: var(--space-4);
   z-index: 40;
   display: inline-flex;
