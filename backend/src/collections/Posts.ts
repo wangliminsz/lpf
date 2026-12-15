@@ -1,12 +1,33 @@
-import type { CollectionAfterChangeHook, CollectionConfig } from 'payload'
+import type { CollectionAfterChangeHook, CollectionConfig, CollectionSlug } from 'payload'
 
-import { convertLexicalToHTML } from '@payloadcms/richtext-lexical/html'
+import { convertLexicalToHTMLAsync } from '@payloadcms/richtext-lexical/html-async'
 
 const syncHtml: CollectionAfterChangeHook = async ({ doc, req, context }) => {
   if (context?.skipHtml) return doc
   if (!doc.body) return doc
   try {
-    const html = convertLexicalToHTML({ data: doc.body, disableContainer: true })
+    const html = await convertLexicalToHTMLAsync({
+      data: doc.body,
+      disableContainer: true,
+      populate: (async ({
+        id,
+        collectionSlug,
+      }: {
+        id: number | string
+        collectionSlug: string
+      }) => {
+        try {
+          return await req.payload.findByID({
+            collection: collectionSlug as CollectionSlug,
+            id,
+            depth: 0,
+            req,
+          })
+        } catch {
+          return undefined
+        }
+      }) as never,
+    })
     if (html !== doc.html) {
       await req.payload.update({
         collection: 'posts',
@@ -102,6 +123,34 @@ export const Posts: CollectionConfig = {
         readOnly: true,
         description: '由正文自动生成，请勿手改。',
       },
+    },
+    {
+      name: 'references',
+      label: '参考链接',
+      type: 'array',
+      maxRows: 9,
+      labels: { singular: '链接', plural: '参考链接' },
+      admin: {
+        description:
+          '文章引用的原文或来源，最多 9 条。前台会展示为可点击链接；小程序中可一键复制到浏览器打开。',
+      },
+      fields: [
+        {
+          name: 'label',
+          label: '链接标题',
+          type: 'text',
+          required: true,
+          maxLength: 120,
+          admin: { description: '展示给读者的名称，如「香港特区政府新闻公报：演讲全文」。' },
+        },
+        {
+          name: 'url',
+          label: '链接地址',
+          type: 'text',
+          required: true,
+          admin: { placeholder: 'https://' },
+        },
+      ],
     },
     {
       name: 'tags',

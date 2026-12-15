@@ -405,6 +405,19 @@ export interface Post {
    */
   html?: string | null;
   /**
+   * 文章引用的原文或来源，最多 9 条。前台会展示为可点击链接；小程序中可一键复制到浏览器打开。
+   */
+  references?:
+    | {
+        /**
+         * 展示给读者的名称，如「香港特区政府新闻公报：演讲全文」。
+         */
+        label: string;
+        url: string;
+        id?: string | null;
+      }[]
+    | null;
+  /**
    * 逗号分隔，如：LPF, 股权, 合规
    */
   tags?: string | null;
@@ -722,6 +735,13 @@ export interface PostsSelect<T extends boolean = true> {
   cover?: T;
   body?: T;
   html?: T;
+  references?:
+    | T
+    | {
+        label?: T;
+        url?: T;
+        id?: T;
+      };
   tags?: T;
   author?: T;
   reviewer?: T;

@@ -5,3 +5,20 @@
 .payload-admin {
   --color-success-500: #0f9d70;
 }
+
+/* 富文本编辑器：段落之间留出空行，便于阅读与校对 */
+.rich-text-lexical .ContentEditable__root p {
+  margin: 0 0 1em;
+}
+
+.rich-text-lexical .ContentEditable__root h2 {
+  margin: 1.8em 0 0.6em;
+}
+
+.rich-text-lexical .ContentEditable__root h3 {
+  margin: 1.4em 0 0.5em;
+}
+
+.rich-text-lexical .ContentEditable__root > :first-child {
+  margin-top: 0;
+}
