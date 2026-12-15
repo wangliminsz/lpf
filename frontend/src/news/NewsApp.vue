@@ -15,6 +15,11 @@ const current = ref<DailyBrief | null>(null)
 const activeDate = ref('')
 const loading = ref(true)
 const missing = ref(false)
+const menuOpen = ref(false)
+
+function closeMenu() {
+  menuOpen.value = false
+}
 
 const grouped = computed(() => (current.value ? groupItems(current.value.items) : []))
 
@@ -75,6 +80,26 @@ onMounted(async () => {
           <a href="/">返回首页</a>
           <a class="news-nav__cta" href="/#contact">预约架构初谈</a>
         </nav>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          :aria-expanded="menuOpen"
+          aria-controls="news-mobile-nav"
+          :aria-label="menuOpen ? '关闭导航' : '打开导航'"
+          @click="menuOpen = !menuOpen"
+        >
+          <AppIcon :name="menuOpen ? 'close' : 'menu'" :size="22" />
+        </button>
+      </div>
+
+      <div id="news-mobile-nav" class="mobile-nav" :hidden="!menuOpen">
+        <nav aria-label="移动端导航">
+          <a href="/" @click="closeMenu">返回首页</a>
+          <a href="/news.html" @click="closeMenu">出海资讯</a>
+          <a href="/insight.html" @click="closeMenu">洞察</a>
+        </nav>
+        <a class="btn btn--primary mobile-nav__cta" href="/#contact" @click="closeMenu">预约架构初谈</a>
       </div>
     </header>
 
@@ -240,6 +265,20 @@ onMounted(async () => {
   border-radius: var(--radius-pill);
   border: 1px solid rgba(201, 162, 92, 0.5);
   color: var(--gold-bright);
+}
+
+.menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 10px;
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-ink);
+}
+
+.mobile-nav {
+  display: none;
 }
 
 .news-main {
@@ -440,21 +479,62 @@ onMounted(async () => {
 }
 
 @media (max-width: 640px) {
-  .news-header__inner {
-    height: 64px;
+  .news-card {
+    padding: var(--space-4) var(--space-5);
   }
+}
 
+@media (max-width: 600px) {
   .news-nav {
-    gap: var(--space-3);
-    font-size: 14px;
-  }
-
-  .news-nav__cta {
     display: none;
   }
 
-  .news-card {
-    padding: var(--space-4) var(--space-5);
+  .news-header__inner {
+    height: var(--header-height);
+    justify-content: flex-start;
+  }
+
+  .menu-toggle {
+    display: grid;
+    margin-left: auto;
+  }
+
+  .news-brand em {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: grid;
+    gap: var(--space-4);
+    padding: var(--space-4) var(--space-6) var(--space-6);
+    border-bottom: 1px solid var(--color-border);
+    background: #1b1510;
+    box-shadow: 0 24px 40px -30px rgba(0, 0, 0, 0.9);
+  }
+
+  .mobile-nav[hidden] {
+    display: none;
+  }
+
+  .mobile-nav nav {
+    display: grid;
+    gap: 2px;
+  }
+
+  .mobile-nav nav a {
+    padding: var(--space-3) var(--space-2);
+    border-radius: 8px;
+    font-size: 16px;
+    color: var(--color-foreground);
+  }
+
+  .mobile-nav nav a:hover {
+    background: var(--color-muted);
+    color: var(--gold-bright);
+  }
+
+  .mobile-nav__cta {
+    width: 100%;
   }
 }
 </style>

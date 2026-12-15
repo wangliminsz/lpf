@@ -217,7 +217,7 @@ onBeforeUnmount(() => {
   }
 }
 
-@media (max-width: 560px) {
+@media (max-width: 600px) {
   .header__actions {
     display: none;
   }
