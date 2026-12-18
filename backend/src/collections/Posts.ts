@@ -53,7 +53,7 @@ export const Posts: CollectionConfig = {
   },
   admin: {
     useAsTitle: 'title',
-    defaultColumns: ['title', 'category', 'status', 'publishedAt'],
+    defaultColumns: ['title', 'category', 'topics', 'status', 'publishedAt'],
     group: '内容 Content',
     description: '常青深度内容：后台编辑富文本，保存时自动生成 html 字段供前端渲染。',
   },
