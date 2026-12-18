@@ -36,6 +36,10 @@ export const Resources: CollectionConfig = {
         { label: '调研与情报工具', value: '调研与情报工具' },
         { label: '资讯、社群与服务', value: '资讯、社群与服务' },
         { label: '香港 LPF 与跨境融资', value: '香港 LPF 与跨境融资' },
+        { label: '香港上市与资本市场', value: '香港上市与资本市场' },
+        { label: '债券与供应链金融', value: '债券与供应链金融' },
+        { label: '家族信托与财富传承', value: '家族信托与财富传承' },
+        { label: '香港保险与财富保障', value: '香港保险与财富保障' },
       ],
     },
     {

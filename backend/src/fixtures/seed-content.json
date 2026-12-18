@@ -351,6 +351,158 @@
       "description": "香港本地财经与政策解读，跟进市场情绪。",
       "featured": false,
       "order": 100
+    },
+    {
+      "title": "港交所 · 上市规则与指引",
+      "category": "香港上市与资本市场",
+      "url": "https://www.hkex.com.hk/Listing/Rules-and-Guidance?sc_lang=zh-HK",
+      "description": "主板、GEM 的上市规则、指引信与常见问题。",
+      "featured": false,
+      "order": 10
+    },
+    {
+      "title": "披露易 HKEXnews",
+      "category": "香港上市与资本市场",
+      "url": "https://www.hkexnews.hk/index_c.htm",
+      "description": "上市公司公告、招股书、年报与权益披露。",
+      "featured": false,
+      "order": 20
+    },
+    {
+      "title": "中国证监会",
+      "category": "香港上市与资本市场",
+      "url": "https://www.csrc.gov.cn/",
+      "description": "境外上市备案、监管规则与处罚信息。",
+      "featured": false,
+      "order": 30
+    },
+    {
+      "title": "香港金管局 · CMU",
+      "category": "债券与供应链金融",
+      "url": "https://www.cmu.org.hk/",
+      "description": "香港债券托管、结算、回购与跨境抵押品安排。",
+      "featured": false,
+      "order": 10
+    },
+    {
+      "title": "债券通 Bond Connect",
+      "category": "债券与供应链金融",
+      "url": "https://www.bondconnect.com/",
+      "description": "境外投资者进入中国银行间债券市场的官方入口。",
+      "featured": false,
+      "order": 20
+    },
+    {
+      "title": "中国外汇交易中心",
+      "category": "债券与供应链金融",
+      "url": "https://www.chinamoney.com.cn/",
+      "description": "银行间债券、外汇与货币市场交易与基准信息。",
+      "featured": false,
+      "order": 30
+    },
+    {
+      "title": "中国银行间市场交易商协会",
+      "category": "债券与供应链金融",
+      "url": "https://www.nafmii.org.cn/",
+      "description": "债务融资工具注册、发行与自律规则。",
+      "featured": false,
+      "order": 40
+    },
+    {
+      "title": "中央国债登记结算",
+      "category": "债券与供应链金融",
+      "url": "https://www.chinabond.com.cn/",
+      "description": "国债、地方债与企业债的登记托管与统计。",
+      "featured": false,
+      "order": 50
+    },
+    {
+      "title": "上海清算所",
+      "category": "债券与供应链金融",
+      "url": "https://www.shclearing.com.cn/",
+      "description": "债券与衍生品的中央对手清算与托管。",
+      "featured": false,
+      "order": 60
+    },
+    {
+      "title": "香港公司注册处 · TCSP",
+      "category": "家族信托与财富传承",
+      "url": "https://www.cr.gov.hk/en/legislation/tcsp.htm",
+      "description": "信托或公司服务提供者牌照与合规要求。",
+      "featured": false,
+      "order": 10
+    },
+    {
+      "title": "FamilyOfficeHK",
+      "category": "家族信托与财富传承",
+      "url": "https://www.familyofficehk.gov.hk/",
+      "description": "香港家族办公室政策、税务宽免与落户服务。",
+      "featured": false,
+      "order": 20
+    },
+    {
+      "title": "香港受托人协会",
+      "category": "家族信托与财富传承",
+      "url": "https://www.hktrustee.org/",
+      "description": "信托行业标准、培训与会员名录。",
+      "featured": false,
+      "order": 30
+    },
+    {
+      "title": "STEP Hong Kong",
+      "category": "家族信托与财富传承",
+      "url": "https://www.step.org/hong-kong",
+      "description": "信托与遗产从业者的国际组织香港分会。",
+      "featured": false,
+      "order": 40
+    },
+    {
+      "title": "香港律师会",
+      "category": "家族信托与财富传承",
+      "url": "https://www.hklawsoc.org.hk/",
+      "description": "遗嘱、信托与家事法律的执业者名录。",
+      "featured": false,
+      "order": 50
+    },
+    {
+      "title": "香港保险业监管局",
+      "category": "香港保险与财富保障",
+      "url": "https://www.ia.org.hk/",
+      "description": "保险公司与中介监管、指引与市场统计。",
+      "featured": false,
+      "order": 10
+    },
+    {
+      "title": "保险投诉局",
+      "category": "香港保险与财富保障",
+      "url": "https://www.icb.org.hk/",
+      "description": "个人保险索偿与销售争议的免费调解。",
+      "featured": false,
+      "order": 20
+    },
+    {
+      "title": "香港保险业联会",
+      "category": "香港保险与财富保障",
+      "url": "https://www.hkfi.org.hk/",
+      "description": "行业自律、指引与市场数据。",
+      "featured": false,
+      "order": 30
+    },
+    {
+      "title": "强积金管理局",
+      "category": "香港保险与财富保障",
+      "url": "https://www.mpfa.org.hk/",
+      "description": "强积金制度、受托人与退休保障信息。",
+      "featured": false,
+      "order": 40
+    },
+    {
+      "title": "保监局 · 持牌保险中介名册",
+      "category": "香港保险与财富保障",
+      "url": "https://iir.ia.org.hk/",
+      "description": "查询持牌保险经纪与代理的资质。",
+      "featured": false,
+      "order": 50
     }
   ],
   "newsSources": [
