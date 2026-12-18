@@ -497,6 +497,63 @@
       "enabled": true,
       "order": 120,
       "notes": null
+    },
+    {
+      "title": "港交所 新闻发布",
+      "kind": "rss",
+      "url": "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=zh-HK",
+      "query": null,
+      "categories": [
+        "deals",
+        "markets"
+      ],
+      "keywords": "上市,IPO,招股,GEM,主板,18A,18C,新股,基金,LPF,债券,沪深港通,互联互通,上市规则",
+      "enabled": true,
+      "order": 1,
+      "notes": "港交所官方新闻稿，覆盖上市、基金与市场制度"
+    },
+    {
+      "title": "港交所 联交所",
+      "kind": "rss",
+      "url": "https://www.hkex.com.hk/Services/RSS-Feeds/The-Stock-Exchange-of-Hong-Kong-Limited?sc_lang=zh-HK",
+      "query": null,
+      "categories": [
+        "policy",
+        "deals"
+      ],
+      "keywords": "",
+      "enabled": true,
+      "order": 2,
+      "notes": "联交所上市规则与市场公告"
+    },
+    {
+      "title": "香港证监会 新闻稿",
+      "kind": "rss",
+      "url": "https://www.sfc.hk/TC/RSS-Feeds/Press-releases",
+      "query": null,
+      "categories": [
+        "policy",
+        "hk_fund",
+        "risk"
+      ],
+      "keywords": "",
+      "enabled": true,
+      "order": 3,
+      "notes": "SFC 官方新闻稿，基金与牌照监管的主要来源"
+    },
+    {
+      "title": "香港证监会 通函",
+      "kind": "rss",
+      "url": "https://www.sfc.hk/TC/RSS-Feeds/Circulars",
+      "query": null,
+      "categories": [
+        "policy",
+        "risk"
+      ],
+      "keywords": "",
+      "enabled": true,
+      "order": 4,
+      "notes": "SFC 通函，合规与风险管理动态"
     }
   ],
   "feishuGroups": [
@@ -2600,7 +2657,8 @@
           "note": "外汇领域开放节奏明确，企业可提前梳理跨境收支与利润汇回路径，与银行沟通额度安排。",
           "source": "经济观察报",
           "url": "http://www.eeo.com.cn/2026/1214/1125509.shtml",
-          "published": "2026-12-14T14:52:16+00:00"
+          "published": "2026-12-14T14:52:16+00:00",
+          "topics": []
         },
         {
           "id": "6b20117f07f31c56d9c4f5cc",
@@ -2609,7 +2667,10 @@
           "note": "投融资便利化细则落地，关注外债登记、资金池等条款变化，评估对境外子公司注资效率的影响。",
           "source": "经济观察报",
           "url": "http://www.eeo.com.cn/2026/1214/1125485.shtml",
-          "published": "2026-12-14T13:52:20+00:00"
+          "published": "2026-12-14T13:52:20+00:00",
+          "topics": [
+            "go_global"
+          ]
         },
         {
           "id": "6b20117f07f31c56d9c4f5cd",
@@ -2618,7 +2679,8 @@
           "note": "海南安商惠企组合拳侧重政策直达，若在琼设有主体，可对接园区确认适用条件与申报流程。",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748673.shtml",
-          "published": "2026-12-14T14:53:46+00:00"
+          "published": "2026-12-14T14:53:46+00:00",
+          "topics": []
         },
         {
           "id": "6b20117f07f31c56d9c4f5ce",
@@ -2627,7 +2689,8 @@
           "note": "香港量子安全联络小组启动，涉及金融与通信基础设施，出海企业应关注后续加密标准与数据合规要求。",
           "source": "香港政府新闻公报",
           "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400586.htm",
-          "published": "2026-12-14T11:06:00+00:00"
+          "published": "2026-12-14T11:06:00+00:00",
+          "topics": []
         },
         {
           "id": "6b20117f07f31c56d9c4f5cf",
@@ -2636,7 +2699,8 @@
           "note": "山东高铁直达香港，人员往来更便利，对在港设点或频繁赴港洽谈的团队可优化差旅安排。",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748650.shtml",
-          "published": "2026-12-14T13:52:14+00:00"
+          "published": "2026-12-14T13:52:14+00:00",
+          "topics": []
         },
         {
           "id": "6b20117f07f31c56d9c4f5d0",
@@ -2645,7 +2709,8 @@
           "note": "香港经贸易办在哥本哈根推广电影，属文化输出动作，对出海企业品牌本地化传播有参考价值。",
           "source": "香港政府新闻公报",
           "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121200038.htm",
-          "published": "2026-12-14T13:13:00+00:00"
+          "published": "2026-12-14T13:13:00+00:00",
+          "topics": []
         },
         {
           "id": "6b20117f07f31c56d9c4f5d1",
@@ -2654,7 +2719,8 @@
           "note": "AI基础设施公司IPO延迟且资金缺口大，提示境外科技类融资对现金流要求高，出海企业应预留缓冲。",
           "source": "华尔街见闻",
           "url": "https://wallstreetcn.com/articles/3788054",
-          "published": "2026-12-14T12:16:09+00:00"
+          "published": "2026-12-14T12:16:09+00:00",
+          "topics": []
         },
         {
           "id": "6b20117f07f31c56d9c4f5d2",
@@ -2663,7 +2729,8 @@
           "note": "定增与实控人减持并存引发争议，提醒企业在境外融资中注意估值节奏与信息披露的一致性。",
           "source": "钛媒体",
           "url": "https://www.tmtpost.com/8239961.html",
-          "published": "2026-12-14T10:26:19+00:00"
+          "published": "2026-12-14T10:26:19+00:00",
+          "topics": []
         },
         {
           "id": "6b20117f07f31c56d9c4f5d3",
@@ -2672,7 +2739,8 @@
           "note": "医美资产收并购意向属境内交易，但反映并购融资需求，出海企业可关注跨境并购的资金安排。",
           "source": "界面新闻",
           "url": "https://www.jiemian.com/article/15446359.html",
-          "published": "2026-12-14T14:00:22+00:00"
+          "published": "2026-12-14T14:00:22+00:00",
+          "topics": []
         },
         {
           "id": "6b20117f07f31c56d9c4f5d4",
@@ -2681,7 +2749,8 @@
           "note": "美联储官员称需“几次”加息，美元融资成本或维持高位，境外借款企业应重估利率敞口。",
           "source": "华尔街见闻",
           "url": "https://wallstreetcn.com/articles/3788061",
-          "published": "2026-12-14T13:27:31+00:00"
+          "published": "2026-12-14T13:27:31+00:00",
+          "topics": []
         },
         {
           "id": "6b20117f07f31c56d9c4f5d5",
@@ -2690,7 +2759,8 @@
           "note": "机构预测明年3月后停止加息，市场预期分歧大，企业做汇率与利率对冲不宜押注单一情景。",
           "source": "华尔街见闻",
           "url": "https://wallstreetcn.com/articles/3787995",
-          "published": "2026-12-14T03:02:44+00:00"
+          "published": "2026-12-14T03:02:44+00:00",
+          "topics": []
         },
         {
           "id": "6b20117f07f31c56d9c4f5d6",
@@ -2699,7 +2769,8 @@
           "note": "欧盟以网络攻击为由制裁伊朗实体，提示地缘合规风险外溢，出海企业需筛查交易对手与制裁名单。",
           "source": "界面新闻",
           "url": "https://www.jiemian.com/article/15446379.html",
-          "published": "2026-12-14T14:18:46+00:00"
+          "published": "2026-12-14T14:18:46+00:00",
+          "topics": []
         }
       ],
       "takeaway": "优先对接外汇局新政，梳理跨境资金路径与外债安排；同时复核交易对手制裁筛查与境外融资的利率敞口，避免押注单一加息情景。",

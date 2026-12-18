@@ -7,7 +7,7 @@
       交易与合规动态，每条附来源与原文链接。仅作信息参考，不构成投资、法律或税务建议。
     </view>
 
-    <scroll-view class="topic-filter" scroll-x enable-flex>
+    <view class="topic-filter">
       <view
         class="topic-chip {{activeTopic === '' ? 'topic-chip--active' : ''}}"
         data-key=""
@@ -20,7 +20,7 @@
         data-key="{{item.key}}"
         bindtap="selectTopic"
       >{{ item.short }}</view>
-    </scroll-view>
+    </view>
 
     <view wx:if="{{loading}}" class="state">正在加载…</view>
     <view wx:elif="{{error}}" class="state">{{ error }}</view>

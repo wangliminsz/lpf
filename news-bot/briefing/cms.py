@@ -9,6 +9,8 @@ from dataclasses import dataclass
 
 import requests
 
+from .topics import infer_topics
+
 logger = logging.getLogger(__name__)
 
 
@@ -158,6 +160,9 @@ def publish_brief(brief) -> str:
         "items": [
             {
                 "category": pick.candidate.category,
+                "topics": infer_topics(
+                    pick.candidate.category, pick.candidate.title, pick.note
+                ),
                 "title": pick.candidate.title,
                 "note": pick.note,
                 "source": pick.candidate.source,

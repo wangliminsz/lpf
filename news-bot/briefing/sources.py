@@ -54,6 +54,26 @@ class Category:
 
 FEEDS: list[Feed] = [
     Feed(
+        name="港交所 新闻发布",
+        url="https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=zh-HK",
+        keywords=[
+            "上市", "IPO", "招股", "GEM", "主板", "18A", "18C", "新股",
+            "基金", "LPF", "债券", "沪深港通", "互联互通", "上市规则",
+        ],
+    ),
+    Feed(
+        name="港交所 联交所",
+        url="https://www.hkex.com.hk/Services/RSS-Feeds/The-Stock-Exchange-of-Hong-Kong-Limited?sc_lang=zh-HK",
+    ),
+    Feed(
+        name="香港证监会 新闻稿",
+        url="https://www.sfc.hk/TC/RSS-Feeds/Press-releases",
+    ),
+    Feed(
+        name="香港证监会 通函",
+        url="https://www.sfc.hk/TC/RSS-Feeds/Circulars",
+    ),
+    Feed(
         name="香港政府新闻公报",
         url="https://www.info.gov.hk/gia/rss/general_zh.xml",
         keywords=["基金", "证监会", "有限合伙", "家族办公室", "投资", "税务", "上市", "金融"],

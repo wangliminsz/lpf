@@ -6,7 +6,7 @@
       把香港上市、LPF、债券与跨境架构讲清楚：结构为什么这样设计、资金如何募集、风险如何控制
     </view>
 
-    <scroll-view class="topic-filter" scroll-x enable-flex>
+    <view class="topic-filter">
       <view
         class="topic-chip {{activeTopic === '' ? 'topic-chip--active' : ''}}"
         data-key=""
@@ -19,7 +19,7 @@
         data-key="{{item.key}}"
         bindtap="selectTopic"
       >{{ item.short }}</view>
-    </scroll-view>
+    </view>
 
     <view wx:if="{{loading}}" class="state">正在加载…</view>
     <view wx:elif="{{posts.length === 0}}" class="state">该筛选下暂无文章，内容正在整理与复核中。</view>
