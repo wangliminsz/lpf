@@ -103,9 +103,11 @@ export interface Config {
   fallbackLocale: null;
   globals: {
     landing: Landing;
+    topics: Topic;
   };
   globalsSelect: {
     landing: LandingSelect<false> | LandingSelect<true>;
+    topics: TopicsSelect<false> | TopicsSelect<true>;
   };
   locale: null;
   widgets: {
@@ -348,6 +350,10 @@ export interface DailyBrief {
   items?:
     | {
         category: 'policy' | 'hk_fund' | 'deals' | 'markets' | 'risk';
+        /**
+         * 可多选；政策、风险类条目常横跨多个板块。
+         */
+        topics?: ('hk_listing' | 'hk_fund' | 'bond_scf' | 'go_global' | 'trust' | 'insurance')[] | null;
         title: string;
         note?: string | null;
         source?: string | null;
@@ -381,6 +387,10 @@ export interface Post {
    */
   excerpt?: string | null;
   category?: ('structure' | 'finance' | 'compliance' | 'cases' | 'market') | null;
+  /**
+   * 可多选；决定文章出现在哪些板块页。
+   */
+  topics?: ('hk_listing' | 'hk_fund' | 'bond_scf' | 'go_global' | 'trust' | 'insurance')[] | null;
   /**
    * 可选，建议 1600×900。
    */
@@ -709,6 +719,7 @@ export interface DailyBriefsSelect<T extends boolean = true> {
     | T
     | {
         category?: T;
+        topics?: T;
         title?: T;
         note?: T;
         source?: T;
@@ -732,6 +743,7 @@ export interface PostsSelect<T extends boolean = true> {
   slug?: T;
   excerpt?: T;
   category?: T;
+  topics?: T;
   cover?: T;
   body?: T;
   html?: T;
@@ -950,6 +962,48 @@ export interface Landing {
   createdAt?: string | null;
 }
 /**
+ * 六大金融服务板块的定位页文案。前端「板块」页与板块详情页按此渲染；状态为「即将开放」的板块仅展示定位信息。
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "topics".
+ */
+export interface Topic {
+  id: number;
+  items?:
+    | {
+        /**
+         * 与资讯、文章的板块字段对应，发布后不建议修改。
+         */
+        key: 'hk_listing' | 'hk_fund' | 'bond_scf' | 'go_global' | 'trust' | 'insurance';
+        name: string;
+        tagline: string;
+        /**
+         * 2–4 段，依次展示在定位页顶部。
+         */
+        summary?: string[] | null;
+        faqs?:
+          | {
+              question: string;
+              answer: string;
+              id?: string | null;
+            }[]
+          | null;
+        /**
+         * 该板块专属的边界说明，展示在定位页底部。
+         */
+        disclaimer?: string | null;
+        status: 'live' | 'coming';
+        /**
+         * 数值越小越靠前。
+         */
+        order?: number | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "landing_select".
  */
@@ -1127,6 +1181,34 @@ export interface LandingSelect<T extends boolean = true> {
         id?: T;
       };
   footerNote?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "topics_select".
+ */
+export interface TopicsSelect<T extends boolean = true> {
+  items?:
+    | T
+    | {
+        key?: T;
+        name?: T;
+        tagline?: T;
+        summary?: T;
+        faqs?:
+          | T
+          | {
+              question?: T;
+              answer?: T;
+              id?: T;
+            };
+        disclaimer?: T;
+        status?: T;
+        order?: T;
+        id?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

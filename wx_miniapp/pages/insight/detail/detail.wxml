@@ -18,7 +18,41 @@
 
       <view class="divider"></view>
 
-      <rich-text class="rich" nodes="{{post.html}}"></rich-text>
+      <block wx:for="{{parts}}" wx:key="key">
+        <rich-text wx:if="{{item.type == 'html'}}" class="rich" nodes="{{item.html}}"></rich-text>
+        <view
+          wx:else
+          class="rich-image"
+          data-src="{{item.src}}"
+          bindtap="previewImage"
+          aria-role="button"
+          aria-label="点击放大图片"
+        >
+          <image class="rich-image__img" src="{{item.src}}" mode="widthFix" lazy-load></image>
+          <view class="rich-image__hint">点击放大</view>
+        </view>
+      </block>
+
+      <view wx:if="{{links.length}}" class="links">
+        <view class="links__head">参考链接</view>
+        <!-- <view class="links__hint">
+          微信内不能直接打开网页。点击下方链接即可复制，粘贴到手机浏览器访问原文。
+        </view> -->
+        <view
+          wx:for="{{links}}"
+          wx:key="url"
+          class="link"
+          hover-class="link--hover"
+          data-url="{{item.url}}"
+          bindtap="copyLink"
+        >
+          <view class="link__body">
+            <view class="link__label">{{ item.label }}</view>
+            <view class="link__url">{{ item.url }}</view>
+          </view>
+          <view class="link__copy">复制</view>
+        </view>
+      </view>
 
       <view class="footnote">
         <view wx:if="{{post.tags}}">标签：{{ post.tags }}</view>
@@ -26,7 +60,7 @@
         也不构成对任何基金份额或融资项目的要约。具体安排须由持牌机构、香港律师与合规专业人士审核。
       </view>
 
-      <view class="btn btn--primary" style="margin-top: 32rpx" bindtap="goContact">带着问题来谈</view>
+      <view class="btn btn--primary" style="margin-top: 32rpx" bindtap="goContact">预约沟通</view>
     </block>
   </view>
 </view>

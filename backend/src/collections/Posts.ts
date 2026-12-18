@@ -2,6 +2,8 @@ import type { CollectionAfterChangeHook, CollectionConfig, CollectionSlug } from
 
 import { convertLexicalToHTMLAsync } from '@payloadcms/richtext-lexical/html-async'
 
+import { TOPIC_OPTIONS } from '../lib/topics'
+
 const syncHtml: CollectionAfterChangeHook = async ({ doc, req, context }) => {
   if (context?.skipHtml) return doc
   if (!doc.body) return doc
@@ -92,7 +94,7 @@ export const Posts: CollectionConfig = {
     },
     {
       name: 'category',
-      label: '分类',
+      label: '内容类型',
       type: 'select',
       defaultValue: 'structure',
       options: [
@@ -102,6 +104,14 @@ export const Posts: CollectionConfig = {
         { label: '案例复盘', value: 'cases' },
         { label: '市场观察', value: 'market' },
       ],
+    },
+    {
+      name: 'topics',
+      label: '所属板块',
+      type: 'select',
+      hasMany: true,
+      options: TOPIC_OPTIONS,
+      admin: { description: '可多选；决定文章出现在哪些板块页。' },
     },
     {
       name: 'cover',

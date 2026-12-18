@@ -3,14 +3,29 @@
     <view class="eyebrow" style="margin-top: 40rpx">每日简报</view>
     <view class="h1">出海资讯</view>
     <view class="lead">
-      每天从公开来源聚合中国出海企业相关的政策、香港 LPF 与基金、跨境融资、市场资金与合规风险，
-      每条附来源与原文链接。仅作信息参考，不构成投资、法律或税务建议。
+      每天从公开来源聚合香港上市、LPF 与私募、债券与供应链金融、跨境架构等板块的政策、
+      交易与合规动态，每条附来源与原文链接。仅作信息参考，不构成投资、法律或税务建议。
     </view>
+
+    <scroll-view class="topic-filter" scroll-x enable-flex>
+      <view
+        class="topic-chip {{activeTopic === '' ? 'topic-chip--active' : ''}}"
+        data-key=""
+        bindtap="selectTopic"
+      >全部</view>
+      <view
+        wx:for="{{topics}}"
+        wx:key="key"
+        class="topic-chip {{activeTopic === item.key ? 'topic-chip--active' : ''}}"
+        data-key="{{item.key}}"
+        bindtap="selectTopic"
+      >{{ item.short }}</view>
+    </scroll-view>
 
     <view wx:if="{{loading}}" class="state">正在加载…</view>
     <view wx:elif="{{error}}" class="state">{{ error }}</view>
     <view wx:elif="{{briefs.length === 0}}" class="state">
-      暂无可展示的简报。内容在后台发布后会出现在这里。
+      该筛选下暂无可展示的简报。内容在后台发布后会出现在这里。
     </view>
 
     <view wx:else class="list">
@@ -32,8 +47,7 @@
     </view>
 
     <view class="footnote">
-      简报由公开来源聚合整理，事实与口径以原文及官方发布为准。香港 LPF 为基金注册载体，
-      本身并非银行牌照或放债人牌照。
+      香港 LPF 为基金注册载体。简报由公开来源聚合整理，事实与口径以原文及官方发布为准
     </view>
   </view>
 </view>

@@ -23,6 +23,12 @@ Page({
       })
   },
 
+  onShow() {
+    if (typeof this.getTabBar === 'function' && this.getTabBar()) {
+      this.getTabBar().setData({ selected: 3 })
+    }
+  },
+
   toggle(e) {
     const index = Number(e.currentTarget.dataset.index)
     this.setData({ openIndex: this.data.openIndex === index ? -1 : index })
@@ -36,5 +42,9 @@ Page({
 
   onShareAppMessage() {
     return { title: '出海资源导航 · 融通出海', path: '/pages/resources/resources' }
+  },
+
+  onShareTimeline() {
+    return { title: '出海资源导航 · 融通出海' }
   },
 })

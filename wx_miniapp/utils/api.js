@@ -1,4 +1,5 @@
 const config = require('./config')
+const topicsUtil = require('./topics')
 
 const CATEGORY_LABELS = {
   policy: '政策与监管',
@@ -62,6 +63,13 @@ function fetchBriefs() {
               }),
             ),
           ).join(' / '),
+          topics: Array.from(
+            new Set(
+              doc.items.reduce(function (acc, item) {
+                return acc.concat(Array.isArray(item.topics) ? item.topics : [])
+              }, []),
+            ),
+          ),
         }
       })
   })
@@ -112,10 +120,83 @@ function fetchPosts() {
           publishedAt: formatDate(doc.publishedAt),
           author: doc.author || '',
           featured: Boolean(doc.featured),
+          topics: Array.isArray(doc.topics) ? doc.topics : [],
         }
       })
     },
   )
+}
+
+function fetchTopics() {
+  return request('/api/globals/topics?depth=0')
+    .then(function (data) {
+      return topicsUtil.normalizeTopics(data)
+    })
+    .catch(function () {
+      return topicsUtil.fallbackTopics()
+    })
+}
+
+function filterByTopic(list, key) {
+  if (!key) return list
+  return list.filter(function (item) {
+    return Array.isArray(item.topics) && item.topics.indexOf(key) !== -1
+  })
+}
+
+function filterBriefsByTopic(briefs, key) {
+  return filterByTopic(briefs || [], key)
+}
+
+function filterPostsByTopic(posts, key) {
+  return filterByTopic(posts || [], key)
+}
+
+var RICH_TAG_STYLES = {
+  p: 'margin:0 0 14px;',
+  h1: 'margin:34px 0 14px;',
+  h2: 'margin:30px 0 12px;',
+  h3: 'margin:24px 0 10px;',
+  h4: 'margin:20px 0 8px;',
+  blockquote:
+    'margin:16px 0;padding:10px 16px;border-left:3px solid #c9a25c;background:rgba(201,162,92,0.08);',
+  ul: 'margin:0 0 14px;padding-left:22px;',
+  ol: 'margin:0 0 14px;padding-left:22px;',
+  li: 'margin:0 0 8px;',
+  img: 'max-width:100%;height:auto;display:block;margin:18px 0;',
+}
+
+// 小程序 rich-text 不支持 <picture>，降级为其中的 <img>
+function unwrapPictures(html) {
+  return String(html || '').replace(/<picture\b[^>]*>([\s\S]*?)<\/picture>/gi, function (m, inner) {
+    var match = inner.match(/<img\b[^>]*>/i)
+    return match ? match[0] : ''
+  })
+}
+
+// rich-text 组件不受页面 WXSS 影响，只能把间距写进标签的内联样式
+function spaceRichHtml(html) {
+  var output = unwrapPictures(html)
+  Object.keys(RICH_TAG_STYLES).forEach(function (tag) {
+    var css = RICH_TAG_STYLES[tag]
+    var pattern = new RegExp('<' + tag + '(\\s[^>]*)?>', 'gi')
+    output = output.replace(pattern, function (tagMarkup, attrs) {
+      var open = '<' + tag
+      if (attrs) attrs = attrs.replace(/\/\s*$/, '').replace(/\s+$/, '')
+      if (!attrs) return open + ' style="' + css + '">'
+      if (/style\s*=/i.test(attrs)) {
+        return (
+          open +
+          attrs.replace(/style\s*=\s*(["'])([\s\S]*?)\1/i, function (m, quote, existing) {
+            return 'style=' + quote + css + existing + quote
+          }) +
+          '>'
+        )
+      }
+      return open + attrs + ' style="' + css + '">'
+    })
+  })
+  return output
 }
 
 function fetchPost(slug) {
@@ -127,11 +208,22 @@ function fetchPost(slug) {
     const docs = (data && data.docs) || []
     if (!docs.length) return null
     const doc = docs[0]
+    const references = (Array.isArray(doc.references) ? doc.references : [])
+      .map(function (item) {
+        return {
+          label: String((item && item.label) || '').trim(),
+          url: String((item && item.url) || '').trim(),
+        }
+      })
+      .filter(function (item) {
+        return item.label && /^https?:\/\//i.test(item.url)
+      })
     return {
       slug: doc.slug || '',
       title: doc.title || '',
       excerpt: doc.excerpt || '',
-      html: doc.html || '',
+      html: spaceRichHtml(doc.html),
+      references: references,
       categoryLabel: POST_CATEGORY_LABELS[doc.category] || doc.category || '',
       readingTime: doc.readingTime || '',
       publishedAt: formatDate(doc.publishedAt),
@@ -190,6 +282,9 @@ module.exports = {
   fetchPosts: fetchPosts,
   fetchPost: fetchPost,
   fetchResources: fetchResources,
+  fetchTopics: fetchTopics,
+  filterBriefsByTopic: filterBriefsByTopic,
+  filterPostsByTopic: filterPostsByTopic,
   submitLead: submitLead,
   submitSelfTest: submitSelfTest,
   formatDate: formatDate,

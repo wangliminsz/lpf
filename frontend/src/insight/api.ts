@@ -1,5 +1,10 @@
 const CMS_URL = (import.meta.env.VITE_CMS_URL ?? '').replace(/\/+$/, '')
 
+export interface PostReference {
+  label: string
+  url: string
+}
+
 export interface Post {
   id: number
   title: string
@@ -9,6 +14,7 @@ export interface Post {
   categoryLabel: string
   coverUrl: string
   html: string
+  references: PostReference[]
   tags: string
   author: string
   reviewer: string
@@ -38,6 +44,7 @@ interface RawDoc {
   category?: string
   cover?: RawMedia | number | null
   html?: string
+  references?: Array<{ label?: string; url?: string }> | null
   tags?: string
   author?: string
   reviewer?: string
@@ -52,6 +59,16 @@ function mediaUrl(media: RawMedia | number | null | undefined): string {
   return url ? (url.startsWith('http') ? url : `${CMS_URL}${url}`) : ''
 }
 
+function normalizeReferences(value: RawDoc['references']): PostReference[] {
+  if (!Array.isArray(value)) return []
+  return value
+    .map((item) => ({
+      label: String(item?.label ?? '').trim(),
+      url: String(item?.url ?? '').trim(),
+    }))
+    .filter((item) => item.url.startsWith('http') && item.label)
+}
+
 function normalize(doc: RawDoc): Post {
   const category = String(doc.category ?? 'structure')
   return {
@@ -63,6 +80,7 @@ function normalize(doc: RawDoc): Post {
     categoryLabel: CATEGORY_LABELS[category] ?? category,
     coverUrl: mediaUrl(doc.cover),
     html: String(doc.html ?? ''),
+    references: normalizeReferences(doc.references),
     tags: String(doc.tags ?? ''),
     author: String(doc.author ?? ''),
     reviewer: String(doc.reviewer ?? ''),

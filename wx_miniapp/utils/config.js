@@ -2,6 +2,6 @@
 module.exports = {
   baseUrl: 'https://hklpf.favor100.site',
   brand: '融通出海',
-  slogan: '昔有晋商「汇通天下」，今有香港「融通出海」。',
+  slogan: '昔有晋商「汇通天下」，今有香港「融通出海」',
   cmsHint: '内容来自融通出海内容后台',
 }

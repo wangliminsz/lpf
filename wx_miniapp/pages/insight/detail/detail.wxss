@@ -5,3 +5,98 @@
   line-height: 2;
   color: #f2e7d5;
 }
+
+.rich-image {
+  position: relative;
+  margin: 20rpx 0;
+  border-radius: 18rpx;
+  border: 1rpx solid rgba(233, 216, 188, 0.14);
+  background: rgba(12, 9, 7, 0.4);
+  overflow: hidden;
+}
+
+.rich-image__img {
+  display: block;
+  width: 100%;
+  border-radius: 18rpx;
+}
+
+.rich-image__hint {
+  position: absolute;
+  right: 14rpx;
+  bottom: 14rpx;
+  padding: 6rpx 16rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.4);
+  background: rgba(21, 17, 13, 0.72);
+  color: #e3c07a;
+  font-size: 22rpx;
+  line-height: 1.4;
+}
+
+.links {
+  margin-top: 36rpx;
+  padding: 28rpx;
+  border-radius: 20rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.26);
+  background: rgba(201, 162, 92, 0.07);
+}
+
+.links__head {
+  font-family: 'Songti SC', 'Noto Serif SC', serif;
+  font-size: 32rpx;
+  letter-spacing: 1rpx;
+  color: #f3e3c6;
+}
+
+.links__hint {
+  margin-top: 8rpx;
+  font-size: 25rpx;
+  line-height: 1.75;
+  color: #bda88a;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+  margin-top: 18rpx;
+  padding: 20rpx 22rpx;
+  border-radius: 14rpx;
+  border: 1rpx solid rgba(233, 216, 188, 0.16);
+  background: rgba(12, 9, 7, 0.4);
+}
+
+.link--hover {
+  border-color: rgba(201, 162, 92, 0.5);
+  background: rgba(201, 162, 92, 0.12);
+}
+
+.link__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.link__label {
+  font-size: 29rpx;
+  line-height: 1.6;
+  color: #f0e2c9;
+}
+
+.link__url {
+  margin-top: 4rpx;
+  font-size: 24rpx;
+  line-height: 1.5;
+  color: #a8937a;
+  word-break: break-all;
+}
+
+.link__copy {
+  flex-shrink: 0;
+  padding: 8rpx 20rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.5);
+  color: #e3c07a;
+  font-size: 25rpx;
+  line-height: 1.4;
+}

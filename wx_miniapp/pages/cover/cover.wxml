@@ -1,0 +1,31 @@
+<view class="cover {{leaving ? 'cover--leaving' : ''}}" bindtap="enter">
+  <view class="cover__glow"></view>
+  <view class="cover__grid"></view>
+
+  <view class="cover__body">
+    <image class="cover__logo" src="/assets/logo-rect.jpg" mode="widthFix" />
+    <!-- <view class="cover__kicker">融通出海 · 香港</view> -->
+    <view style="margin-top: 20px;"></view>
+    <view class="cover__rule"></view>
+    <view class="cover__title">
+      <view style="margin-top: 10px;"></view>
+      <!-- <view>面向中国企业的</view>
+      <view>香港金融服务与出海资讯</view> -->
+      <view>企业出海 · 香港资本连接</view>
+      <!-- <view>香港金融服务与出海资讯</view> -->
+    </view>
+    <view style="margin-top: 60px;"></view>
+    <!-- <view class="cover__rule"></view> -->
+    <view class="cover__slogan">昔有晋商「汇通天下」，今有香港「融通出海」</view>
+  </view>
+
+  <view class="cover__foot">
+    <!-- <view class="cover__enter">点击进入</view> -->
+    <view class="cover__chevron"></view>
+    <view style="margin-top: 10px;"></view>
+    <view class="cover__enter">点击进入</view>
+    <!-- <view class="cover__tip">制度科普 · 资讯与洞察 · 项目初筛</view> -->
+  </view>
+
+  <view style="margin-top: 10px;"></view>
+</view>

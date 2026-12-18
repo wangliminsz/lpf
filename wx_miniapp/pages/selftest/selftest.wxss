@@ -119,6 +119,54 @@
   color: #a3907a;
 }
 
+.send__consent {
+  margin: 4rpx 0 18rpx;
+}
+
+.send__row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  line-height: 1.7;
+}
+
+.send__box {
+  position: relative;
+  flex-shrink: 0;
+  width: 32rpx;
+  height: 32rpx;
+  margin-right: 12rpx;
+  border-radius: 50%;
+  border: 2rpx solid rgba(233, 216, 188, 0.38);
+  box-sizing: border-box;
+}
+
+.send__box--on {
+  border-color: #c9a25c;
+  background: #c9a25c;
+}
+
+.send__tick {
+  position: absolute;
+  left: 9rpx;
+  top: 1rpx;
+  width: 11rpx;
+  height: 17rpx;
+  border: solid #1b140d;
+  border-width: 0 3rpx 3rpx 0;
+  transform: rotate(45deg);
+}
+
+.send__agree {
+  font-size: 26rpx;
+  color: #e8dcc8;
+}
+
+.send__link {
+  font-size: 26rpx;
+  color: #e3c07a;
+}
+
 .send__error {
   margin-top: 12rpx;
   font-size: 27rpx;

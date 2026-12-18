@@ -1,135 +1,84 @@
-<view class="page">
+<view class="page gate">
   <view class="container">
     <view class="eyebrow" style="margin-top: 40rpx">预约沟通</view>
-    <view class="h1">先做自测，再约一次架构初谈</view>
-    <view class="lead">
-      初谈只讨论问题、条件和下一步，不收款、不签约、不承诺结果。
-      请勿提交证件、银行账户、合同全文或商业秘密。
+    <view style="margin-top: 40px;"></view>
+    <view class="h2">阅读并同意以下《用户服务协议》及《隐私政策》</view>
+    <!-- <view class="lead">
+      勾选下方两项协议后，即可进入项目填写。初谈只讨论问题、条件与下一步，不收款、不签约、不承诺结果。
+    </view> -->
+
+    <!-- <view class="steps">
+      <view class="step step--on">
+        <view class="step__no">1</view>
+        <view class="step__text">阅读并同意</view>
+      </view>
+      <view class="step__line"></view>
+      <view class="step">
+        <view class="step__no">2</view>
+        <view class="step__text">填写项目信息</view>
+      </view>
+    </view> -->
+
+    <view style="margin-top: 40px;"></view>
+
+    <view class="agree agree--top">
+      <view class="agree__item" bindtap="toggleAgreement">
+        <view class="agree__box {{agreementChecked ? 'agree__box--on' : ''}}">
+          <view wx:if="{{agreementChecked}}" class="agree__tick"></view>
+        </view>
+        <view class="agree__text">我已阅读并同意</view>
+        <text class="agree__link" catchtap="openAgreement">《用户服务协议》</text>
+      </view>
+
+      <view class="agree__item" bindtap="togglePrivacy">
+        <view class="agree__box {{privacyChecked ? 'agree__box--on' : ''}}">
+          <view wx:if="{{privacyChecked}}" class="agree__tick"></view>
+        </view>
+        <view class="agree__text">我已阅读并同意</view>
+        <text class="agree__link" catchtap="openPrivacy">《隐私政策》</text>
+      </view>
     </view>
 
-    <view class="points">
-      <view class="point">初谈只讨论问题、条件与下一步</view>
-      <view class="point">不收款、不签约、不承诺结果</view>
-      <view class="point">信息仅用于判断是否适合进入初谈</view>
+
+    <view style="margin-top: 40px;"></view>
+
+    <view
+      class="btn btn--primary gate__btn {{canContinue ? '' : 'gate__btn--off'}}"
+      bindtap="goForm"
+    >
+      同意并继续
     </view>
 
-    <view class="form">
-      <view class="field">
-        <view class="field__label">姓名 *</view>
-        <input
-          class="field__input"
-          value="{{form.name}}"
-          data-field="name"
-          bindinput="onField"
-          placeholder="您的姓名"
-          placeholder-class="field__ph"
-        />
-        <view wx:if="{{errors.name}}" class="field__error">{{ errors.name }}</view>
+    <!-- <view class="gate__hint">两项均勾选后才能进入填写页；信息仅用于本次沟通与初筛判断。</view> -->
+
+    <!-- <view class="gate-card gate-card--below">
+      <view class="gate-card__head">信息收集与用途（供您了解）</view>
+
+      <view class="gate-row">
+        <view class="gate-row__dot"></view>
+        <view class="gate-row__body">
+          <view class="gate-row__label">我们会收集</view>
+          <view class="gate-row__text">姓名、公司、职务、联系方式、所在地区、需求类型与项目简介，均来自您主动填写。</view>
+        </view>
       </view>
 
-      <view class="field">
-        <view class="field__label">公司 *</view>
-        <input
-          class="field__input"
-          value="{{form.company}}"
-          data-field="company"
-          bindinput="onField"
-          placeholder="公司全称"
-          placeholder-class="field__ph"
-        />
-        <view wx:if="{{errors.company}}" class="field__error">{{ errors.company }}</view>
+      <view class="gate-row">
+        <view class="gate-row__dot"></view>
+        <view class="gate-row__body">
+          <view class="gate-row__label">用于什么</view>
+          <view class="gate-row__text">判断是否适合进入初谈，并回复您的沟通请求；不用于无关营销，不出售或出租。</view>
+        </view>
       </view>
 
-      <view class="field">
-        <view class="field__label">职务</view>
-        <input
-          class="field__input"
-          value="{{form.role}}"
-          data-field="role"
-          bindinput="onField"
-          placeholder="如：董事长 / 财务负责人"
-          placeholder-class="field__ph"
-        />
+      <view class="gate-row">
+        <view class="gate-row__dot"></view>
+        <view class="gate-row__body">
+          <view class="gate-row__label">不会收集</view>
+          <view class="gate-row__text">证件、银行账户、合同全文、通讯录等敏感信息，本站也不会索要这些材料。</view>
+        </view>
       </view>
+    </view> -->
 
-      <view class="field">
-        <view class="field__label">联系方式 *</view>
-        <input
-          class="field__input"
-          value="{{form.contact}}"
-          data-field="contact"
-          bindinput="onField"
-          placeholder="邮箱或手机号"
-          placeholder-class="field__ph"
-        />
-        <view wx:if="{{errors.contact}}" class="field__error">{{ errors.contact }}</view>
-      </view>
-
-      <view class="field">
-        <view class="field__label">所在地区</view>
-        <input
-          class="field__input"
-          value="{{form.region}}"
-          data-field="region"
-          bindinput="onField"
-          placeholder="如：深圳 / 香港 / 越南"
-          placeholder-class="field__ph"
-        />
-      </view>
-
-      <view class="field">
-        <view class="field__label">需求类型</view>
-        <picker mode="selector" range="{{needOptions}}" value="{{needIndex}}" bindchange="onNeedChange">
-          <view class="field__picker">{{ needOptions[needIndex] }}</view>
-        </picker>
-      </view>
-
-      <view class="field">
-        <view class="field__label">项目一句话 *</view>
-        <textarea
-          class="field__textarea"
-          value="{{form.project}}"
-          data-field="project"
-          bindinput="onField"
-          placeholder="做什么、卖到哪里、现在缺多少、钱用在哪"
-          placeholder-class="field__ph"
-          maxlength="600"
-        ></textarea>
-        <view wx:if="{{errors.project}}" class="field__error">{{ errors.project }}</view>
-      </view>
-
-      <view class="field">
-        <view class="field__label">订单情况</view>
-        <picker mode="selector" range="{{orderOptions}}" value="{{orderIndex}}" bindchange="onOrderChange">
-          <view class="field__picker">{{ orderOptions[orderIndex] }}</view>
-        </picker>
-      </view>
-
-      <view class="field">
-        <view class="field__label">希望沟通的内容</view>
-        <input
-          class="field__input"
-          value="{{form.message}}"
-          data-field="message"
-          bindinput="onField"
-          placeholder="可选"
-          placeholder-class="field__ph"
-        />
-      </view>
-
-      <view class="btn btn--primary" style="margin-top: 20rpx" bindtap="submit">
-        {{ submitting ? '提交中…' : '提交预约' }}
-      </view>
-
-      <view wx:if="{{status}}" class="status {{statusOk ? 'status--ok' : 'status--error'}}">
-        {{ status }}
-      </view>
-
-      <view class="legal">提交信息不等于接受委托，也不构成融资承诺。</view>
-    </view>
-
-    <view class="footnote">
-      请勿提交证件、银行账户、合同全文或商业秘密；本站不会索要这些材料。
-    </view>
+    <!-- <view class="gate__note">不收款 · 不签约 · 不承诺结果 · 不索要证件与账户</view> -->
   </view>
 </view>

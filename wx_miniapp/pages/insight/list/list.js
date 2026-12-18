@@ -4,6 +4,8 @@ Page({
   data: {
     loading: true,
     posts: [],
+    topics: [],
+    activeTopic: '',
   },
 
   onShow() {
@@ -22,14 +24,26 @@ Page({
   load() {
     const that = this
     this.setData({ loading: true })
-    return api
-      .fetchPosts()
-      .then(function (posts) {
-        that.setData({ posts: posts, loading: false })
+    return Promise.all([api.fetchPosts(), api.fetchTopics()])
+      .then(function (result) {
+        that.allPosts = result[0]
+        that.setData({
+          posts: api.filterPostsByTopic(result[0], that.data.activeTopic),
+          topics: result[1],
+          loading: false,
+        })
       })
       .catch(function () {
         that.setData({ posts: [], loading: false })
       })
+  },
+
+  selectTopic(e) {
+    const key = e.currentTarget.dataset.key || ''
+    this.setData({
+      activeTopic: key,
+      posts: api.filterPostsByTopic(this.allPosts || [], key),
+    })
   },
 
   openDetail(e) {
@@ -40,5 +54,9 @@ Page({
 
   onShareAppMessage() {
     return { title: '洞察 · 融通出海', path: '/pages/insight/list/list' }
+  },
+
+  onShareTimeline() {
+    return { title: '洞察 · 融通出海' }
   },
 })

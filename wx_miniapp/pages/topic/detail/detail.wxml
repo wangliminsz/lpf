@@ -1,0 +1,100 @@
+<view class="page">
+  <view class="container">
+    <view class="topbar">
+      <view
+        class="back-link"
+        bindtap="goHome"
+        hover-class="back-link--hover"
+        aria-role="button"
+        aria-label="返回首页"
+      >‹ 首页</view>
+    </view>
+
+    <view wx:if="{{loading}}" class="state">正在加载…</view>
+
+    <block wx:elif="{{topic}}">
+      <view class="eyebrow" style="margin-top: 40rpx">板块定位</view>
+      <view class="h1">{{ topic.name }}</view>
+      <view class="topic-tagline">{{ topic.tagline }}</view>
+      <view wx:if="{{topic.status === 'coming'}}" class="topic-badge">内容建设中 · 先看定位与入门问题</view>
+
+      <view class="section">
+        <view class="lead" wx:for="{{topic.summary}}" wx:key="*this">{{ item }}</view>
+      </view>
+
+      <view wx:if="{{topic.faqs.length}}" class="section">
+        <view class="eyebrow">入门问答</view>
+        <view class="h2">先弄明白这几件事</view>
+        <view class="faq-list">
+          <view
+            wx:for="{{topic.faqs}}"
+            wx:key="question"
+            class="faq {{openFaq === index ? 'faq--open' : ''}}"
+            data-index="{{index}}"
+            bindtap="toggleFaq"
+          >
+            <view class="faq__q">
+              <text class="faq__mark">Q</text>
+              <text class="faq__text">{{ item.question }}</text>
+            </view>
+            <view wx:if="{{openFaq === index}}" class="faq__a">{{ item.answer }}</view>
+          </view>
+        </view>
+      </view>
+
+      <view class="section">
+        <view class="eyebrow">板块资讯</view>
+        <view class="h2">这个板块的新消息</view>
+        <view wx:if="{{briefs.length === 0}}" class="state">
+          这个板块还没有资讯，等内容发布后会出现在这里。
+        </view>
+        <view wx:else class="mini-list">
+          <view
+            wx:for="{{briefs}}"
+            wx:key="id"
+            class="mini-card"
+            data-date="{{item.date}}"
+            bindtap="openBrief"
+          >
+            <view class="mini-card__meta">{{ item.date }}</view>
+            <view class="mini-card__title">{{ item.headline }}</view>
+            <view class="mini-card__desc">{{ item.lead }}</view>
+          </view>
+          <view class="mini-more" bindtap="goNews">查看全部资讯 ›</view>
+        </view>
+      </view>
+
+      <view class="section">
+        <view class="eyebrow">板块洞察</view>
+        <view class="h2">长文与复盘</view>
+        <view wx:if="{{posts.length === 0}}" class="state">
+          这个板块的长文还在整理和复核，发布后会出现在这里。
+        </view>
+        <view wx:else class="mini-list">
+          <view
+            wx:for="{{posts}}"
+            wx:key="id"
+            class="mini-card"
+            data-slug="{{item.slug}}"
+            bindtap="openPost"
+          >
+            <view class="mini-card__meta">
+              <text class="chip">{{ item.categoryLabel }}</text>
+              <text>{{ item.publishedAt }}</text>
+            </view>
+            <view class="mini-card__title">{{ item.title }}</view>
+            <view class="mini-card__desc">{{ item.excerpt }}</view>
+          </view>
+          <view class="mini-more" bindtap="goInsight">查看全部洞察 ›</view>
+        </view>
+      </view>
+
+      <view class="hero__actions">
+        <view class="btn btn--primary" bindtap="goContact">预约沟通</view>
+        <view class="btn btn--ghost" bindtap="goNews">看资讯</view>
+      </view>
+
+      <view wx:if="{{topic.disclaimer}}" class="footnote">{{ topic.disclaimer }}</view>
+    </block>
+  </view>
+</view>

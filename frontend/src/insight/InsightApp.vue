@@ -167,6 +167,18 @@ onMounted(async () => {
 
           <div class="article__body" v-html="current.html"></div>
 
+          <section v-if="current.references.length" class="article__refs">
+            <h2>参考链接</h2>
+            <ul>
+              <li v-for="ref in current.references" :key="ref.url">
+                <a :href="ref.url" target="_blank" rel="noopener noreferrer">
+                  <span>{{ ref.label }}</span>
+                  <AppIcon name="arrow-right" :size="14" />
+                </a>
+              </li>
+            </ul>
+          </section>
+
           <div class="article__foot">
             <p v-if="current.tags">标签：{{ current.tags }}</p>
             <p class="article__note">
@@ -472,7 +484,11 @@ onMounted(async () => {
 }
 
 .article__body :deep(p) {
-  margin-bottom: var(--space-4);
+  margin-bottom: 1.15em;
+}
+
+.article__body :deep(p:last-child) {
+  margin-bottom: 0;
 }
 
 .article__body :deep(ul),
@@ -503,6 +519,51 @@ onMounted(async () => {
 .article__body :deep(img) {
   max-width: 100%;
   border-radius: var(--radius-md);
+}
+
+.article__refs {
+  max-width: 76ch;
+  margin-top: var(--space-10);
+  padding: var(--space-5) var(--space-6);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(201, 162, 92, 0.24);
+  background: rgba(201, 162, 92, 0.06);
+}
+
+.article__refs h2 {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--gold-bright);
+}
+
+.article__refs ul {
+  margin-top: var(--space-4);
+  display: grid;
+  gap: 10px;
+}
+
+.article__refs a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(233, 216, 188, 0.14);
+  font-size: 15px;
+  color: var(--color-foreground);
+  transition:
+    border-color var(--transition),
+    background-color var(--transition),
+    color var(--transition);
+}
+
+.article__refs a:hover {
+  border-color: rgba(201, 162, 92, 0.5);
+  background: rgba(201, 162, 92, 0.1);
+  color: var(--gold-bright);
 }
 
 .article__foot {

@@ -1,0 +1,120 @@
+.page {
+  padding-bottom: 150rpx;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 24rpx;
+}
+
+.kicker {
+  padding: 4rpx 18rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.4);
+  background: rgba(201, 162, 92, 0.08);
+  font-size: 24rpx;
+  line-height: 1.5;
+  letter-spacing: 2rpx;
+  color: #e3c07a;
+}
+
+.h1--hub {
+  font-size: 50rpx;
+  letter-spacing: 1rpx;
+}
+
+.cover-link {
+  padding: 8rpx 4rpx;
+  font-size: 24rpx;
+  line-height: 1.4;
+  color: #c9a25c;
+  letter-spacing: 1rpx;
+  text-decoration: underline;
+  text-underline-offset: 4rpx;
+}
+
+.cover-link--hover {
+  opacity: 0.6;
+}
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18rpx;
+  margin-top: 32rpx;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 24rpx 24rpx 22rpx;
+  border-radius: 20rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.24);
+  background: linear-gradient(150deg, rgba(201, 162, 92, 0.1), rgba(255, 255, 255, 0.015));
+}
+
+.tile--special {
+  border-color: rgba(201, 162, 92, 0.55);
+  background: linear-gradient(150deg, rgba(201, 162, 92, 0.2), rgba(255, 255, 255, 0.02));
+}
+
+.tile--coming {
+  opacity: 0.72;
+}
+
+.tile__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 34rpx;
+}
+
+.tile__index {
+  font-family: 'Songti SC', 'Noto Serif SC', serif;
+  font-size: 26rpx;
+  letter-spacing: 2rpx;
+  color: #c9a25c;
+}
+
+.tile__badge {
+  padding: 1rpx 12rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.4);
+  font-size: 20rpx;
+  color: #e3c07a;
+}
+
+.tile__name {
+  margin-top: 12rpx;
+  font-family: 'Songti SC', 'Noto Serif SC', serif;
+  font-size: 32rpx;
+  line-height: 1.5;
+  color: #fff6e4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tile__tagline {
+  margin-top: 8rpx;
+  font-size: 25rpx;
+  line-height: 1.65;
+  color: #cbb99c;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tile__more {
+  margin-top: auto;
+  padding-top: 16rpx;
+  font-size: 24rpx;
+  color: #e3c07a;
+  letter-spacing: 1rpx;
+}

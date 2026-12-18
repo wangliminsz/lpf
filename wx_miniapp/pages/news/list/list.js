@@ -5,6 +5,8 @@ Page({
     loading: true,
     error: '',
     briefs: [],
+    topics: [],
+    activeTopic: '',
   },
 
   onShow() {
@@ -23,10 +25,14 @@ Page({
   load() {
     const that = this
     this.setData({ loading: true, error: '' })
-    return api
-      .fetchBriefs()
-      .then(function (briefs) {
-        that.setData({ briefs: briefs, loading: false })
+    return Promise.all([api.fetchBriefs(), api.fetchTopics()])
+      .then(function (result) {
+        that.allBriefs = result[0]
+        that.setData({
+          briefs: api.filterBriefsByTopic(result[0], that.data.activeTopic),
+          topics: result[1],
+          loading: false,
+        })
       })
       .catch(function () {
         that.setData({
@@ -34,6 +40,14 @@ Page({
           error: '暂时无法加载，请检查网络或稍后重试。',
         })
       })
+  },
+
+  selectTopic(e) {
+    const key = e.currentTarget.dataset.key || ''
+    this.setData({
+      activeTopic: key,
+      briefs: api.filterBriefsByTopic(this.allBriefs || [], key),
+    })
   },
 
   openDetail(e) {
@@ -44,8 +58,12 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '出海资讯 · 融通出海',
+      title: '资讯 · 融通出海',
       path: '/pages/news/list/list',
     }
+  },
+
+  onShareTimeline() {
+    return { title: '资讯 · 融通出海' }
   },
 })

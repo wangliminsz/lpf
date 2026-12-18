@@ -1,10 +1,77 @@
 const api = require('../../../utils/api')
 
+function decodeEntities(text) {
+  return String(text || '')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;/gi, "'")
+}
+
+function extractLinks(html) {
+  const links = []
+  const seen = {}
+  const pattern = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi
+  let match = pattern.exec(html || '')
+  while (match) {
+    const url = decodeEntities(match[1]).trim()
+    const label = decodeEntities(String(match[2] || '').replace(/<[^>]+>/g, ' '))
+      .replace(/\s+/g, ' ')
+      .trim()
+    if (/^https?:\/\//i.test(url) && !seen[url]) {
+      seen[url] = true
+      links.push({ url: url, label: label || url })
+    }
+    match = pattern.exec(html || '')
+  }
+  return links
+}
+
+function splitContent(html) {
+  const source = String(html || '')
+  const parts = []
+  const images = []
+  let seq = 0
+  const pattern = /<img\b[^>]*>/gi
+  let last = 0
+  let match = pattern.exec(source)
+  while (match) {
+    if (match.index > last) {
+      const chunk = source.slice(last, match.index)
+      if (chunk.trim()) parts.push({ key: 'c' + seq++, type: 'html', html: chunk })
+    }
+    const srcMatch = match[0].match(/src=["']([^"']+)["']/i)
+    const altMatch = match[0].match(/alt=["']([^"']*)["']/i)
+    if (srcMatch) {
+      const src = decodeEntities(srcMatch[1])
+      parts.push({
+        key: 'c' + seq++,
+        type: 'image',
+        src: src,
+        alt: altMatch ? decodeEntities(altMatch[1]) : '',
+      })
+      images.push(src)
+    }
+    last = match.index + match[0].length
+    match = pattern.exec(source)
+  }
+  if (last < source.length) {
+    const tail = source.slice(last)
+    if (tail.trim()) parts.push({ key: 'c' + seq++, type: 'html', html: tail })
+  }
+  return { parts: parts, images: images }
+}
+
 Page({
   data: {
     loading: true,
     missing: false,
     post: null,
+    links: [],
+    parts: [],
+    imageUrls: [],
   },
 
   onLoad(options) {
@@ -17,7 +84,20 @@ Page({
     api
       .fetchPost(slug)
       .then(function (post) {
-        that.setData({ post: post, loading: false, missing: !post })
+        const links = post
+          ? post.references && post.references.length
+            ? post.references
+            : extractLinks(post.html)
+          : []
+        const content = splitContent(post ? post.html : '')
+        that.setData({
+          post: post,
+          loading: false,
+          missing: !post,
+          links: links,
+          parts: content.parts,
+          imageUrls: content.images,
+        })
         if (post && post.title) {
           wx.setNavigationBarTitle({ title: post.title })
         }
@@ -25,6 +105,30 @@ Page({
       .catch(function () {
         that.setData({ loading: false, missing: true })
       })
+  },
+
+  previewImage(e) {
+    const src = e.currentTarget.dataset.src
+    if (!src) return
+    wx.previewImage({
+      current: src,
+      urls: this.data.imageUrls.length ? this.data.imageUrls : [src],
+    })
+  },
+
+  copyLink(e) {
+    const url = e.currentTarget.dataset.url
+    if (!url) return
+    wx.setClipboardData({
+      data: url,
+      success() {
+        wx.showToast({
+          title: '链接已复制，请到浏览器粘贴打开',
+          icon: 'none',
+          duration: 2200,
+        })
+      },
+    })
   },
 
   goContact() {
@@ -38,6 +142,14 @@ Page({
       path: post
         ? '/pages/insight/detail/detail?slug=' + encodeURIComponent(post.slug || '')
         : '/pages/insight/list/list',
+    }
+  },
+
+  onShareTimeline() {
+    const post = this.data.post
+    return {
+      title: post ? post.title : '洞察 · 融通出海',
+      query: post ? 'slug=' + encodeURIComponent(post.slug || '') : '',
     }
   },
 })

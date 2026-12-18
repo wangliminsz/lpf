@@ -128,6 +128,7 @@ Page({
     sending: false,
     sendStatus: '',
     sendError: '',
+    agreed: false,
   },
 
   choose(e) {
@@ -180,6 +181,7 @@ Page({
       contact: '',
       sendStatus: '',
       sendError: '',
+      agreed: false,
     })
   },
 
@@ -187,8 +189,24 @@ Page({
     this.setData({ contact: e.detail.value })
   },
 
+  toggleAgree() {
+    this.setData({ agreed: !this.data.agreed })
+  },
+
+  openAgreement() {
+    wx.navigateTo({ url: '/pages/agreement/agreement' })
+  },
+
+  openPrivacy() {
+    wx.navigateTo({ url: '/pages/privacy/privacy' })
+  },
+
   sendResult() {
     if (this.data.sending) return
+    if (!this.data.agreed) {
+      this.setData({ sendError: '请先阅读并同意用户服务协议与隐私政策。' })
+      return
+    }
     const contact = (this.data.contact || '').trim()
     if (contact.length < 5) {
       this.setData({ sendError: '请填写邮箱或手机号，便于把解读发给你。' })
@@ -215,6 +233,7 @@ Page({
         that.setData({
           sending: false,
           contact: '',
+          agreed: false,
           sendStatus: '已收到。融通出海会按初筛结论给你一份解读建议。',
         })
       })
@@ -232,5 +251,9 @@ Page({
 
   onShareAppMessage() {
     return { title: '10 道题，先做一次出海融资初筛', path: '/pages/selftest/selftest' }
+  },
+
+  onShareTimeline() {
+    return { title: '10 道题，先做一次出海融资初筛' }
   },
 })

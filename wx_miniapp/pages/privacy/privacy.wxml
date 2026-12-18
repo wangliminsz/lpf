@@ -1,0 +1,90 @@
+<view class="page legal-page">
+  <view class="container">
+    <view class="legal-title">隐私政策</view>
+    <view class="legal-update">更新日期：2026 年 12 月 15 日　生效日期：2026 年 12 月 15 日</view>
+
+    <view class="legal-intro">
+      「融通出海」小程序（以下简称「本服务」）由融通出海团队运营。我们深知个人信息对您的重要性，
+      并依据《中华人民共和国个人信息保护法》等法律法规处理您的个人信息。本政策说明我们收集哪些信息、
+      为何收集、如何存储与保护，以及您可以如何行使权利。请您在提交信息前仔细阅读并充分理解。
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">一、我们收集的信息</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. <text class="legal-bold">预约沟通：</text>您在「预约沟通」页主动填写的姓名、公司全称、职务、联系方式（邮箱或手机号）、所在地区、需求类型、项目简介、订单情况与希望沟通的内容。标注 * 的为必填项。</view>
+        <view class="legal-p">2. <text class="legal-bold">企业自测：</text>您选择的 10 道题的选项结果，以及您自愿填写、用于接收书面解读的邮箱或手机号。</view>
+        <view class="legal-p">3. <text class="legal-bold">我们不收集：</text>身份证件、银行账户、合同全文、通讯录、精确位置等敏感信息。请您也不要通过本服务提交上述材料，我们不会索要。</view>
+        <view class="legal-p">4. 为实现小程序运行、安全防护与故障排查，微信客户端及基础库可能按照微信平台规则处理设备信息与日志信息，具体请见《微信隐私保护指引》。</view>
+        <view class="legal-p">5. 您浏览资讯、洞察、资源等内容时，我们不会记录您的个人身份信息。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">二、收集与使用目的</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. 判断您的项目是否适合进入架构初谈，并就您的问题进行回复与跟进。</view>
+        <view class="legal-p">2. 根据自测结果，向您发送一份书面解读建议。</view>
+        <view class="legal-p">3. 形成必要的沟通记录，用于服务改进与合规留档。</view>
+        <view class="legal-p">4. 我们不会将上述信息用于与本次沟通无关的营销群发，不会出售、出租您的个人信息。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">三、授权与同意</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. 在提交预约或发送自测结果前，页面会请您主动勾选同意《用户服务协议》与本政策；未勾选时不会提交任何信息。</view>
+        <view class="legal-p">2. 您可以随时撤回同意：停止使用相关功能，或通过本政策末尾的方式联系我们删除已提交的信息。撤回同意不影响撤回前已进行的处理。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">四、存储与保护</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. 您提交的信息存储于为本服务提供支持的内容管理系统与服务器中，传输过程使用 HTTPS 加密。</view>
+        <view class="legal-p">2. 我们采取访问控制、最小权限、操作留痕与定期备份等措施，仅授权人员在必要范围内访问。</view>
+        <view class="legal-p">3. 我们仅在实现处理目的所需的最短期限内保留您的信息，通常不超过沟通结束后 12 个月；法律法规另有要求的除外。到期后将删除或匿名化处理。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">五、共享、转让与公开披露</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. 我们不会出售、出租您的个人信息，也不会向无关第三方共享。</view>
+        <view class="legal-p">2. 为及时跟进，必要字段可能在团队成员之间通过内部协作工具流转，仅限处理本次沟通事务。</view>
+        <view class="legal-p">3. 托管、邮件等必要服务供应商仅在受托范围内处理信息，我们要求其承担保密与安全义务。</view>
+        <view class="legal-p">4. 根据法律法规、司法或行政机关的强制性要求，我们可能依法提供必要信息。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">六、您的权利</view>
+      <view class="legal-section__body">
+        <view class="legal-p">您有权查询、更正、删除您提交的信息，或撤回同意、要求停止使用。请发送邮件至 tprice@163.com，并说明提交时使用的姓名与联系方式，我们将在 15 个工作日内答复处理。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">七、未成年人保护</view>
+      <view class="legal-section__body">
+        <view class="legal-p">本服务面向企业经营者与财务负责人。若您未满 18 周岁，请勿提交任何个人信息；如监护人发现未成年人提交了信息，请联系我们删除。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">八、政策的更新</view>
+      <view class="legal-section__body">
+        <view class="legal-p">我们可能根据法律法规或服务调整更新本政策，更新后将在本页面公布并标注日期；涉及重大变更时，我们会在显著位置提示。建议您定期查阅。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">九、联系我们</view>
+      <view class="legal-section__body">
+        <view class="legal-p">如对本政策或个人信息处理有任何疑问、意见或投诉，请联系：tprice@163.com。</view>
+      </view>
+    </view>
+
+    <!-- <view class="legal-foot">本政策自公布之日起生效。</view> -->
+  </view>
+</view>

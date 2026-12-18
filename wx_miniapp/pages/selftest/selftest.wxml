@@ -1,10 +1,13 @@
 <view class="page">
   <view class="container">
     <view class="eyebrow" style="margin-top: 40rpx">企业自测</view>
-    <view class="h1">10 道题，先做一次规则化初筛</view>
+    <view class="h1">10 道题，先做一次自测</view>
+
+    <view style="margin-top: 20px;"></view>
+
     <view class="lead">
-      不收集证件与敏感资料。题目只覆盖行业阶段、订单、毛利、资金用途、期限、担保与合规基础，
-      用于判断下一步该谈银行、供应链、股权，还是暂缓。
+      题目只覆盖行业阶段、订单、毛利、资金用途、期限、担保与合规基础，
+      用于判断下一步的融资方向。不收集敏感资料。
     </view>
 
     <view class="progress">已答 {{ answered }} / 10</view>
@@ -47,6 +50,16 @@
           value="{{contact}}"
           bindinput="onContactInput"
         />
+        <view class="send__consent">
+          <view class="send__row" bindtap="toggleAgree">
+            <view class="send__box {{agreed ? 'send__box--on' : ''}}">
+              <view wx:if="{{agreed}}" class="send__tick"></view>
+            </view>
+            <text class="send__agree">我已阅读并同意</text>
+            <text class="send__link" catchtap="openAgreement">《用户服务协议》</text>
+            <text class="send__link" catchtap="openPrivacy">《隐私政策》</text>
+          </view>
+        </view>
         <view class="btn btn--ghost" bindtap="sendResult">
           {{ sending ? '发送中…' : '发送结果' }}
         </view>

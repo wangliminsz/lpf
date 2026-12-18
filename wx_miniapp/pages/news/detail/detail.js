@@ -41,4 +41,12 @@ Page({
       path: brief ? '/pages/news/detail/detail?date=' + brief.date : '/pages/news/list/list',
     }
   },
+
+  onShareTimeline() {
+    const brief = this.data.brief
+    return {
+      title: brief ? brief.date + ' · ' + brief.headline : '出海资讯 · 融通出海',
+      query: brief ? 'date=' + brief.date : '',
+    }
+  },
 })

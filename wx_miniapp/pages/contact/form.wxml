@@ -1,0 +1,91 @@
+<view class="page form-page">
+  <view class="container">
+    <view class="eyebrow" style="margin-top: 32rpx">第 2 步 · 项目信息</view>
+    <view class="h1">填写项目信息</view>
+    <!-- <view class="lead">
+      初谈只讨论问题、条件和下一步，不收款、不签约、不承诺结果。
+      请勿提交证件、银行账户、合同全文或商业秘密。
+    </view> -->
+
+    <view style="margin-top: 20px;"></view>
+
+    <view class="form">
+      <view class="field">
+        <view class="field__label">姓名 *</view>
+        <input class="field__input" value="{{form.name}}" data-field="name" bindinput="onField" placeholder="您的姓名" placeholder-class="field__ph" />
+        <view wx:if="{{errors.name}}" class="field__error">{{ errors.name }}</view>
+      </view>
+
+      <view class="field">
+        <view class="field__label">公司 *</view>
+        <input class="field__input" value="{{form.company}}" data-field="company" bindinput="onField" placeholder="公司全称" placeholder-class="field__ph" />
+        <view wx:if="{{errors.company}}" class="field__error">{{ errors.company }}</view>
+      </view>
+
+      <view class="field">
+        <view class="field__label">职务</view>
+        <input class="field__input" value="{{form.role}}" data-field="role" bindinput="onField" placeholder="如：董事长 / 财务负责人" placeholder-class="field__ph" />
+      </view>
+
+      <view class="field">
+        <view class="field__label">联系方式 *</view>
+        <input class="field__input" value="{{form.contact}}" data-field="contact" bindinput="onField" placeholder="邮箱或手机号" placeholder-class="field__ph" />
+        <view wx:if="{{errors.contact}}" class="field__error">{{ errors.contact }}</view>
+      </view>
+
+      <view class="field">
+        <view class="field__label">所在地区</view>
+        <input class="field__input" value="{{form.region}}" data-field="region" bindinput="onField" placeholder="如：深圳 / 香港 / 越南" placeholder-class="field__ph" />
+      </view>
+
+      <view class="field">
+        <view class="field__label">需求类型</view>
+        <picker mode="selector" range="{{needOptions}}" value="{{needIndex}}" bindchange="onNeedChange">
+          <view class="field__picker">{{ needOptions[needIndex] }}</view>
+        </picker>
+      </view>
+
+      <view class="field">
+        <view class="field__label">项目简要描述 *</view>
+        <textarea class="field__textarea" value="{{form.project}}" data-field="project" bindinput="onField" placeholder="主营业务、所在市场、资金缺口、用途" placeholder-class="field__ph" maxlength="600"></textarea>
+        <view wx:if="{{errors.project}}" class="field__error">{{ errors.project }}</view>
+      </view>
+
+      <view class="field">
+        <view class="field__label">订单情况</view>
+        <picker mode="selector" range="{{orderOptions}}" value="{{orderIndex}}" bindchange="onOrderChange">
+          <view class="field__picker">{{ orderOptions[orderIndex] }}</view>
+        </picker>
+      </view>
+
+      <view class="field">
+        <view class="field__label">希望沟通的内容</view>
+        <input class="field__input" value="{{form.message}}" data-field="message" bindinput="onField" placeholder="填写希望沟通内容" placeholder-class="field__ph" />
+      </view>
+
+      <view style="margin-top: 20px;"></view>
+
+      <view class="consent-note">
+        <text class="consent-note__text">已确认</text>
+        <text class="consent-note__link" catchtap="openAgreement">《用户服务协议》</text>
+        <text class="consent-note__link" catchtap="openPrivacy">《隐私政策》</text>
+      </view>
+
+      <view style="margin-top: 20px;"></view>
+
+      <view class="btn btn--primary" style="margin-top: 20rpx" bindtap="submit">
+        {{ submitting ? '提交中…' : '提交预约' }}
+      </view>
+
+      <view wx:if="{{status}}" class="status {{statusOk ? 'status--ok' : 'status--error'}}">
+        {{ status }}
+      </view>
+
+      <!-- <view class="legal">提交信息不等于接受委托，也不构成融资承诺。</view> -->
+    </view>
+
+    <!-- <view class="footnote">
+      信息仅用于判断是否适合进入初谈与回复沟通；请勿提交证件、银行账户、合同全文或商业秘密。
+    </view> -->
+  </view>
+</view>

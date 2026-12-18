@@ -1,0 +1,90 @@
+<view class="page legal-page">
+  <view class="container">
+    <view class="legal-title">用户服务协议</view>
+    <view class="legal-update">更新日期：2026 年 12 月 15 日　生效日期：2026 年 12 月 15 日</view>
+
+    <view class="legal-intro">
+      欢迎使用「融通出海」微信小程序（以下简称「本服务」）。在使用本服务前，请您仔细阅读本《用户服务协议》
+      （以下简称「本协议」）的全部内容。您勾选同意或实际使用本服务，即视为您已理解并接受本协议。
+      如您不同意本协议的任何内容，请停止使用本服务。
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">一、服务说明</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. 本服务提供香港金融服务相关制度科普（含上市与资本市场、LPF 基金与私募、债券与供应链金融、跨境架构、家族信托与保险等板块）、资讯聚合、洞察文章、企业自测与预约沟通入口。</view>
+        <view class="legal-p">2. 本服务免费提供，仅用于一般信息说明与项目初步判断，不构成法律、税务、投资、募资、放贷或证券建议，也不构成对任何基金份额、融资项目或交易的要约、招揽或承诺。</view>
+        <view class="legal-p">3. 香港 LPF 为基金注册载体，本身并非银行牌照、放债人牌照或 SFC 资产管理牌照。涉及牌照、募资、放贷、税务与收益安排的事项，须由持牌机构及香港律师等专业人士审核。</view>
+        <view class="legal-p">4. 我们可能因维护、升级或政策调整，临时或永久调整部分功能，并将尽量提前告知。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">二、您提交的信息</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. 您应保证提交的姓名、公司、职务、联系方式与项目信息真实、准确、合法，且不侵犯任何第三方的合法权益。</view>
+        <view class="legal-p">2. 请勿提交身份证件、银行账户、合同全文、客户名单或其他商业秘密与敏感信息；我们不会索要这些材料。</view>
+        <view class="legal-p">3. 您提交信息前，需阅读并同意《隐私政策》，我们仅在沟通与初筛判断的必要范围内处理这些信息。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">三、使用规范</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. 不得利用本服务从事任何违反法律法规、公序良俗的活动，包括欺诈、虚假陈述、侵权、骚扰或洗钱等。</view>
+        <view class="legal-p">2. 不得以爬虫、批量请求、攻击等方式干扰本服务的正常运行，不得冒充他人或机构提交信息。</view>
+        <view class="legal-p">3. 如您违反上述规范，我们有权拒绝服务、删除相关信息，并保留追究法律责任的权利。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">四、知识产权</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. 本服务内的文字、图形、版式、标识等内容，其著作权归融通出海或相应权利人所有，受法律保护。</view>
+        <view class="legal-p">2. 未经书面许可，不得复制、传播、修改或用于商业用途；经许可转载时，请注明来源并保留原有署名。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">五、第三方内容与链接</view>
+      <view class="legal-section__body">
+        <view class="legal-p">资讯、资源导航等板块可能包含外部链接或第三方来源内容，其准确性、完整性与合法性由来源方负责；请您自行判断并遵守相应网站的使用规则。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">六、免责声明</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. 本服务内容按「现状」提供，可能存在延迟、遗漏或误差；我们不对信息的绝对准确与时效作出保证，具体事项请以官方文件与专业人士意见为准。</view>
+        <view class="legal-p">2. 企业自测结果为规则化初筛，不代表授信、投资、融资批准或任何形式的承诺，也不构成对您项目的评估结论。</view>
+        <view class="legal-p">3. 因不可抗力、网络故障、第三方服务异常等非我们可控原因导致的服务中断或数据延迟，我们在法律允许范围内不承担责任。</view>
+        <view class="legal-p">4. 您基于本服务内容作出的任何决策，由您自行承担相应后果。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">七、协议的变更与终止</view>
+      <view class="legal-section__body">
+        <view class="legal-p">1. 我们有权根据法律法规变化或服务需要修订本协议，修订后的协议将在本页面公布并标注更新日期。</view>
+        <view class="legal-p">2. 如您不同意修订内容，可以停止使用本服务；继续使用即视为接受修订后的协议。</view>
+        <view class="legal-p">3. 如您严重违反本协议，我们有权暂停或终止向您提供服务。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">八、法律适用与争议解决</view>
+      <view class="legal-section__body">
+        <view class="legal-p">本协议的订立、执行与解释适用服务提供方所在地法律。因本协议产生的争议，双方应友好协商解决；协商不成的，任何一方可向服务提供方所在地有管辖权的人民法院提起诉讼。</view>
+      </view>
+    </view>
+
+    <view class="legal-section">
+      <view class="legal-section__title">九、联系我们</view>
+      <view class="legal-section__body">
+        <view class="legal-p">如对本协议有任何疑问、意见或建议，请联系：tprice@163.com。</view>
+      </view>
+    </view>
+
+    <!-- <view class="legal-foot">本协议自公布之日起生效。</view> -->
+  </view>
+</view>

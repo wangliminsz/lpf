@@ -25,10 +25,8 @@ Page({
     ],
   },
 
-  onShow() {
-    if (typeof this.getTabBar === 'function' && this.getTabBar()) {
-      this.getTabBar().setData({ selected: 0 })
-    }
+  goHome() {
+    wx.switchTab({ url: '/pages/topic/list/list' })
   },
 
   goSelftest() {
@@ -39,9 +37,21 @@ Page({
     wx.switchTab({ url: '/pages/contact/contact' })
   },
 
+  openAgreement() {
+    wx.navigateTo({ url: '/pages/agreement/agreement' })
+  },
+
+  openPrivacy() {
+    wx.navigateTo({ url: '/pages/privacy/privacy' })
+  },
+
   goEntry(e) {
     const url = e.currentTarget.dataset.url
-    if (url.indexOf('/pages/news') === 0 || url.indexOf('/pages/insight') === 0) {
+    if (
+      url.indexOf('/pages/news') === 0 ||
+      url.indexOf('/pages/insight') === 0 ||
+      url.indexOf('/pages/resources') === 0
+    ) {
       wx.switchTab({ url: url })
       return
     }
@@ -50,8 +60,12 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '融通出海 · 香港 LPF 与出海融资说明',
+      title: '香港 LPF 基金与私募 · 融通出海',
       path: '/pages/index/index',
     }
+  },
+
+  onShareTimeline() {
+    return { title: '香港 LPF 基金与私募 · 融通出海' }
   },
 })

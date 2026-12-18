@@ -16,6 +16,7 @@ import { Resources } from './src/collections/Resources'
 import { SelfTestResults } from './src/collections/SelfTestResults'
 import { Users } from './src/collections/Users'
 import { Landing } from './src/globals/Landing'
+import { Topics } from './src/globals/Topics'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -34,7 +35,7 @@ export default buildConfig({
     },
   },
   collections: [Users, Media, Leads, SelfTestResults, Resources, FeishuGroups, NewsSources, DailyBriefs, Posts],
-  globals: [Landing],
+  globals: [Landing, Topics],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET ?? 'meridian-local-development-secret',
   typescript: {

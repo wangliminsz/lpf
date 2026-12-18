@@ -1,3 +1,7 @@
+.page {
+  padding-bottom: 150rpx;
+}
+
 .group {
   margin-top: 22rpx;
   border-radius: 22rpx;

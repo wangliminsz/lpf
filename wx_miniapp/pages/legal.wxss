@@ -1,0 +1,69 @@
+.legal-page {
+  padding: 36rpx 0 100rpx;
+  box-sizing: border-box;
+}
+
+.legal-title {
+  font-family: 'Songti SC', 'Noto Serif SC', serif;
+  font-size: 52rpx;
+  line-height: 1.4;
+  color: #fff6e4;
+  letter-spacing: 2rpx;
+}
+
+.legal-update {
+  margin-top: 14rpx;
+  font-size: 25rpx;
+  line-height: 1.7;
+  color: #bda88a;
+}
+
+.legal-intro {
+  margin-top: 30rpx;
+  padding: 28rpx 30rpx;
+  border-radius: 20rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.22);
+  background: rgba(201, 162, 92, 0.07);
+  font-size: 29rpx;
+  line-height: 1.95;
+  color: #e6d7c1;
+}
+
+.legal-section {
+  margin-top: 44rpx;
+}
+
+.legal-section__title {
+  padding-left: 18rpx;
+  border-left: 6rpx solid #c9a25c;
+  font-size: 34rpx;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #f3e3c6;
+}
+
+.legal-section__body {
+  margin-top: 18rpx;
+}
+
+.legal-p {
+  margin-top: 14rpx;
+  font-size: 30rpx;
+  line-height: 2;
+  color: #e6d7c1;
+}
+
+.legal-bold {
+  color: #f3e3c6;
+  font-weight: 600;
+}
+
+.legal-foot {
+  margin-top: 56rpx;
+  padding-top: 26rpx;
+  border-top: 1rpx solid rgba(233, 216, 188, 0.12);
+  font-size: 27rpx;
+  line-height: 1.9;
+  color: #bda88a;
+  text-align: center;
+}

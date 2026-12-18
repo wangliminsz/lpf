@@ -1,5 +1,7 @@
 import type { CollectionConfig } from 'payload'
 
+import { TOPIC_OPTIONS } from '../lib/topics'
+
 const CATEGORIES = [
   { label: '政策与监管', value: 'policy' },
   { label: '香港 LPF 与基金', value: 'hk_fund' },
@@ -59,10 +61,18 @@ export const DailyBriefs: CollectionConfig = {
       fields: [
         {
           name: 'category',
-          label: '分类',
+          label: '内容类型',
           type: 'select',
           required: true,
           options: CATEGORIES,
+        },
+        {
+          name: 'topics',
+          label: '所属板块',
+          type: 'select',
+          hasMany: true,
+          options: TOPIC_OPTIONS,
+          admin: { description: '可多选；政策、风险类条目常横跨多个板块。' },
         },
         { name: 'title', label: '标题', type: 'text', required: true },
         { name: 'note', label: '解读', type: 'textarea' },

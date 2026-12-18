@@ -78,4 +78,8 @@ Page({
   onShareAppMessage() {
     return { title: '名词解释 · 融通出海', path: '/pages/glossary/glossary' }
   },
+
+  onShareTimeline() {
+    return { title: '名词解释 · 融通出海' }
+  },
 })
