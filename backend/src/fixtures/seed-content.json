@@ -2619,7 +2619,10 @@
       "metaTitle": null,
       "metaDescription": null,
       "ogImage": null,
-      "showOnTopic": true
+      "showOnTopic": true,
+      "topics": [
+        "hk_fund"
+      ]
     },
     {
       "title": "我们为什么要开这个「洞察」栏目",
