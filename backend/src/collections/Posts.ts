@@ -53,7 +53,7 @@ export const Posts: CollectionConfig = {
   },
   admin: {
     useAsTitle: 'title',
-    defaultColumns: ['title', 'category', 'topics', 'status', 'publishedAt'],
+    defaultColumns: ['title', 'category', 'topics', 'showOnTopic', 'status', 'publishedAt'],
     group: '内容 Content',
     description: '常青深度内容：后台编辑富文本，保存时自动生成 html 字段供前端渲染。',
   },
@@ -196,6 +196,16 @@ export const Posts: CollectionConfig = {
       label: '置顶',
       type: 'checkbox',
       defaultValue: false,
+    },
+    {
+      name: 'showOnTopic',
+      label: '放到板块页',
+      type: 'checkbox',
+      defaultValue: false,
+      admin: {
+        description:
+          '勾选后出现在对应板块页的「长文与复盘」；不勾选只在洞察列表显示，避免板块页越堆越长。',
+      },
     },
     {
       name: 'status',

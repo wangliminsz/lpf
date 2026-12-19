@@ -26,6 +26,7 @@
         wx:key="key"
         class="tile {{item.isSpecial ? 'tile--special' : ''}} {{item.status === 'coming' ? 'tile--coming' : ''}}"
         data-key="{{item.key}}"
+        data-name="{{item.name}}"
         bindtap="openTopic"
       >
         <view class="tile__top">

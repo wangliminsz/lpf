@@ -1277,7 +1277,8 @@
       "status": "published",
       "metaTitle": null,
       "metaDescription": null,
-      "ogImage": null
+      "ogImage": null,
+      "showOnTopic": false
     },
     {
       "title": "银行隔着一层、上市又太远，香港 LPF 能帮出海企业吗？",
@@ -2617,7 +2618,8 @@
       "status": "published",
       "metaTitle": null,
       "metaDescription": null,
-      "ogImage": null
+      "ogImage": null,
+      "showOnTopic": true
     },
     {
       "title": "我们为什么要开这个「洞察」栏目",
@@ -2793,7 +2795,2644 @@
       "status": "published",
       "metaTitle": null,
       "metaDescription": null,
-      "ogImage": null
+      "ogImage": null,
+      "showOnTopic": false
+    },
+    {
+      "title": "债券与供应链金融：一份给内地企业的操作手册",
+      "slug": "bond-scf-operating-guide",
+      "excerpt": "债性融资解决的是时间，不是利润。把回款来源、期限和贸易真实性放在一张桌上，再决定发债、保理、票据还是 ABS。",
+      "category": "market",
+      "cover": null,
+      "body": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "children": [
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "内地企业到香港做债性融资，常见三条路：发债、供应链金融、银行授信。三条路都能补现金流，但流程、成本和监管要求完全不同。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "这篇文章按操作顺序拆开：先判断该不该借，再看发债怎么走，最后看保理、票据和 ABS 怎么落地。债性资金只解决时间，不解决利润。借来的钱要还，还要付息。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "一、先判断：这笔钱该不该借",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "先看三个前提。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "第一，还款来源。先看这一条。经营现金流、资产处置，还是再融资？前两个是债性融资，最后一个更像杠杆。如果还款要靠再融资，利率一上行，风险就会暴露。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "第二，期限匹配。资金用多久，资产多久回本，中间差多少个月。用一年期的钱去建三五年才回本的产能，是最常见的错。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "第三，贸易背景。这一条最容易被忽略。订单、发票、物流和验收付款记录能不能互相印证。供应链金融看的是真实交易，不是抵押品数量。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "融资难是症状，回款慢、期限错配才是病灶。症状可以用一个工具缓解，病灶不修，换哪个工具都会复发。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "二、发债：境内和境外两条线",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "境内债方面，适用企业通常要有连续经营记录、可审计的财务、稳定的现金流和可接受的信用评级。流程大致是：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "内部决策：确定发行规模、期限、用途和偿债安排。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "选中介：券商、律师事务所和会计师事务所，以及评级机构。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "尽调与材料：募集说明书、审计报告、法律意见书和评级报告。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "申报：按交易所或银行间市场规则注册或备案。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "路演与簿记：向机构投资者询价，确定票息和发行规模。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "登记托管：完成债权登记和资金划付。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "存续期管理：定期披露、跟踪评级、按约付息和兑付。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "关键在发了以后怎么还。能不能发，只是第一关。募集资金用途、偿债保障措施和信息披露，要在申报前就想清楚。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "境外债的常见品种是美元债和点心债。美元债受美元利率和汇率影响，点心债是离岸人民币市场。发行结构可能是境内主体直接发行、跨境担保，或维好协议加备用信用证，具体要看主体资质和资金用途。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "流程比境内多几道：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "内部决策与中介选聘。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "评级、法律意见和发行文件准备。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "外债备案与外汇登记，按监管要求办理。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "路演、定价和发行。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "境外交易所挂牌，常见选择包括港交所。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "资金回流与用途管理。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "存续期信息披露和兑付安排。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "境外债最容易被忽略的是汇率和回流路径。票息看起来不高，汇率波动和跨境资金安排可能把成本抬上去。跨境担保、外债登记和资金用途，任何一项没做对，都会影响后续提款和还款。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "三、供应链金融：四种工具怎么选",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "供应链金融的核心是真实贸易背景和回款闭环。工具不同，法律关系不同，风险承担也不同。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "保理是供应商把应收账款转让给保理商，提前拿到现金。保理分有追索和无追索：有追索，坏账最终还可能回到供应商。无追索，保理商承担更多信用风险。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "操作要点：确认应收账款真实、通知债务人并办理转让登记，明确追索安排。核心企业确权越充分，融资成本越低。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "应收账款质押是担保安排，债权仍归原持有人。债务人违约时，质权人可以对应收账款优先受偿。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "操作要点：签订质押合同、办理登记并通知债务人，监控回款账户。质押不改变交易关系，适合不希望转让债权的企业。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "票据包括银行承兑汇票和商业承兑汇票。银票看银行信用，商票看承兑企业信用。企业可以通过贴现提前拿到资金。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "操作要点：核验票据真实性和背书连续性，评估承兑人信用，确认贴现利率和追索权。商票的信用风险高于银票，不能只看利率。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "ABS 把一组基础资产打包，通过结构化设计发行证券。基础资产可以是应收账款、租赁租金、供应链应付账款等。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "操作要点：筛选合格基础资产，设置循环购买或静态池，安排增信和分层，做现金流压力测试，落实回款归集。ABS 的难点在资产池质量和现金流归集，不在发行文件本身。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "四、落地流程：七步走",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "现金流诊断：做 12 个月滚动现金流，算清缺口和回款节点。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "选工具：根据期限、贸易背景、确权难度和成本，选债、保理、票据或 ABS。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "梳理交易：合同、订单、发票和物流验收记录归档。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "选机构：券商、银行、保理公司、评级、律师和审计。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "办监管：外债备案、外汇登记、转让登记、票据背书等。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "定价与放款：询价、签约、放款或发行。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "存续管理：回款归集、信息披露、预警和到期兑付。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "顺序不能反。先选工具、后补交易背景，往往会在尽调或监管环节卡住。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "五、五个常见坑",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "短债长投：用短期资金建长期资产，到期续不上。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "贸易背景造假：合同、发票和物流对不上，融资变成违规。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "核心企业不确权：应收账款真实性无法验证，保理和 ABS 都难做。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "资金池和挪用：回款没有闭环，风险在体系内累积。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "只看利率：忽略追索权、担保方式和跨境合规成本。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "六、给企业的一张检查表",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "- 未来 12 个月的现金流缺口，按月算清楚了吗？",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "- 还款来源是经营回款，还是再融资？",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "- 资金期限和资产回本期差多少个月？",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "- 贸易背景能用四流合一验证吗：合同、发票、物流、资金？",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "- 核心企业或承兑人的信用，能传导到你这头吗？",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "- 跨境担保、外债登记和资金回流路径，确认过了吗？",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "- 如果融资窗口关闭，Plan B 是什么？",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "债性融资是时间工具，不是利润工具。它能把回款的时间差补上，也能把期限错配放大。香港的债券通、CMU 托管、点心债和供应链金融工具，都是成熟的管道。管道再好，水得自己来。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "免责声明：本文为一般信息与操作流程说明，不构成证券发行、放贷、担保、投资、法律或税务建议，也不构成任何融资承诺。发债、保理、供应链金融与跨境担保安排须由持牌机构及香港律师、会计师按实际情况审核。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "html": "<p>内地企业到香港做债性融资，常见三条路：发债、供应链金融、银行授信。三条路都能补现金流，但流程、成本和监管要求完全不同。</p><p>这篇文章按操作顺序拆开：先判断该不该借，再看发债怎么走，最后看保理、票据和 ABS 怎么落地。债性资金只解决时间，不解决利润。借来的钱要还，还要付息。</p><h2>一、先判断：这笔钱该不该借</h2><p>先看三个前提。</p><p>第一，还款来源。先看这一条。经营现金流、资产处置，还是再融资？前两个是债性融资，最后一个更像杠杆。如果还款要靠再融资，利率一上行，风险就会暴露。</p><p>第二，期限匹配。资金用多久，资产多久回本，中间差多少个月。用一年期的钱去建三五年才回本的产能，是最常见的错。</p><p>第三，贸易背景。这一条最容易被忽略。订单、发票、物流和验收付款记录能不能互相印证。供应链金融看的是真实交易，不是抵押品数量。</p><p>融资难是症状，回款慢、期限错配才是病灶。症状可以用一个工具缓解，病灶不修，换哪个工具都会复发。</p><h2>二、发债：境内和境外两条线</h2><p>境内债方面，适用企业通常要有连续经营记录、可审计的财务、稳定的现金流和可接受的信用评级。流程大致是：</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >内部决策：确定发行规模、期限、用途和偿债安排。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >选中介：券商、律师事务所和会计师事务所，以及评级机构。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >尽调与材料：募集说明书、审计报告、法律意见书和评级报告。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >申报：按交易所或银行间市场规则注册或备案。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >路演与簿记：向机构投资者询价，确定票息和发行规模。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >登记托管：完成债权登记和资金划付。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >存续期管理：定期披露、跟踪评级、按约付息和兑付。</li></ol><p>关键在发了以后怎么还。能不能发，只是第一关。募集资金用途、偿债保障措施和信息披露，要在申报前就想清楚。</p><p>境外债的常见品种是美元债和点心债。美元债受美元利率和汇率影响，点心债是离岸人民币市场。发行结构可能是境内主体直接发行、跨境担保，或维好协议加备用信用证，具体要看主体资质和资金用途。</p><p>流程比境内多几道：</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >内部决策与中介选聘。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >评级、法律意见和发行文件准备。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >外债备案与外汇登记，按监管要求办理。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >路演、定价和发行。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >境外交易所挂牌，常见选择包括港交所。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >资金回流与用途管理。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >存续期信息披露和兑付安排。</li></ol><p>境外债最容易被忽略的是汇率和回流路径。票息看起来不高，汇率波动和跨境资金安排可能把成本抬上去。跨境担保、外债登记和资金用途，任何一项没做对，都会影响后续提款和还款。</p><h2>三、供应链金融：四种工具怎么选</h2><p>供应链金融的核心是真实贸易背景和回款闭环。工具不同，法律关系不同，风险承担也不同。</p><p>保理是供应商把应收账款转让给保理商，提前拿到现金。保理分有追索和无追索：有追索，坏账最终还可能回到供应商。无追索，保理商承担更多信用风险。</p><p>操作要点：确认应收账款真实、通知债务人并办理转让登记，明确追索安排。核心企业确权越充分，融资成本越低。</p><p>应收账款质押是担保安排，债权仍归原持有人。债务人违约时，质权人可以对应收账款优先受偿。</p><p>操作要点：签订质押合同、办理登记并通知债务人，监控回款账户。质押不改变交易关系，适合不希望转让债权的企业。</p><p>票据包括银行承兑汇票和商业承兑汇票。银票看银行信用，商票看承兑企业信用。企业可以通过贴现提前拿到资金。</p><p>操作要点：核验票据真实性和背书连续性，评估承兑人信用，确认贴现利率和追索权。商票的信用风险高于银票，不能只看利率。</p><p>ABS 把一组基础资产打包，通过结构化设计发行证券。基础资产可以是应收账款、租赁租金、供应链应付账款等。</p><p>操作要点：筛选合格基础资产，设置循环购买或静态池，安排增信和分层，做现金流压力测试，落实回款归集。ABS 的难点在资产池质量和现金流归集，不在发行文件本身。</p><h2>四、落地流程：七步走</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >现金流诊断：做 12 个月滚动现金流，算清缺口和回款节点。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >选工具：根据期限、贸易背景、确权难度和成本，选债、保理、票据或 ABS。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >梳理交易：合同、订单、发票和物流验收记录归档。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >选机构：券商、银行、保理公司、评级、律师和审计。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >办监管：外债备案、外汇登记、转让登记、票据背书等。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >定价与放款：询价、签约、放款或发行。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >存续管理：回款归集、信息披露、预警和到期兑付。</li></ol><p>顺序不能反。先选工具、后补交易背景，往往会在尽调或监管环节卡住。</p><h2>五、五个常见坑</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >短债长投：用短期资金建长期资产，到期续不上。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >贸易背景造假：合同、发票和物流对不上，融资变成违规。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >核心企业不确权：应收账款真实性无法验证，保理和 ABS 都难做。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >资金池和挪用：回款没有闭环，风险在体系内累积。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >只看利率：忽略追索权、担保方式和跨境合规成本。</li></ol><h2>六、给企业的一张检查表</h2><p>- 未来 12 个月的现金流缺口，按月算清楚了吗？</p><p>- 还款来源是经营回款，还是再融资？</p><p>- 资金期限和资产回本期差多少个月？</p><p>- 贸易背景能用四流合一验证吗：合同、发票、物流、资金？</p><p>- 核心企业或承兑人的信用，能传导到你这头吗？</p><p>- 跨境担保、外债登记和资金回流路径，确认过了吗？</p><p>- 如果融资窗口关闭，Plan B 是什么？</p><p>债性融资是时间工具，不是利润工具。它能把回款的时间差补上，也能把期限错配放大。香港的债券通、CMU 托管、点心债和供应链金融工具，都是成熟的管道。管道再好，水得自己来。</p><p>免责声明：本文为一般信息与操作流程说明，不构成证券发行、放贷、担保、投资、法律或税务建议，也不构成任何融资承诺。发债、保理、供应链金融与跨境担保安排须由持牌机构及香港律师、会计师按实际情况审核。</p>",
+      "references": [
+        {
+          "label": "债券通 Bond Connect",
+          "url": "https://www.bondconnect.com/"
+        },
+        {
+          "label": "香港金管局 · CMU",
+          "url": "https://www.cmu.org.hk/"
+        },
+        {
+          "label": "中国外汇交易中心",
+          "url": "https://www.chinamoney.com.cn/"
+        },
+        {
+          "label": "中国银行间市场交易商协会",
+          "url": "https://www.nafmii.org.cn/"
+        }
+      ],
+      "tags": "债券,供应链金融,保理,ABS,出海",
+      "author": "融通出海编辑组",
+      "reviewer": "合规顾问",
+      "readingTime": "约 6 分钟",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "featured": false,
+      "status": "published",
+      "metaTitle": "债券与供应链金融：一份给内地企业的操作手册",
+      "metaDescription": "债性融资解决的是时间，不是利润。把回款来源、期限和贸易真实性放在一张桌上，再决定发债、保理、票据还是 ABS。",
+      "ogImage": null,
+      "showOnTopic": true
+    },
+    {
+      "title": "香港上市：一份给内地企业的操作手册",
+      "slug": "hk-ipo-operating-guide",
+      "excerpt": "从选板块、做重组到递表、挂牌，香港上市是一套可以拆开的流程。先看治理和现金流，再谈窗口和估值。",
+      "category": "market",
+      "cover": null,
+      "body": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "children": [
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "香港上市不是一条单一通道。主板、GEM、18A、18C，对应的企业规模、行业属性和投资者结构都不同。选错板块，后面的中介、估值和流动性都会跟着错。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "这篇文章按操作顺序拆：先选板块，再做重组，然后配中介、递表、挂牌，最后看上市后的持续合规。上市不是融资的终点，是治理与定价的长期考试。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "一、先选板块，不是先找保荐人",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "主板面向规模较大、盈利或市值测试达标的企业。GEM 面向中小型和成长型企业。18A 服务生物科技公司，18C 服务特专科技公司。GEM 的改革会调整门槛和流程，具体以港交所最新规则为准。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "选板块要看三件事：你的业务属性和哪类投资者匹配，你的市值能不能支撑研究覆盖，你的行业有没有对应的专业投资者。门槛低不等于资金便宜，流动性弱的市场，估值折价可能更高。估值还要看美元利率。利率高的时候，投资者对久期长、盈利远的资产更挑剔，小盘股拿到的折价会更大。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "先定板块，再找保荐人。保荐人也要看你选的板块有没有经验和资源。板块选错，后面全是返工。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "二、上市前：把架构和账做干净",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "上市前的准备工作，通常比递表本身更花时间。常见事项包括：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "股权重组：确定上市主体，梳理境内外股权，处理代持和期权。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "业务重组：把主营业务装进上市主体，剥离非核心资产。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "关联交易与同业竞争：能消除的消除，不能消除的要说明并规范。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "税务与外汇：历史税务、跨境资金、利润汇回路径要能解释。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "内控与治理：财务、采购、销售、关联交易流程要能经得起审计。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "数据与行业合规：数据出境、外资准入、行业牌照要提前确认。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "境外上市备案：按中国证监会要求办理备案，具体材料以监管规定为准。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "架构没拆干净，递表后会被问询拖住。账没理清，审计和估值都会受影响。先把这些做完，再谈时间表。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "三、中介团队怎么配",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "香港上市的中介团队通常包括：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "保荐人：持 SFC 第 6 类牌照，负责整体协调、尽调和推荐。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "整体协调人：协调承销、路演和发行。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "香港律师：负责招股书、公司法和监管沟通。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "中国律师：负责境内法律、重组和合规。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "申报会计师：审计财务报告，出具报告。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "行业顾问：出具行业概览和竞争格局。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "内控顾问：梳理内控和关联交易。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 8,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "估值、税务、印刷和翻译：按项目需要配置。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "保荐人越早进场越好。重组方案、板块选择和审计口径，都需要保荐人提前参与。等账做完再找保荐人，往往会返工。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "四、递表到挂牌：流程怎么走",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "典型流程如下，具体时间取决于重组复杂度、审计进度和监管问询轮次：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "递交 A1 申请表格和招股书草稿，申请版本在披露易刊发。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "港交所和证监会审核，发出问询，发行人及中介回复。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "通过聆讯，确定发行方案。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "刊发正式招股书，启动路演和簿记建档。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "定价、配售、股份登记。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "挂牌上市，开始持续披露。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "从启动到挂牌，常见区间是 9 到 18 个月，差异很大。任何“包上市、包过会”的说法都不可信。时间表要按项目实际情况排，不能用别人的案例直接套。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "成本与时间也要提前算。上市成本包括保荐人费、律师费、审计费、行业顾问费、印刷翻译费、路演和上市后合规成本。承销费只是其中一项，比例和结构要看发行规模和市场情况。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "时间也是成本。重组、审计、问询、路演，每一段都会占用管理层精力。企业要提前安排业务和财务负责人，不能全部丢给中介。具体费用和时间，以中介机构的正式报价和项目评估为准。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "五、上市后：持续合规与再融资",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "上市只是开始。挂牌后要做的事包括：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "定期报告：年报、中报、业绩公告。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "临时公告：重大交易、关联交易、股权变动。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "公司治理：董事、委员会、内控和风险管理。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "投资者关系：业绩会、路演、分析师沟通。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "再融资：配售、可转债、供股，按市场窗口和规则安排。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "上市后的合规成本是长期的。企业如果只是为了“融一笔钱”而上，约束会比融资额更早到来。反过来，如果现金流和治理本来就稳，上市会放大定价能力。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "六、七个常见坑",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "为上市而上市：没有融资用途和后续规划，挂牌后无人问津。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "架构没拆干净：股权、业务、关联交易留尾巴，问询反复。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "税务和外汇解释不清：历史问题在尽调阶段暴露。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "数据合规没做：数据出境和行业监管成为障碍。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "选错板块：门槛匹配，但投资者结构不匹配。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "中介配合不顺：保荐人、律师、审计各说各话，进度失控。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "上市后没有投资者关系：估值和流动性长期折价。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "这些坑大多出在顺序上。先选板块、再重组、再递表，能少走很多弯路。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "七、给企业的一张检查表",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "你的业务适合主板、GEM、18A 还是 18C？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "股权和业务重组方案，保荐人看过吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "最近三年的账，经得起审计和问询吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "关联交易和同业竞争，能解释清楚吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "税务、外汇、数据合规，有没有历史遗留问题？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "境外上市备案材料，准备到哪一步？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "上市后的合规和投资者关系，谁负责？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 8,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "如果窗口关闭，Plan B 是什么？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "这张表不用一次答完。每答完一项，就把对应的材料归档，后面尽调和问询会反复用到。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "上市是治理与定价的长期考试。融资难是症状，治理和现金流才是病灶。香港市场提供的板块、制度和资金管道都很成熟，但企业得先把自己的账和结构做扎实。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "免责声明：本文为一般信息与操作流程说明，不构成保荐、承销、法律、审计、税务或投资建议，也不构成对任何上市安排的承诺。上市安排须由持牌保荐人、香港律师、申报会计师及合规顾问按实际情况审核。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "html": "<p>香港上市不是一条单一通道。主板、GEM、18A、18C，对应的企业规模、行业属性和投资者结构都不同。选错板块，后面的中介、估值和流动性都会跟着错。</p><p>这篇文章按操作顺序拆：先选板块，再做重组，然后配中介、递表、挂牌，最后看上市后的持续合规。上市不是融资的终点，是治理与定价的长期考试。</p><h2>一、先选板块，不是先找保荐人</h2><p>主板面向规模较大、盈利或市值测试达标的企业。GEM 面向中小型和成长型企业。18A 服务生物科技公司，18C 服务特专科技公司。GEM 的改革会调整门槛和流程，具体以港交所最新规则为准。</p><p>选板块要看三件事：你的业务属性和哪类投资者匹配，你的市值能不能支撑研究覆盖，你的行业有没有对应的专业投资者。门槛低不等于资金便宜，流动性弱的市场，估值折价可能更高。估值还要看美元利率。利率高的时候，投资者对久期长、盈利远的资产更挑剔，小盘股拿到的折价会更大。</p><p>先定板块，再找保荐人。保荐人也要看你选的板块有没有经验和资源。板块选错，后面全是返工。</p><h2>二、上市前：把架构和账做干净</h2><p>上市前的准备工作，通常比递表本身更花时间。常见事项包括：</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >股权重组：确定上市主体，梳理境内外股权，处理代持和期权。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >业务重组：把主营业务装进上市主体，剥离非核心资产。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >关联交易与同业竞争：能消除的消除，不能消除的要说明并规范。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >税务与外汇：历史税务、跨境资金、利润汇回路径要能解释。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >内控与治理：财务、采购、销售、关联交易流程要能经得起审计。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >数据与行业合规：数据出境、外资准入、行业牌照要提前确认。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >境外上市备案：按中国证监会要求办理备案，具体材料以监管规定为准。</li></ol><p>架构没拆干净，递表后会被问询拖住。账没理清，审计和估值都会受影响。先把这些做完，再谈时间表。</p><h2>三、中介团队怎么配</h2><p>香港上市的中介团队通常包括：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >保荐人：持 SFC 第 6 类牌照，负责整体协调、尽调和推荐。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >整体协调人：协调承销、路演和发行。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >香港律师：负责招股书、公司法和监管沟通。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >中国律师：负责境内法律、重组和合规。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >申报会计师：审计财务报告，出具报告。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >行业顾问：出具行业概览和竞争格局。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >内控顾问：梳理内控和关联交易。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        >估值、税务、印刷和翻译：按项目需要配置。</li></ul><p>保荐人越早进场越好。重组方案、板块选择和审计口径，都需要保荐人提前参与。等账做完再找保荐人，往往会返工。</p><h2>四、递表到挂牌：流程怎么走</h2><p>典型流程如下，具体时间取决于重组复杂度、审计进度和监管问询轮次：</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >递交 A1 申请表格和招股书草稿，申请版本在披露易刊发。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >港交所和证监会审核，发出问询，发行人及中介回复。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >通过聆讯，确定发行方案。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >刊发正式招股书，启动路演和簿记建档。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >定价、配售、股份登记。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >挂牌上市，开始持续披露。</li></ol><p>从启动到挂牌，常见区间是 9 到 18 个月，差异很大。任何“包上市、包过会”的说法都不可信。时间表要按项目实际情况排，不能用别人的案例直接套。</p><p>成本与时间也要提前算。上市成本包括保荐人费、律师费、审计费、行业顾问费、印刷翻译费、路演和上市后合规成本。承销费只是其中一项，比例和结构要看发行规模和市场情况。</p><p>时间也是成本。重组、审计、问询、路演，每一段都会占用管理层精力。企业要提前安排业务和财务负责人，不能全部丢给中介。具体费用和时间，以中介机构的正式报价和项目评估为准。</p><h2>五、上市后：持续合规与再融资</h2><p>上市只是开始。挂牌后要做的事包括：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >定期报告：年报、中报、业绩公告。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >临时公告：重大交易、关联交易、股权变动。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >公司治理：董事、委员会、内控和风险管理。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >投资者关系：业绩会、路演、分析师沟通。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >再融资：配售、可转债、供股，按市场窗口和规则安排。</li></ul><p>上市后的合规成本是长期的。企业如果只是为了“融一笔钱”而上，约束会比融资额更早到来。反过来，如果现金流和治理本来就稳，上市会放大定价能力。</p><h2>六、七个常见坑</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >为上市而上市：没有融资用途和后续规划，挂牌后无人问津。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >架构没拆干净：股权、业务、关联交易留尾巴，问询反复。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >税务和外汇解释不清：历史问题在尽调阶段暴露。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >数据合规没做：数据出境和行业监管成为障碍。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >选错板块：门槛匹配，但投资者结构不匹配。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >中介配合不顺：保荐人、律师、审计各说各话，进度失控。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >上市后没有投资者关系：估值和流动性长期折价。</li></ol><p>这些坑大多出在顺序上。先选板块、再重组、再递表，能少走很多弯路。</p><h2>七、给企业的一张检查表</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >你的业务适合主板、GEM、18A 还是 18C？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >股权和业务重组方案，保荐人看过吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >最近三年的账，经得起审计和问询吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >关联交易和同业竞争，能解释清楚吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >税务、外汇、数据合规，有没有历史遗留问题？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >境外上市备案材料，准备到哪一步？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >上市后的合规和投资者关系，谁负责？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        >如果窗口关闭，Plan B 是什么？</li></ul><p>这张表不用一次答完。每答完一项，就把对应的材料归档，后面尽调和问询会反复用到。</p><p>上市是治理与定价的长期考试。融资难是症状，治理和现金流才是病灶。香港市场提供的板块、制度和资金管道都很成熟，但企业得先把自己的账和结构做扎实。</p><p>免责声明：本文为一般信息与操作流程说明，不构成保荐、承销、法律、审计、税务或投资建议，也不构成对任何上市安排的承诺。上市安排须由持牌保荐人、香港律师、申报会计师及合规顾问按实际情况审核。</p>",
+      "references": [
+        {
+          "label": "港交所：上市规则与指引",
+          "url": "https://www.hkex.com.hk/Listing/Rules-and-Guidance?sc_lang=zh-HK"
+        },
+        {
+          "label": "披露易 HKEXnews",
+          "url": "https://www.hkexnews.hk/index_c.htm"
+        },
+        {
+          "label": "中国证监会",
+          "url": "https://www.csrc.gov.cn/"
+        },
+        {
+          "label": "香港证监会 SFC",
+          "url": "https://www.sfc.hk/"
+        }
+      ],
+      "tags": "港股,IPO,上市,主板,GEM,18A,18C",
+      "author": "融通出海编辑组",
+      "reviewer": "合规顾问",
+      "readingTime": "约 6 分钟",
+      "publishedAt": "2026-12-19T09:00:00.000Z",
+      "featured": false,
+      "status": "published",
+      "metaTitle": "香港上市：一份给内地企业的操作手册",
+      "metaDescription": "从选板块、做重组到递表、挂牌，香港上市是一套可以拆开的流程。先看治理和现金流，再谈窗口和估值。",
+      "ogImage": null,
+      "showOnTopic": true
     }
   ],
   "dailyBriefs": [

@@ -1,9 +1,11 @@
 const config = require('../../utils/config')
+const api = require('../../utils/api')
 
 Page({
   data: {
     brand: config.brand,
     slogan: config.slogan,
+    posts: [],
     entries: [
       { title: '出海资讯', desc: '每日政策、LPF 与融资动态', url: '/pages/news/list/list' },
       { title: '洞察', desc: '结构设计与合规边界长文', url: '/pages/insight/list/list' },
@@ -23,6 +25,42 @@ Page({
       '不碰红线：自融、资金混用、短期资金投长期资产',
       '不越界：牌照、募资、放贷与税务由持牌方与律师判断',
     ],
+  },
+
+  onLoad() {
+    const that = this
+    api
+      .fetchPosts()
+      .then(function (posts) {
+        const hasShowOnTopic = posts.some(function (item) {
+          return item.showOnTopic !== undefined
+        })
+        const list = posts.filter(function (item) {
+          const inTopic = (item.topics || []).indexOf('hk_fund') !== -1
+          if (!inTopic) return false
+          return hasShowOnTopic ? item.showOnTopic === true : true
+        })
+        const preferredSlug = 'lpf-can-help-going-global'
+        const preferred = list.filter(function (item) {
+          return item.slug === preferredSlug
+        })
+        const others = list.filter(function (item) {
+          return item.slug !== preferredSlug
+        })
+        const finalPosts = hasShowOnTopic
+          ? preferred.concat(others).slice(0, 3)
+          : preferred.length
+            ? preferred
+            : others.slice(0, 3)
+        that.setData({ posts: finalPosts })
+      })
+      .catch(function () {})
+  },
+
+  openPost(e) {
+    wx.navigateTo({
+      url: '/pages/insight/detail/detail?slug=' + encodeURIComponent(e.currentTarget.dataset.slug),
+    })
   },
 
   goHome() {

@@ -261,7 +261,11 @@ export interface Resource {
     | '跨境零售与品牌'
     | '调研与情报工具'
     | '资讯、社群与服务'
-    | '香港 LPF 与跨境融资';
+    | '香港 LPF 与跨境融资'
+    | '香港上市与资本市场'
+    | '债券与供应链金融'
+    | '家族信托与财富传承'
+    | '香港保险与财富保障';
   url: string;
   /**
    * 一句话说明用途与适用阶段。
@@ -442,6 +446,10 @@ export interface Post {
   readingTime?: string | null;
   publishedAt?: string | null;
   featured?: boolean | null;
+  /**
+   * 勾选后出现在对应板块页的「长文与复盘」；不勾选只在洞察列表显示，避免板块页越堆越长。
+   */
+  showOnTopic?: boolean | null;
   status: 'draft' | 'published';
   metaTitle?: string | null;
   metaDescription?: string | null;
@@ -760,6 +768,7 @@ export interface PostsSelect<T extends boolean = true> {
   readingTime?: T;
   publishedAt?: T;
   featured?: T;
+  showOnTopic?: T;
   status?: T;
   metaTitle?: T;
   metaDescription?: T;

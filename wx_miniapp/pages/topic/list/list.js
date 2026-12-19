@@ -48,8 +48,13 @@ Page({
       wx.navigateTo({ url: '/pages/index/index' })
       return
     }
+    const name = e.currentTarget.dataset.name || ''
     wx.navigateTo({
-      url: '/pages/topic/detail/detail?key=' + encodeURIComponent(key),
+      url:
+        '/pages/topic/detail/detail?key=' +
+        encodeURIComponent(key) +
+        '&name=' +
+        encodeURIComponent(name),
     })
   },
 

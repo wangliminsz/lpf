@@ -120,6 +120,7 @@ function fetchPosts() {
           publishedAt: formatDate(doc.publishedAt),
           author: doc.author || '',
           featured: Boolean(doc.featured),
+          showOnTopic: doc.showOnTopic,
           topics: Array.isArray(doc.topics) ? doc.topics : [],
         }
       })

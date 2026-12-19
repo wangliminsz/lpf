@@ -1,4 +1,5 @@
 const api = require('../../../utils/api')
+const topicsUtil = require('../../../utils/topics')
 
 Page({
   data: {
@@ -12,6 +13,15 @@ Page({
 
   onLoad(options) {
     const key = (options && options.key) || 'hk_listing'
+    let title = options && options.name ? decodeURIComponent(options.name) : ''
+    if (!title) {
+      topicsUtil.fallbackTopics().forEach(function (item) {
+        if (item.key === key) title = item.name
+      })
+    }
+    if (title) {
+      wx.setNavigationBarTitle({ title: title })
+    }
     this.setData({ key: key })
     this.load(key)
   },
@@ -41,7 +51,16 @@ Page({
       })
       if (!topic) topic = topics[0] || null
       const briefs = api.filterBriefsByTopic(result[1], key).slice(0, 5)
-      const posts = api.filterPostsByTopic(result[2], key).slice(0, 5)
+      const allPosts = api.filterPostsByTopic(result[2], key)
+      const hasShowOnTopic = result[2].some(function (item) {
+        return item.showOnTopic !== undefined
+      })
+      const posts = (hasShowOnTopic
+        ? allPosts.filter(function (item) {
+            return item.showOnTopic === true
+          })
+        : allPosts
+      ).slice(0, 5)
       that.setData({
         loading: false,
         topic: topic,

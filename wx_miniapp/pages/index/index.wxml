@@ -90,6 +90,27 @@
       </view>
     </view> -->
 
+    <view wx:if="{{posts.length}}" class="section">
+      <view class="eyebrow">板块洞察</view>
+      <view class="h2">长文与复盘</view>
+      <view class="mini-list">
+        <view
+          wx:for="{{posts}}"
+          wx:key="id"
+          class="mini-card"
+          data-slug="{{item.slug}}"
+          bindtap="openPost"
+        >
+          <view class="mini-card__meta">
+            <text class="chip">{{ item.categoryLabel }}</text>
+            <text>{{ item.publishedAt }}</text>
+          </view>
+          <view class="mini-card__title">{{ item.title }}</view>
+          <view class="mini-card__desc">{{ item.excerpt }}</view>
+        </view>
+      </view>
+    </view>
+
     <view style="margin-top: 20px;"></view>
 
     <view class="section next">
