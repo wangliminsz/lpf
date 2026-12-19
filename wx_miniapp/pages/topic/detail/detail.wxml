@@ -13,13 +13,64 @@
     <view wx:if="{{loading}}" class="state">正在加载…</view>
 
     <block wx:elif="{{topic}}">
-      <view class="eyebrow" style="margin-top: 40rpx">板块定位</view>
+      <view class="eyebrow hero-eyebrow">
+        <view class="eyebrow__dot"></view>
+        板块 {{ ordinal }} · {{ topic.name }}
+      </view>
       <view class="h1">{{ topic.name }}</view>
-      <view class="topic-tagline">{{ topic.tagline }}</view>
+      <view class="hero__accent">{{ topic.tagline }}</view>
       <view wx:if="{{topic.status === 'coming'}}" class="topic-badge">内容建设中 · 先看定位与入门问题</view>
 
-      <view class="section">
-        <view class="lead" wx:for="{{topic.summary}}" wx:key="*this">{{ item }}</view>
+      <view
+        wx:for="{{topic.summary}}"
+        wx:key="*this"
+        class="hero__desc"
+      >{{ item }}</view>
+
+      <view class="entry-grid">
+        <view
+          wx:for="{{entries}}"
+          wx:key="title"
+          class="entry"
+          data-url="{{item.url}}"
+          bindtap="goEntry"
+        >
+          <view class="entry__title">{{ item.title }}</view>
+          <view class="entry__desc">{{ item.desc }}</view>
+        </view>
+      </view>
+
+      <view wx:if="{{topic.basics.title}}" class="section">
+        <view class="eyebrow">{{ topic.basics.eyebrow }}</view>
+        <view class="h2">{{ topic.basics.title }}</view>
+        <view class="lead">{{ topic.basics.lead }}</view>
+        <view wx:if="{{topic.basics.points.length}}" class="card">
+          <view class="h3">{{ topic.basics.cardTitle }}</view>
+          <view class="item" wx:for="{{topic.basics.points}}" wx:key="title">
+            <view wx:if="{{item.title}}" class="title">{{ item.title }}</view>
+            <view class="desc">{{ item.desc }}</view>
+          </view>
+        </view>
+      </view>
+
+      <view wx:if="{{topic.toolbox.title}}" class="section">
+        <view class="eyebrow">{{ topic.toolbox.eyebrow }}</view>
+        <view class="h2">{{ topic.toolbox.title }}</view>
+        <view class="card" wx:for="{{topic.toolbox.items}}" wx:key="name">
+          <view class="h3">{{ item.name }}</view>
+          <view class="meta">适合：{{ item.fit }}</view>
+          <view class="desc" style="margin-top: 10rpx">{{ item.note }}</view>
+        </view>
+      </view>
+
+      <view wx:if="{{topic.risks.length}}" class="section">
+        <view class="eyebrow">风险与红线</view>
+        <view class="h2">{{ topic.risksTitle }}</view>
+        <view class="card">
+          <view class="item" wx:for="{{topic.risks}}" wx:key="*this">
+            <view class="desc">{{ item }}</view>
+          </view>
+        </view>
       </view>
 
       <view wx:if="{{topic.faqs.length}}" class="section">
@@ -39,28 +90,6 @@
             </view>
             <view wx:if="{{openFaq === index}}" class="faq__a">{{ item.answer }}</view>
           </view>
-        </view>
-      </view>
-
-      <view class="section">
-        <view class="eyebrow">板块资讯</view>
-        <view class="h2">这个板块的新消息</view>
-        <view wx:if="{{briefs.length === 0}}" class="state">
-          这个板块还没有资讯，等内容发布后会出现在这里。
-        </view>
-        <view wx:else class="mini-list">
-          <view
-            wx:for="{{briefs}}"
-            wx:key="id"
-            class="mini-card"
-            data-date="{{item.date}}"
-            bindtap="openBrief"
-          >
-            <view class="mini-card__meta">{{ item.date }}</view>
-            <view class="mini-card__title">{{ item.headline }}</view>
-            <view class="mini-card__desc">{{ item.lead }}</view>
-          </view>
-          <view class="mini-more" bindtap="goNews">查看全部资讯 ›</view>
         </view>
       </view>
 
@@ -89,9 +118,17 @@
         </view>
       </view>
 
-      <view class="hero__actions">
-        <view class="btn btn--primary" bindtap="goContact">预约沟通</view>
-        <view class="btn btn--ghost" bindtap="goNews">看资讯</view>
+      <view class="section next">
+        <view class="eyebrow">下一步</view>
+        <view class="h2">先自测，再决定行动计划</view>
+        <view class="lead">
+          用 10 道题自测；需要具体讨论时，再预约架构初谈。
+        </view>
+
+        <view class="hero__actions">
+          <view class="btn btn--primary" bindtap="goSelftest">先做 10 题自测</view>
+          <view class="btn btn--ghost" bindtap="goContact">预约架构初谈</view>
+        </view>
       </view>
 
       <view wx:if="{{topic.disclaimer}}" class="footnote">{{ topic.disclaimer }}</view>

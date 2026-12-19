@@ -1,13 +1,21 @@
 const api = require('../../../utils/api')
 const topicsUtil = require('../../../utils/topics')
 
+const ENTRIES = [
+  { title: '出海资讯', desc: '每日政策、LPF 与融资动态', url: '/pages/news/list/list' },
+  { title: '洞察', desc: '结构设计与合规边界长文', url: '/pages/insight/list/list' },
+  { title: '资源导航', desc: '官方平台、获客渠道与工具', url: '/pages/resources/resources' },
+  { title: '名词解释', desc: 'LPF、GP、AML 等术语速查', url: '/pages/glossary/glossary' },
+]
+
 Page({
   data: {
     key: '',
     loading: true,
+    ordinal: '',
     topic: null,
-    briefs: [],
     posts: [],
+    entries: ENTRIES,
     openFaq: -1,
   },
 
@@ -37,9 +45,6 @@ Page({
     this.setData({ loading: true })
     return Promise.all([
       api.fetchTopics(),
-      api.fetchBriefs().catch(function () {
-        return []
-      }),
       api.fetchPosts().catch(function () {
         return []
       }),
@@ -50,9 +55,8 @@ Page({
         if (item.key === key) topic = item
       })
       if (!topic) topic = topics[0] || null
-      const briefs = api.filterBriefsByTopic(result[1], key).slice(0, 5)
-      const allPosts = api.filterPostsByTopic(result[2], key)
-      const hasShowOnTopic = result[2].some(function (item) {
+      const allPosts = topic ? api.filterPostsByTopic(result[1], topic.key) : []
+      const hasShowOnTopic = result[1].some(function (item) {
         return item.showOnTopic !== undefined
       })
       const posts = (hasShowOnTopic
@@ -61,11 +65,12 @@ Page({
           })
         : allPosts
       ).slice(0, 5)
+      const order = topic && typeof topic.order === 'number' ? topic.order : 0
       that.setData({
         loading: false,
         topic: topic,
-        briefs: briefs,
         posts: posts,
+        ordinal: order < 10 ? '0' + order : String(order),
       })
       if (topic && topic.name) {
         wx.setNavigationBarTitle({ title: topic.name })
@@ -78,12 +83,6 @@ Page({
     this.setData({ openFaq: this.data.openFaq === index ? -1 : index })
   },
 
-  openBrief(e) {
-    wx.navigateTo({
-      url: '/pages/news/detail/detail?date=' + e.currentTarget.dataset.date,
-    })
-  },
-
   openPost(e) {
     wx.navigateTo({
       url: '/pages/insight/detail/detail?slug=' + encodeURIComponent(e.currentTarget.dataset.slug),
@@ -94,16 +93,29 @@ Page({
     wx.switchTab({ url: '/pages/topic/list/list' })
   },
 
-  goNews() {
-    wx.switchTab({ url: '/pages/news/list/list' })
-  },
-
   goInsight() {
     wx.switchTab({ url: '/pages/insight/list/list' })
   },
 
   goContact() {
     wx.switchTab({ url: '/pages/contact/contact' })
+  },
+
+  goSelftest() {
+    wx.navigateTo({ url: '/pages/selftest/selftest' })
+  },
+
+  goEntry(e) {
+    const url = e.currentTarget.dataset.url
+    if (
+      url.indexOf('/pages/news') === 0 ||
+      url.indexOf('/pages/insight') === 0 ||
+      url.indexOf('/pages/resources') === 0
+    ) {
+      wx.switchTab({ url: url })
+      return
+    }
+    wx.navigateTo({ url: url })
   },
 
   onShareAppMessage() {

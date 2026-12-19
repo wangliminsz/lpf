@@ -48,6 +48,8 @@ FEISHU_WEBHOOK_URL=你的飞书群机器人 webhook
 npm ci
 npm run seed          # 建管理员 + 初始化 landing 文案（只跑一次）
 npm run seed:content   # 灌入 44 条资源、12 个资讯源、2 篇洞察、1 期简报（幂等）
+# 线上已有库时，跑 seed 类脚本要关掉 dev schema push，否则报 index ... already exists
+NODE_ENV=production npm run seed:topics
 npm run build
 npm install -g pm2
 pm2 start /home/hklpf/deploy/ecosystem.config.cjs

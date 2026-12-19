@@ -20,6 +20,60 @@
   opacity: 0.6;
 }
 
+.hero-eyebrow {
+  margin-top: 40rpx;
+}
+
+.hero__accent {
+  margin-top: 12rpx;
+  font-family: 'Songti SC', 'Noto Serif SC', serif;
+  font-size: 40rpx;
+  line-height: 1.7;
+  color: #e3c07a;
+  letter-spacing: 1rpx;
+}
+
+.hero__desc {
+  margin-top: 22rpx;
+  font-size: 34rpx;
+  line-height: 2;
+  color: #e8dac4;
+}
+
+.entry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16rpx;
+  margin-top: 40rpx;
+}
+
+.entry {
+  width: auto;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 20rpx 20rpx;
+  border-radius: 18rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.24);
+  background: linear-gradient(150deg, rgba(201, 162, 92, 0.11), rgba(255, 255, 255, 0.02));
+}
+
+.entry__title {
+  font-size: 33rpx;
+  font-weight: 600;
+  color: #fdf3e2;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 6rpx;
+}
+
+.entry__desc {
+  margin-top: 6rpx;
+  font-size: 27rpx;
+  line-height: 1.7;
+  color: #e8dac4;
+  word-break: break-all;
+}
+
 .topic-tagline {
   margin-top: 18rpx;
   font-size: 32rpx;
