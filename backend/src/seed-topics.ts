@@ -195,7 +195,7 @@ const topics = [
     ],
     disclaimer:
       '本板块内容仅用于家族信托与传承安排的科普，不构成法律、税务、信托或投资建议；信托设立与资产管理须由持牌受托人及专业顾问办理。',
-    status: 'coming',
+    status: 'live',
     order: 5,
   },
   {
@@ -231,7 +231,7 @@ const topics = [
     ],
     disclaimer:
       '本板块内容仅用于保险制度与常识科普，不构成保险销售、产品推荐、投资或法律建议；投保与理赔须通过持牌保险中介及保险公司办理。',
-    status: 'coming',
+    status: 'live',
     order: 6,
   },
 ]

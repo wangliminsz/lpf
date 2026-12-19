@@ -5432,6 +5432,3305 @@
       "metaTitle": "债券与供应链金融：一份给内地企业的操作手册",
       "metaDescription": "债性融资解决的是时间，不是利润。把回款来源、期限和贸易真实性放在一张桌上，再决定发债、保理、票据还是 ABS。",
       "ogImage": null
+    },
+    {
+      "title": "企业出海架构：从主体选择到资金回流的操作手册",
+      "slug": "go-global-structure-guide",
+      "excerpt": "主体、股权、资金路径和税务，是出海架构的四根柱子。先有订单和回款，再谈结构。",
+      "category": "structure",
+      "cover": null,
+      "body": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "children": [
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "企业出海，注册一家香港公司只是第一步。主体放在哪、股权怎么搭、钱怎么出去、利润怎么回来，每一步都影响后面的融资、税务和合规。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "结构服务于业务。先有订单、交付和回款，再谈架构。资金路径要在签约前画出来，不要等钱到了再补手续。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "一、先定业务，再定架构",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "先回答四个问题。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "客户在哪，合同和谁签？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "货或服务怎么交付，成本在哪发生？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "钱怎么收，用什么币种，多久回款？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "利润留在哪个主体，未来要不要融资或上市？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "这四个问题决定主体、股权和资金路径。业务模式不清楚，架构越复杂，后面越难改。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "二、主体怎么选：香港、新加坡、开曼/BVI",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "香港公司适合贸易、控股和资金归集，税制简单，靠近内地。新加坡适合东南亚业务和区域总部，税收协定网络广。开曼、BVI 常见于上市和基金架构，但有经济实质和申报要求。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "选主体看三件事：业务实质在哪，银行开户是否可行，未来资本运作需不需要特殊载体。不要为了“税低”选一个和业务无关的地方，后续解释成本更高。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "三、股权与协议：红筹、VIE、直接持股",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "常见结构有三种：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "境内主体直接持股境外公司，适合业务简单、外资准入不受限的企业。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "境内实际控制人设境外控股公司，再控制境内业务，即红筹结构，常见于境外融资和上市。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "协议控制（VIE），用于外资准入受限的行业，通过一系列协议把境内主体的经济利益转给境外主体。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "红筹和 VIE 涉及外资准入、外汇、税务和披露，方案要由律师和保荐人确认。不要照搬别人的模板，行业和股东结构不同，结论不同。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "四、资金怎么进出：ODI、外债、利润汇回",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "资金出境常见路径是境外直接投资（ODI）：先做发改委和商务部门的备案或核准，再到银行办外汇登记，然后汇出资金。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "资金回流常见三种：货物贸易和服务贸易收汇、境外主体分红、境外借款还本付息。每种路径的单证和税务处理不同，合同、发票、物流和资金要能对得上。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "跨境资金池可以提高资金使用效率，但有准入和额度要求。用之前先问银行和顾问，不要先搭池子再补备案。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "五、税务与合规：居民企业、常设机构、转让定价",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "境外公司不一定自动“免税”。如果实际管理机构在境内，可能被认定为中国居民企业；如果在境内有常设机构，相关利润要在境内纳税。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "关联交易要有转让定价文档，价格要能解释。税收协定可以降低预提税，但要看受益所有人是否符合条件。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "数据跨境、反洗钱、行业牌照也要提前确认。架构搭得再漂亮，合规过不了，资金还是动不了。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "六、落地步骤：七步走",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "业务与资金路径梳理。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "主体和股权结构设计。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "境外公司注册与开户。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "ODI 备案/核准与外汇登记。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "合同、发票、物流和资金流对齐。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "税务登记、转让定价与申报安排。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "年度审计、信息披露和架构复盘。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "七、常见坑与检查表",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "常见坑：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "先注册公司，后补业务和资金路径。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "股权代持没有文件，后续融资无法解释。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "关联交易定价随意，税务稽查时说不清。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "境外公司不审计、不申报，银行账户被关。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "资金池、内保外贷没有额度就先用。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "检查表：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "业务合同和资金路径对得上吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "境外主体有真实业务和人员吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "ODI 备案和外汇登记完成了吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "关联交易有定价依据吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "利润汇回的税负算过吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "数据和行业合规确认了吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "架构是工具，业务是根。先把订单、交付和回款跑通，再谈主体和股权。香港、新加坡、开曼都能用，但用错地方，成本比税高。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "免责声明：本文为一般信息与操作流程说明，不构成法律、税务、外汇、投资或合规建议。跨境架构、ODI、税务与资金安排须由持牌机构及专业顾问按实际情况审核。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "html": "<p>企业出海，注册一家香港公司只是第一步。主体放在哪、股权怎么搭、钱怎么出去、利润怎么回来，每一步都影响后面的融资、税务和合规。</p><p>结构服务于业务。先有订单、交付和回款，再谈架构。资金路径要在签约前画出来，不要等钱到了再补手续。</p><h2>一、先定业务，再定架构</h2><p>先回答四个问题。</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >客户在哪，合同和谁签？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >货或服务怎么交付，成本在哪发生？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >钱怎么收，用什么币种，多久回款？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >利润留在哪个主体，未来要不要融资或上市？</li></ol><p>这四个问题决定主体、股权和资金路径。业务模式不清楚，架构越复杂，后面越难改。</p><h2>二、主体怎么选：香港、新加坡、开曼/BVI</h2><p>香港公司适合贸易、控股和资金归集，税制简单，靠近内地。新加坡适合东南亚业务和区域总部，税收协定网络广。开曼、BVI 常见于上市和基金架构，但有经济实质和申报要求。</p><p>选主体看三件事：业务实质在哪，银行开户是否可行，未来资本运作需不需要特殊载体。不要为了“税低”选一个和业务无关的地方，后续解释成本更高。</p><h2>三、股权与协议：红筹、VIE、直接持股</h2><p>常见结构有三种：</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >境内主体直接持股境外公司，适合业务简单、外资准入不受限的企业。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >境内实际控制人设境外控股公司，再控制境内业务，即红筹结构，常见于境外融资和上市。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >协议控制（VIE），用于外资准入受限的行业，通过一系列协议把境内主体的经济利益转给境外主体。</li></ol><p>红筹和 VIE 涉及外资准入、外汇、税务和披露，方案要由律师和保荐人确认。不要照搬别人的模板，行业和股东结构不同，结论不同。</p><h2>四、资金怎么进出：ODI、外债、利润汇回</h2><p>资金出境常见路径是境外直接投资（ODI）：先做发改委和商务部门的备案或核准，再到银行办外汇登记，然后汇出资金。</p><p>资金回流常见三种：货物贸易和服务贸易收汇、境外主体分红、境外借款还本付息。每种路径的单证和税务处理不同，合同、发票、物流和资金要能对得上。</p><p>跨境资金池可以提高资金使用效率，但有准入和额度要求。用之前先问银行和顾问，不要先搭池子再补备案。</p><h2>五、税务与合规：居民企业、常设机构、转让定价</h2><p>境外公司不一定自动“免税”。如果实际管理机构在境内，可能被认定为中国居民企业；如果在境内有常设机构，相关利润要在境内纳税。</p><p>关联交易要有转让定价文档，价格要能解释。税收协定可以降低预提税，但要看受益所有人是否符合条件。</p><p>数据跨境、反洗钱、行业牌照也要提前确认。架构搭得再漂亮，合规过不了，资金还是动不了。</p><h2>六、落地步骤：七步走</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >业务与资金路径梳理。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >主体和股权结构设计。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >境外公司注册与开户。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >ODI 备案/核准与外汇登记。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >合同、发票、物流和资金流对齐。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >税务登记、转让定价与申报安排。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >年度审计、信息披露和架构复盘。</li></ol><h2>七、常见坑与检查表</h2><p>常见坑：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >先注册公司，后补业务和资金路径。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >股权代持没有文件，后续融资无法解释。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >关联交易定价随意，税务稽查时说不清。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >境外公司不审计、不申报，银行账户被关。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >资金池、内保外贷没有额度就先用。</li></ul><p>检查表：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >业务合同和资金路径对得上吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >境外主体有真实业务和人员吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >ODI 备案和外汇登记完成了吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >关联交易有定价依据吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >利润汇回的税负算过吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >数据和行业合规确认了吗？</li></ul><p>架构是工具，业务是根。先把订单、交付和回款跑通，再谈主体和股权。香港、新加坡、开曼都能用，但用错地方，成本比税高。</p><p>免责声明：本文为一般信息与操作流程说明，不构成法律、税务、外汇、投资或合规建议。跨境架构、ODI、税务与资金安排须由持牌机构及专业顾问按实际情况审核。</p>",
+      "references": [
+        {
+          "label": "商务部",
+          "url": "https://www.mofcom.gov.cn/"
+        },
+        {
+          "label": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/"
+        },
+        {
+          "label": "国家外汇管理局",
+          "url": "https://www.safe.gov.cn/"
+        },
+        {
+          "label": "香港投资推广署 InvestHK",
+          "url": "https://www.investhk.gov.hk/"
+        }
+      ],
+      "tags": "出海,跨境架构,ODI,香港公司,税务",
+      "author": "融通出海编辑组",
+      "reviewer": "合规顾问",
+      "readingTime": "约 6 分钟",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "featured": false,
+      "showOnTopic": true,
+      "status": "published",
+      "metaTitle": "企业出海架构：从主体选择到资金回流的操作手册",
+      "metaDescription": "主体、股权、资金路径和税务，是出海架构的四根柱子。先有订单和回款，再谈结构。",
+      "ogImage": null
+    },
+    {
+      "title": "家族信托：从设立到分配的操作手册",
+      "slug": "family-trust-operating-guide",
+      "excerpt": "信托不是避税工具，也不是万能隔离墙。先想清楚谁受益、什么条件下分配，再选地方和受托人。",
+      "category": "structure",
+      "cover": null,
+      "body": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "children": [
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "家族信托不是一件产品，而一套安排：谁设、谁管、谁受益、什么条件下分配。设立之前想不清楚，文件签得再厚，后面也会反复改。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "信托不是避税工具，也不是万能隔离墙。控制权和隔离是一对矛盾，先想清楚要哪一个。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "一、先想清楚：信托解决什么问题",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "常见目标有四类：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "传承：把资产按节奏传给下一代，避免一次性给完。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "隔离：在合法前提下，把经营风险和个人资产分开。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "分配：设定教育、婚育、创业等条件，按条件分配。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "控制：委托人或保护人保留部分监督权，防止受托人偏离意愿。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "四个目标有冲突。想保留越多控制权，隔离效果越弱；想隔离越彻底，越要放弃部分控制。先排序，再设计。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "二、角色与文件：谁做什么",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "家族信托通常有四个角色：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "委托人：设立信托、注入资产的人。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "受托人：持有和管理资产，按信托契约分配。香港的信托或公司服务提供者须持 TCSP 牌照。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "受益人：按条件获得分配的人，可以是家庭成员或慈善机构。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "保护人：监督受托人，批准重大事项，可选。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "核心文件是信托契约，写清资产范围、受益规则、分配条件、受托人权限和退出机制。意愿书不是法律文件，但能帮助受托人理解委托人的真实想法。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "三、设立地怎么选：香港、新加坡、离岸",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "香港用普通法，信托制度成熟，靠近内地，适合有跨境资产和家族办公室需求的家庭。新加坡有类似的普通法体系，家办政策完善。开曼、BVI 常见于离岸架构，但经济实质和申报要求要提前确认。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "选设立地看四件事：资产在哪里、受益人在哪里、税务居民身份、未来是否需要跨境融资或上市。不要只看税率。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "四、资产怎么装：现金、股权、房产、保单",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "不同资产，注入方式不同：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "现金：转账，留好资金来源证明。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "股权：股权转让，涉及税务和估值，可能要董事会或股东会决议。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "房产：过户或由信托持有，涉及印花税、按揭和贷款条款。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "保单：把保单持有人或受益人改为信托，要看保险公司是否接受。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "资产注入前要做尽调和反洗钱审查。来源说不清的资产，受托人不会接。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "五、分配机制：固定、条件、激励",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "常见分配方式有三种：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "固定分配：按年或按月给固定金额，适合生活保障。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "条件分配：达到年龄、完成学业、结婚生育等条件后分配。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "激励分配：创业、公益、职业成就等触发额外分配。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "分配条款要可执行。条件太模糊，受托人无法判断；条件太苛刻，受益人可能起诉。建议把判断标准、证据材料和争议解决写清楚。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "六、落地步骤：七步走",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "梳理家庭、资产和传承目标。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "确定设立地和适用法律。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "选受托人、律师和税务顾问。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "设计受益人和分配规则。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "起草信托契约和意愿书。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "资产尽调、注入和登记。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "年度审阅、分配执行和架构复盘。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "七、常见坑与检查表",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "常见坑：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "把信托当避税工具，忽略税务申报。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "保留过多控制权，隔离效果被削弱。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "受益人和分配条件写得太模糊。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "资产来源证明不全，尽调卡住。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "只设信托，不做家族治理和沟通。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "检查表：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "信托目标排序了吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "设立地和税务居民身份确认了吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "受托人有牌照吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "资产来源能证明吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "分配条件可执行吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "保护人权限写清楚了吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "年度审阅和退出机制有吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "信托是长期安排，不是一次签约。先把家庭目标、资产来源和分配规则想清楚，再选地方和受托人。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "免责声明：本文为一般信息与操作流程说明，不构成法律、税务、信托或投资建议。信托设立、资产注入与分配须由持牌受托人及专业顾问按实际情况审核。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "html": "<p>家族信托不是一件产品，而一套安排：谁设、谁管、谁受益、什么条件下分配。设立之前想不清楚，文件签得再厚，后面也会反复改。</p><p>信托不是避税工具，也不是万能隔离墙。控制权和隔离是一对矛盾，先想清楚要哪一个。</p><h2>一、先想清楚：信托解决什么问题</h2><p>常见目标有四类：</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >传承：把资产按节奏传给下一代，避免一次性给完。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >隔离：在合法前提下，把经营风险和个人资产分开。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >分配：设定教育、婚育、创业等条件，按条件分配。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >控制：委托人或保护人保留部分监督权，防止受托人偏离意愿。</li></ol><p>四个目标有冲突。想保留越多控制权，隔离效果越弱；想隔离越彻底，越要放弃部分控制。先排序，再设计。</p><h2>二、角色与文件：谁做什么</h2><p>家族信托通常有四个角色：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >委托人：设立信托、注入资产的人。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >受托人：持有和管理资产，按信托契约分配。香港的信托或公司服务提供者须持 TCSP 牌照。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >受益人：按条件获得分配的人，可以是家庭成员或慈善机构。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >保护人：监督受托人，批准重大事项，可选。</li></ul><p>核心文件是信托契约，写清资产范围、受益规则、分配条件、受托人权限和退出机制。意愿书不是法律文件，但能帮助受托人理解委托人的真实想法。</p><h2>三、设立地怎么选：香港、新加坡、离岸</h2><p>香港用普通法，信托制度成熟，靠近内地，适合有跨境资产和家族办公室需求的家庭。新加坡有类似的普通法体系，家办政策完善。开曼、BVI 常见于离岸架构，但经济实质和申报要求要提前确认。</p><p>选设立地看四件事：资产在哪里、受益人在哪里、税务居民身份、未来是否需要跨境融资或上市。不要只看税率。</p><h2>四、资产怎么装：现金、股权、房产、保单</h2><p>不同资产，注入方式不同：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >现金：转账，留好资金来源证明。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >股权：股权转让，涉及税务和估值，可能要董事会或股东会决议。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >房产：过户或由信托持有，涉及印花税、按揭和贷款条款。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >保单：把保单持有人或受益人改为信托，要看保险公司是否接受。</li></ul><p>资产注入前要做尽调和反洗钱审查。来源说不清的资产，受托人不会接。</p><h2>五、分配机制：固定、条件、激励</h2><p>常见分配方式有三种：</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >固定分配：按年或按月给固定金额，适合生活保障。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >条件分配：达到年龄、完成学业、结婚生育等条件后分配。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >激励分配：创业、公益、职业成就等触发额外分配。</li></ol><p>分配条款要可执行。条件太模糊，受托人无法判断；条件太苛刻，受益人可能起诉。建议把判断标准、证据材料和争议解决写清楚。</p><h2>六、落地步骤：七步走</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >梳理家庭、资产和传承目标。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >确定设立地和适用法律。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >选受托人、律师和税务顾问。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >设计受益人和分配规则。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >起草信托契约和意愿书。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >资产尽调、注入和登记。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >年度审阅、分配执行和架构复盘。</li></ol><h2>七、常见坑与检查表</h2><p>常见坑：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >把信托当避税工具，忽略税务申报。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >保留过多控制权，隔离效果被削弱。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >受益人和分配条件写得太模糊。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >资产来源证明不全，尽调卡住。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >只设信托，不做家族治理和沟通。</li></ul><p>检查表：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >信托目标排序了吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >设立地和税务居民身份确认了吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >受托人有牌照吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >资产来源能证明吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >分配条件可执行吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >保护人权限写清楚了吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >年度审阅和退出机制有吗？</li></ul><p>信托是长期安排，不是一次签约。先把家庭目标、资产来源和分配规则想清楚，再选地方和受托人。</p><p>免责声明：本文为一般信息与操作流程说明，不构成法律、税务、信托或投资建议。信托设立、资产注入与分配须由持牌受托人及专业顾问按实际情况审核。</p>",
+      "references": [
+        {
+          "label": "香港公司注册处 · TCSP",
+          "url": "https://www.cr.gov.hk/en/legislation/tcsp.htm"
+        },
+        {
+          "label": "FamilyOfficeHK",
+          "url": "https://www.familyofficehk.gov.hk/"
+        },
+        {
+          "label": "香港受托人协会",
+          "url": "https://www.hktrustee.org/"
+        },
+        {
+          "label": "STEP Hong Kong",
+          "url": "https://www.step.org/hong-kong"
+        }
+      ],
+      "tags": "家族信托,财富传承,受托人,家族办公室",
+      "author": "融通出海编辑组",
+      "reviewer": "合规顾问",
+      "readingTime": "约 5 分钟",
+      "publishedAt": "2026-12-19T11:10:00.000Z",
+      "featured": false,
+      "showOnTopic": true,
+      "status": "published",
+      "metaTitle": "家族信托：从设立到分配的操作手册",
+      "metaDescription": "信托不是避税工具，也不是万能隔离墙。先想清楚谁受益、什么条件下分配，再选地方和受托人。",
+      "ogImage": null
+    },
+    {
+      "title": "香港保险：从需求分析到理赔的操作手册",
+      "slug": "hk-insurance-operating-guide",
+      "excerpt": "先算家庭缺口，再看产品。保险是保障工具，不是收益承诺，演示收益也不是保证收益。",
+      "category": "finance",
+      "cover": null,
+      "body": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "children": [
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "买香港保险，第一步不是选产品，是算缺口。家庭责任、负债、收入替代、医疗支出，先算清楚，再看产品。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "保险是保障工具，不是收益承诺。演示收益不是保证收益，分红实现率要看历史，也要看未来。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "一、先算缺口，再看产品",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "常见缺口有四类：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "家庭责任：房贷、子女教育、父母赡养。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "收入替代：家庭主要收入来源中断后，需要多少年生活费。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "医疗支出：住院、手术、靶向药、海外就医。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "退休现金流：退休后每年需要多少，社保和储蓄能覆盖多少。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "缺口算完，才知道保额、期限和预算。先选产品再倒推需求，容易买多或买错。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "二、保障型与储蓄型",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "保障型产品包括医疗险、重疾险、意外险和定期寿险，核心是风险转移。储蓄型产品包括分红险、万能险和年金险，核心是长期资金安排，流动性较低。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "两类产品不要混着看。保障型看条款、等待期、免赔额和理赔条件；储蓄型看保证部分、非保证部分、费用结构和退出成本。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "三、投保流程：七步走",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "需求与缺口分析。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "产品比较：保障范围、免责条款、保费和续费方式。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "健康告知：既往症、体检异常、用药记录，如实填写。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "预约赴港：在香港境内完成签单和验证。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "核保：标准承保、加费、除外或拒保。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "保单生效：冷静期内可退保，注意条款。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "续费与保全：变更受益人、地址、缴费方式。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "四、健康告知与核保",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "健康告知是理赔争议的高发环节。问到的要如实答，没问到的不必主动扩展，但不要隐瞒。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "常见核保结果：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "标准承保：按标准费率承保。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "加费：因健康风险提高保费。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "除外：某些疾病或部位不保。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "拒保：风险过高，无法承保。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "有既往症，先看条款和核保指引，不要听口头承诺。所有告知和批注，留书面记录。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "五、理赔流程",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "理赔通常需要：理赔申请书、身份证明、保单、诊断证明、住院记录、费用发票、检查报告。身故理赔还需要死亡证明、受益人与被保险人关系证明。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "流程是：报案、提交材料、保险公司审核、补充材料、赔付或拒赔。等待期、既往症、免责条款和如实告知，是常见的拒赔原因。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "六、合规与售后",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "香港保险须由持牌保险中介销售，投保人通常要在香港境内签单。跨境投保涉及外汇、税务、理赔和售后，提前确认路径。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "续费、保全、理赔服务，最好在投保前就问清楚。代理人离职后，保单由谁服务，保险公司怎么衔接，要落在纸面上。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "tag": "h2",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "七、常见坑与检查表",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "常见坑：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "只看演示收益，不看保证部分。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "健康告知隐瞒既往症。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "不看免责条款和等待期。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "把储蓄型当短期理财，忽略退出成本。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "投保后不管理保单，受益人信息过期。",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "检查表：",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "家庭缺口算清楚了吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "保额和预算匹配吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "健康告知如实填写了吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "免责条款和等待期看过了吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "保证与非保证部分分得清吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "续费和理赔服务谁负责？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "version": 1,
+                  "format": "",
+                  "indent": 0,
+                  "direction": "ltr",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "外汇和税务安排确认了吗？",
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "保险是长期合同，不是一次性交易。先算缺口，再看产品，最后看服务和合规。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "version": 1,
+              "format": "",
+              "indent": 0,
+              "direction": "ltr",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "免责声明：本文为一般信息与操作流程说明，不构成保险销售、产品推荐、投资、法律或税务建议。投保与理赔须通过持牌保险中介及保险公司办理，具体条款以保单为准。",
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "html": "<p>买香港保险，第一步不是选产品，是算缺口。家庭责任、负债、收入替代、医疗支出，先算清楚，再看产品。</p><p>保险是保障工具，不是收益承诺。演示收益不是保证收益，分红实现率要看历史，也要看未来。</p><h2>一、先算缺口，再看产品</h2><p>常见缺口有四类：</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >家庭责任：房贷、子女教育、父母赡养。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >收入替代：家庭主要收入来源中断后，需要多少年生活费。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >医疗支出：住院、手术、靶向药、海外就医。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >退休现金流：退休后每年需要多少，社保和储蓄能覆盖多少。</li></ol><p>缺口算完，才知道保额、期限和预算。先选产品再倒推需求，容易买多或买错。</p><h2>二、保障型与储蓄型</h2><p>保障型产品包括医疗险、重疾险、意外险和定期寿险，核心是风险转移。储蓄型产品包括分红险、万能险和年金险，核心是长期资金安排，流动性较低。</p><p>两类产品不要混着看。保障型看条款、等待期、免赔额和理赔条件；储蓄型看保证部分、非保证部分、费用结构和退出成本。</p><h2>三、投保流程：七步走</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >需求与缺口分析。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >产品比较：保障范围、免责条款、保费和续费方式。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >健康告知：既往症、体检异常、用药记录，如实填写。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >预约赴港：在香港境内完成签单和验证。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >核保：标准承保、加费、除外或拒保。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >保单生效：冷静期内可退保，注意条款。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >续费与保全：变更受益人、地址、缴费方式。</li></ol><h2>四、健康告知与核保</h2><p>健康告知是理赔争议的高发环节。问到的要如实答，没问到的不必主动扩展，但不要隐瞒。</p><p>常见核保结果：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >标准承保：按标准费率承保。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >加费：因健康风险提高保费。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >除外：某些疾病或部位不保。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >拒保：风险过高，无法承保。</li></ul><p>有既往症，先看条款和核保指引，不要听口头承诺。所有告知和批注，留书面记录。</p><h2>五、理赔流程</h2><p>理赔通常需要：理赔申请书、身份证明、保单、诊断证明、住院记录、费用发票、检查报告。身故理赔还需要死亡证明、受益人与被保险人关系证明。</p><p>流程是：报案、提交材料、保险公司审核、补充材料、赔付或拒赔。等待期、既往症、免责条款和如实告知，是常见的拒赔原因。</p><h2>六、合规与售后</h2><p>香港保险须由持牌保险中介销售，投保人通常要在香港境内签单。跨境投保涉及外汇、税务、理赔和售后，提前确认路径。</p><p>续费、保全、理赔服务，最好在投保前就问清楚。代理人离职后，保单由谁服务，保险公司怎么衔接，要落在纸面上。</p><h2>七、常见坑与检查表</h2><p>常见坑：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >只看演示收益，不看保证部分。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >健康告知隐瞒既往症。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >不看免责条款和等待期。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >把储蓄型当短期理财，忽略退出成本。</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >投保后不管理保单，受益人信息过期。</li></ul><p>检查表：</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >家庭缺口算清楚了吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >保额和预算匹配吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >健康告知如实填写了吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >免责条款和等待期看过了吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >保证与非保证部分分得清吗？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >续费和理赔服务谁负责？</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >外汇和税务安排确认了吗？</li></ul><p>保险是长期合同，不是一次性交易。先算缺口，再看产品，最后看服务和合规。</p><p>免责声明：本文为一般信息与操作流程说明，不构成保险销售、产品推荐、投资、法律或税务建议。投保与理赔须通过持牌保险中介及保险公司办理，具体条款以保单为准。</p>",
+      "references": [
+        {
+          "label": "香港保险业监管局",
+          "url": "https://www.ia.org.hk/"
+        },
+        {
+          "label": "保险投诉局",
+          "url": "https://www.icb.org.hk/"
+        },
+        {
+          "label": "香港保险业联会",
+          "url": "https://www.hkfi.org.hk/"
+        },
+        {
+          "label": "强积金管理局",
+          "url": "https://www.mpfa.org.hk/"
+        }
+      ],
+      "tags": "香港保险,保障,重疾,医疗,理赔",
+      "author": "融通出海编辑组",
+      "reviewer": "合规顾问",
+      "readingTime": "约 5 分钟",
+      "publishedAt": "2026-12-19T11:20:00.000Z",
+      "featured": false,
+      "showOnTopic": true,
+      "status": "published",
+      "metaTitle": "香港保险：从需求分析到理赔的操作手册",
+      "metaDescription": "先算家庭缺口，再看产品。保险是保障工具，不是收益承诺，演示收益也不是保证收益。",
+      "ogImage": null
     }
   ],
   "dailyBriefs": [
