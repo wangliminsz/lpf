@@ -109,7 +109,7 @@ function fetchPosts() {
   return request('/api/posts?limit=50&depth=0&sort=-publishedAt&where[status][equals]=published').then(
     function (data) {
       const docs = (data && data.docs) || []
-      return docs.map(function (doc) {
+      const list = docs.map(function (doc) {
         return {
           id: doc.id,
           title: doc.title || '',
@@ -124,6 +124,12 @@ function fetchPosts() {
           topics: Array.isArray(doc.topics) ? doc.topics : [],
         }
       })
+      list.sort(function (a, b) {
+        if (a.featured !== b.featured) return a.featured ? -1 : 1
+        if (a.publishedAt === b.publishedAt) return 0
+        return a.publishedAt < b.publishedAt ? 1 : -1
+      })
+      return list
     },
   )
 }

@@ -33,6 +33,7 @@
         bindtap="openDetail"
       >
         <view class="post__meta">
+          <text wx:if="{{item.featured}}" class="post__pin">置顶</text>
           <text class="chip">{{ item.categoryLabel }}</text>
           <text>{{ item.publishedAt }}</text>
         </view>

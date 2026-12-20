@@ -18,6 +18,17 @@
   color: #cfbca2;
 }
 
+.post__pin {
+  padding: 2rpx 14rpx;
+  border-radius: 6rpx;
+  border: 1rpx solid rgba(201, 162, 92, 0.55);
+  background: rgba(201, 162, 92, 0.22);
+  color: #f4dfb4;
+  font-size: 22rpx;
+  line-height: 1.6;
+  letter-spacing: 1rpx;
+}
+
 .post__title {
   margin-top: 14rpx;
   font-family: 'Songti SC', 'Noto Serif SC', serif;

@@ -106,7 +106,13 @@ export async function loadPosts(): Promise<Post[]> {
     const docs = await request(
       '/api/posts?limit=50&depth=1&sort=-publishedAt&where[status][equals]=published',
     )
-    return docs.map(normalize).filter((post) => post.slug && post.title)
+    return docs
+      .map(normalize)
+      .filter((post) => post.slug && post.title)
+      .sort((a, b) => {
+        if (a.featured !== b.featured) return a.featured ? -1 : 1
+        return b.publishedAt.localeCompare(a.publishedAt)
+      })
   } catch {
     return []
   }

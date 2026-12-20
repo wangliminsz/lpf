@@ -125,6 +125,7 @@ onMounted(async () => {
               </span>
               <span class="post-card__body">
                 <span class="post-card__meta">
+                  <span v-if="post.featured" class="post-card__pin">置顶</span>
                   <span class="post-card__tag">{{ post.categoryLabel }}</span>
                   <span>{{ formatDate(post.publishedAt) }}</span>
                 </span>
@@ -377,6 +378,16 @@ onMounted(async () => {
   border-radius: 999px;
   border: 1px solid rgba(201, 162, 92, 0.35);
   color: var(--gold-bright);
+}
+
+.post-card__pin {
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid rgba(201, 162, 92, 0.55);
+  background: rgba(201, 162, 92, 0.22);
+  color: var(--gold-bright);
+  font-size: 11.5px;
+  letter-spacing: 1px;
 }
 
 .post-card__title {
