@@ -94,16 +94,21 @@ export const Posts: CollectionConfig = {
     },
     {
       name: 'category',
-      label: '内容类型',
+      label: '栏目',
       type: 'select',
       defaultValue: 'structure',
       options: [
+        { label: '产业出海', value: 'industry' },
         { label: '结构设计', value: 'structure' },
         { label: '融资工具', value: 'finance' },
         { label: '合规边界', value: 'compliance' },
         { label: '案例复盘', value: 'cases' },
         { label: '市场观察', value: 'market' },
       ],
+      admin: {
+        description:
+          '产业出海是跨板块的产业视角栏目，文章仍可同时勾选多个所属板块，出现在对应板块页。',
+      },
     },
     {
       name: 'topics',

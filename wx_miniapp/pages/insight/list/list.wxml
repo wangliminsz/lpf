@@ -13,6 +13,11 @@
         bindtap="selectTopic"
       >全部</view>
       <view
+        class="topic-chip {{activeTopic === 'cat:industry' ? 'topic-chip--active' : ''}}"
+        data-key="cat:industry"
+        bindtap="selectTopic"
+      >产业出海</view>
+      <view
         wx:for="{{topics}}"
         wx:key="key"
         class="topic-chip {{activeTopic === item.key ? 'topic-chip--active' : ''}}"

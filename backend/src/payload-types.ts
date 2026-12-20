@@ -390,7 +390,7 @@ export interface Post {
    * 列表页摘要，80–120 字。
    */
   excerpt?: string | null;
-  category?: ('structure' | 'finance' | 'compliance' | 'cases' | 'market') | null;
+  category?: ('industry' | 'structure' | 'finance' | 'compliance' | 'cases' | 'market') | null;
   /**
    * 可多选；决定文章出现在哪些板块页。
    */

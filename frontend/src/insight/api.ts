@@ -24,6 +24,7 @@ export interface Post {
 }
 
 export const CATEGORY_LABELS: Record<string, string> = {
+  industry: '产业出海',
   structure: '结构设计',
   finance: '融资工具',
   compliance: '合规边界',

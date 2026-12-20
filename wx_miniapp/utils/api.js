@@ -10,6 +10,7 @@ const CATEGORY_LABELS = {
 }
 
 const POST_CATEGORY_LABELS = {
+  industry: '产业出海',
   structure: '结构设计',
   finance: '融资工具',
   compliance: '合规边界',
@@ -116,6 +117,7 @@ function fetchPosts() {
           slug: doc.slug || '',
           excerpt: doc.excerpt || '',
           categoryLabel: POST_CATEGORY_LABELS[doc.category] || doc.category || '',
+          category: doc.category || '',
           readingTime: doc.readingTime || '',
           publishedAt: formatDate(doc.publishedAt),
           author: doc.author || '',
@@ -157,6 +159,23 @@ function filterBriefsByTopic(briefs, key) {
 
 function filterPostsByTopic(posts, key) {
   return filterByTopic(posts || [], key)
+}
+
+var CATEGORY_FILTER_PREFIX = 'cat:'
+
+function filterPostsByCategory(posts, key) {
+  if (!key) return posts || []
+  return (posts || []).filter(function (item) {
+    return item.category === key
+  })
+}
+
+function filterPosts(posts, filter) {
+  if (!filter) return posts || []
+  if (filter.indexOf(CATEGORY_FILTER_PREFIX) === 0) {
+    return filterPostsByCategory(posts, filter.slice(CATEGORY_FILTER_PREFIX.length))
+  }
+  return filterPostsByTopic(posts, filter)
 }
 
 var RICH_TAG_STYLES = {
@@ -292,6 +311,7 @@ module.exports = {
   fetchTopics: fetchTopics,
   filterBriefsByTopic: filterBriefsByTopic,
   filterPostsByTopic: filterPostsByTopic,
+  filterPosts: filterPosts,
   submitLead: submitLead,
   submitSelfTest: submitSelfTest,
   formatDate: formatDate,

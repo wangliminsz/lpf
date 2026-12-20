@@ -28,7 +28,7 @@ Page({
       .then(function (result) {
         that.allPosts = result[0]
         that.setData({
-          posts: api.filterPostsByTopic(result[0], that.data.activeTopic),
+          posts: api.filterPosts(result[0], that.data.activeTopic),
           topics: result[1],
           loading: false,
         })
@@ -42,7 +42,7 @@ Page({
     const key = e.currentTarget.dataset.key || ''
     this.setData({
       activeTopic: key,
-      posts: api.filterPostsByTopic(this.allPosts || [], key),
+      posts: api.filterPosts(this.allPosts || [], key),
     })
   },
 
