@@ -30,7 +30,7 @@
 
     <view wx:if="{{filtered.length === 0}}" class="state">没有找到相关术语，换个关键词试试。</view>
 
-    <view class="footnote">
+    <view class="footnote disclaimer">
       术语解释由内容团队整理、合规复核；如与官方口径不一致，以官方发布为准。
     </view>
   </view>
