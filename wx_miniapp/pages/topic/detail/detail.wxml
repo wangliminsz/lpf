@@ -131,7 +131,7 @@
         </view>
       </view>
 
-      <view wx:if="{{topic.disclaimer}}" class="footnote">{{ topic.disclaimer }}</view>
+      <view wx:if="{{topic.disclaimer}}" class="footnote disclaimer">{{ topic.disclaimer }}</view>
     </block>
   </view>
 </view>

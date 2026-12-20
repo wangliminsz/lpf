@@ -21,6 +21,10 @@
       <block wx:for="{{parts}}" wx:key="key">
         <rich-text wx:if="{{item.type == 'html'}}" class="rich" nodes="{{item.html}}"></rich-text>
         <view
+          wx:elif="{{item.type == 'disclaimer'}}"
+          class="disclaimer disclaimer--article"
+        >{{ item.text }}</view>
+        <view
           wx:else
           class="rich-image"
           data-src="{{item.src}}"
@@ -56,8 +60,10 @@
 
       <view class="footnote">
         <view wx:if="{{post.tags}}">标签：{{ post.tags }}</view>
-        本文为一般信息与结构说明，不构成法律、税务、投资、募资或放贷建议，
-        也不构成对任何基金份额或融资项目的要约。具体安排须由持牌机构、香港律师与合规专业人士审核。
+        <view class="disclaimer disclaimer--article">
+          本文为一般信息与结构说明，不构成法律、税务、投资、募资或放贷建议，
+          也不构成对任何基金份额或融资项目的要约。具体安排须由持牌机构、香港律师与合规专业人士审核。
+        </view>
       </view>
 
       <view class="btn btn--primary" style="margin-top: 32rpx" bindtap="goContact">预约沟通</view>

@@ -214,6 +214,18 @@ page {
   color: #bda88a;
 }
 
+.disclaimer {
+  font-size: 25rpx;
+  font-style: italic;
+  line-height: 1.75;
+  color: #a9967a;
+  letter-spacing: 0.3rpx;
+}
+
+.disclaimer--article {
+  margin-top: 24rpx;
+}
+
 .callout {
   margin-top: 36rpx;
   padding: 28rpx 30rpx;

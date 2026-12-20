@@ -33,7 +33,7 @@
         <view>{{ brief.riskNote }}</view>
       </view>
 
-      <view class="footnote">
+      <view class="footnote disclaimer">
         本页内容由公开来源聚合整理，仅用于信息参考，不构成法律、税务、投资、募资或放贷建议；
         事实与口径以原文及官方发布为准。
       </view>

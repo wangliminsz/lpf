@@ -70,7 +70,7 @@
 
     <view class="btn btn--ghost" style="margin-top: 28rpx" bindtap="goContact">带着结果预约沟通</view>
 
-    <view class="footnote">
+    <view class="footnote disclaimer">
       本结果仅为规则化初筛，不代表投资、授信或融资批准，也不构成任何承诺。
     </view>
   </view>

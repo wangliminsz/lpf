@@ -29,18 +29,51 @@ function extractLinks(html) {
   return links
 }
 
+function stripTags(html) {
+  return decodeEntities(String(html || '').replace(/<[^>]+>/g, ' '))
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+function splitDisclaimer(chunk) {
+  const source = String(chunk || '')
+  const pattern = /<p[^>]*>\s*(?:<strong>)?\s*免责声明[\s\S]*?<\/p>/i
+  const segments = []
+  let rest = source
+  let match = rest.match(pattern)
+  while (match) {
+    if (match.index > 0) {
+      segments.push({ type: 'html', html: rest.slice(0, match.index) })
+    }
+    segments.push({ type: 'disclaimer', text: stripTags(match[0]) })
+    rest = rest.slice(match.index + match[0].length)
+    match = rest.match(pattern)
+  }
+  if (rest) segments.push({ type: 'html', html: rest })
+  return segments
+}
+
 function splitContent(html) {
   const source = String(html || '')
   const parts = []
   const images = []
   let seq = 0
+  const addChunk = function (chunk) {
+    splitDisclaimer(chunk).forEach(function (seg) {
+      if (seg.type === 'disclaimer') {
+        if (seg.text) parts.push({ key: 'c' + seq++, type: 'disclaimer', text: seg.text })
+      } else if (seg.html.trim()) {
+        parts.push({ key: 'c' + seq++, type: 'html', html: seg.html })
+      }
+    })
+  }
   const pattern = /<img\b[^>]*>/gi
   let last = 0
   let match = pattern.exec(source)
   while (match) {
     if (match.index > last) {
       const chunk = source.slice(last, match.index)
-      if (chunk.trim()) parts.push({ key: 'c' + seq++, type: 'html', html: chunk })
+      if (chunk.trim()) addChunk(chunk)
     }
     const srcMatch = match[0].match(/src=["']([^"']+)["']/i)
     const altMatch = match[0].match(/alt=["']([^"']*)["']/i)
@@ -59,7 +92,7 @@ function splitContent(html) {
   }
   if (last < source.length) {
     const tail = source.slice(last)
-    if (tail.trim()) parts.push({ key: 'c' + seq++, type: 'html', html: tail })
+    if (tail.trim()) addChunk(tail)
   }
   return { parts: parts, images: images }
 }
