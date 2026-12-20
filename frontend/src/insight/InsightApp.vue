@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { onMounted, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import AppIcon from '../components/AppIcon.vue'
 import BackToTop from '../components/BackToTop.vue'
 import {
@@ -16,6 +16,10 @@ const activeSlug = ref('')
 const loading = ref(true)
 const missing = ref(false)
 const menuOpen = ref(false)
+
+const bodyHtml = computed(() =>
+  String(current.value?.html ?? '').replace(/<p(\s[^>]*)?>(\s*图[:：])/g, '<p class="figcaption">$2'),
+)
 
 function closeMenu() {
   menuOpen.value = false
@@ -166,7 +170,7 @@ onMounted(async () => {
 
           <img v-if="current.coverUrl" class="article__cover" :src="current.coverUrl" :alt="current.title" />
 
-          <div class="article__body" v-html="current.html"></div>
+          <div class="article__body" v-html="bodyHtml"></div>
 
           <section v-if="current.references.length" class="article__refs">
             <h2>参考链接</h2>
@@ -500,6 +504,14 @@ onMounted(async () => {
 
 .article__body :deep(p:last-child) {
   margin-bottom: 0;
+}
+
+.article__body :deep(p.figcaption) {
+  margin: -0.5em 0 1.6em;
+  font-size: 0.86rem;
+  line-height: 1.75;
+  font-style: italic;
+  color: var(--color-muted-foreground);
 }
 
 .article__body :deep(ul),

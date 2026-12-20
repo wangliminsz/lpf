@@ -24,6 +24,7 @@
           wx:elif="{{item.type == 'disclaimer'}}"
           class="disclaimer disclaimer--article"
         >{{ item.text }}</view>
+        <view wx:elif="{{item.type == 'caption'}}" class="rich-caption">{{ item.text }}</view>
         <view
           wx:else
           class="rich-image"

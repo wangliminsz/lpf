@@ -53,6 +53,24 @@ function splitDisclaimer(chunk) {
   return segments
 }
 
+function splitCaptions(chunk) {
+  const source = String(chunk || '')
+  const pattern = /<p[^>]*>\s*(图[:：][\s\S]*?)<\/p>/gi
+  const segments = []
+  let rest = source
+  let match = rest.match(pattern)
+  while (match) {
+    if (match.index > 0) {
+      segments.push({ type: 'html', html: rest.slice(0, match.index) })
+    }
+    segments.push({ type: 'caption', text: stripTags(match[1]) })
+    rest = rest.slice(match.index + match[0].length)
+    match = rest.match(pattern)
+  }
+  if (rest) segments.push({ type: 'html', html: rest })
+  return segments
+}
+
 function splitContent(html) {
   const source = String(html || '')
   const parts = []
@@ -62,8 +80,14 @@ function splitContent(html) {
     splitDisclaimer(chunk).forEach(function (seg) {
       if (seg.type === 'disclaimer') {
         if (seg.text) parts.push({ key: 'c' + seq++, type: 'disclaimer', text: seg.text })
-      } else if (seg.html.trim()) {
-        parts.push({ key: 'c' + seq++, type: 'html', html: seg.html })
+      } else if (seg.type === 'html' && seg.html.trim()) {
+        splitCaptions(seg.html).forEach(function (cap) {
+          if (cap.type === 'caption') {
+            parts.push({ key: 'c' + seq++, type: 'caption', text: cap.text })
+          } else if (cap.html.trim()) {
+            parts.push({ key: 'c' + seq++, type: 'html', html: cap.html })
+          }
+        })
       }
     })
   }
