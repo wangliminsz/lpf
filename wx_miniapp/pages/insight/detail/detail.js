@@ -55,7 +55,7 @@ function splitDisclaimer(chunk) {
 
 function splitCaptions(chunk) {
   const source = String(chunk || '')
-  const pattern = /<p[^>]*>\s*(图[:：][\s\S]*?)<\/p>/gi
+  const pattern = /<p[^>]*>\s*(图[:：][\s\S]*?)<\/p>/i
   const segments = []
   let rest = source
   let match = rest.match(pattern)
